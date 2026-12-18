@@ -1,28 +1,31 @@
 {
-  "fetched_at": "2026-12-16T15:43:31+08:00",
-  "content_hash": "a59872e8eea4a7f3",
+  "fetched_at": "2026-12-18T17:12:17+08:00",
+  "content_hash": "c4f4d7693ca272ca",
   "generator": "onestepwebsite/scripts/fetch-news.py",
   "criteria": "Direct public feeds/original pages; air-freight relevance; >=120 English words and >=3 valid paragraphs; no paywall bypass",
   "window_days": 14,
-  "count": 11,
+  "count": 15,
   "stats": {
-    "raw_recent_entries": 170,
-    "candidates_checked": 27,
-    "kept": 11,
+    "raw_recent_entries": 160,
+    "candidates_checked": 34,
+    "kept": 15,
     "skipped": {
       "not_air_cargo_title": 66,
-      "not_relevant_or_noise": 12
+      "too_short_words": 1,
+      "not_relevant_or_noise": 10,
+      "promotional_title": 1,
+      "near_duplicate_event": 4
     },
     "sources": {
       "Air Cargo Week": {
         "feed": "ok",
         "recent_entries": 30,
-        "kept": 3
+        "kept": 5
       },
       "FreightWaves": {
         "feed": "ok",
         "recent_entries": 50,
-        "kept": 1
+        "kept": 3
       },
       "WorldACD": {
         "feed": "ok",
@@ -32,17 +35,17 @@
       "STAT Trade Times": {
         "feed": "ok",
         "recent_entries": 50,
-        "kept": 1
+        "kept": 5
       },
       "The Loadstar": {
         "feed": "ok",
         "recent_entries": 10,
-        "kept": 0
+        "kept": 1
       },
       "Payload Asia": {
         "feed": "ok",
         "recent_entries": 10,
-        "kept": 2
+        "kept": 1
       },
       "Aviation24": {
         "feed": "ok",
@@ -50,421 +53,580 @@
         "kept": 0
       },
       "Air Cargo News": {
-        "feed": "ok",
-        "recent_entries": 10,
-        "kept": 4
+        "feed": "failed",
+        "error": "HTTPError",
+        "kept": 0
       }
     },
-    "local_real_covers": 9,
-    "fallback_covers": 2,
-    "image_download_failures": 3,
-    "target_note": "8-15 preferred; quality threshold takes precedence over count",
-    "manual_editorial_cleanup": "Removed 4 rejected articles and trimmed off-topic/promotional/decorative content on 2026-12-16; historical crawl counters retained"
+    "local_real_covers": 7,
+    "fallback_covers": 8,
+    "image_download_failures": 11,
+    "target_note": "8-15 preferred; quality threshold takes precedence over count"
   },
-  "errors": [],
+  "errors": [
+    "Air Cargo News: HTTPError: HTTP Error 403: Forbidden"
+  ],
   "articles": [
     {
-      "slug": "atlas-vietnam-airlines-explore-cargo-tie-up-abc3d5e4",
-      "title_en": "Atlas, Vietnam Airlines explore cargo tie-up",
-      "summary_en": "Atlas Air Worldwide and Vietnam Airlines have signed a memorandum of understanding (MoU) to explore strategic cooperation across aircraft operations, fleet development and air cargo services. Vietnam’s General Secretary of the Communist Party and President, To Lam, witnessed the signing .",
+      "slug": "triple-holiday-overlap-may-spark-new-year-air-cargo-capacity-squ-175188dc",
+      "title_en": "Triple holiday overlap may spark new year air cargo capacity squeeze",
+      "summary_en": "Air cargo operators could face competition for capacity early next year as the build-ups to Chinese New Year (CNY), Ramadan, and Valentine’s Day overlap for the first time since the mid-1990s.",
       "blocks_en": [
         {
-          "type": "p",
-          "text": "Atlas Air Worldwide and Vietnam Airlines have signed a memorandum of understanding (MoU) to explore strategic cooperation across aircraft operations, fleet development and air cargo services. Vietnam’s General Secretary of the Communist Party and President, To Lam, witnessed the signing ."
+          "type": "h3",
+          "text": "Return to ocean services, post Suez, a threat to air cargo"
         },
         {
           "type": "p",
-          "text": "The agreement provides a framework for both companies to assess opportunities to support Vietnam Airlines’ global network expansion, leveraging Atlas Air’s expertise in aircraft operations, fleet solutions and aviation logistics."
+          "text": "Air cargo demand could come under renewed pressure in Q2 27 as container shipping’s return ..."
         },
         {
           "type": "p",
-          "text": "Potential areas of cooperation include aircraft leasing, Aircraft, Crew, Maintenance and Insurance (ACMI) services, freighter fleet development, network planning and commercial cargo capacity on Atlas Air-operated flights."
+          "text": "Air cargo operators could face competition for capacity early next year as the build-ups to Chinese New Year (CNY), Ramadan, and Valentine’s Day overlap for the first time since the mid-1990s."
         },
         {
           "type": "p",
-          "text": "The companies will also explore opportunities in sustainable aviation fuel (SAF) and the potential establishment of a joint venture to develop a cargo airline."
+          "text": "With CNY beginning on 6 February and Ramadan expected to begin two days later, the window for Middle East importers to replenish stock from Asia is already compressed, and demand for flower shipments ahead of Valentine’s Day on 14 February could further stretch airfreight capacity."
         },
         {
           "type": "p",
-          "text": "Michael Steen, Chief Executive Officer, Atlas Air Worldwide , said, “ Vietnam plays an increasingly important role in global trade, creating new opportunities for air cargo. We value our relationship with Vietnam Airlines and look forward to exploring how we can build on our respective strengths to support the country’s growing connectivity to markets around the world.”"
+          "text": "Analysis prepared for The Loadstar by aviation consultancy Aevean suggests the last week of January and first week of February could see the greatest pressure."
         },
         {
           "type": "p",
-          "text": "Last month, Steen met with senior government and aviation officials in Hanoi to discuss strengthening cooperation in aviation and logistics, supporting Vietnam’s ambition to become a leading regional logistics hub. Atlas considers Vietnam a key growth market and is among the country’s largest freight operators."
+          "text": "While CNY and Ramadan did overlap this year, the Valentine’s Day air cargo peak largely preceded the build-up in demand associated with the other two holidays."
+        },
+        {
+          "type": "p",
+          "text": "Aevean’s head of consulting, Maarten Wormer, told The Loadstar: “In 2027, all three holidays will have their pre-peak demand overlap; a situation we haven’t seen since the mid-1990s.”"
+        },
+        {
+          "type": "p",
+          "text": "However, each holiday has a different air cargo profile: CNY typically sees moderate front-loading in the preceding fortnight, followed by a sharp reduction in capacity, and subsequent rebound as manufacturing resumes; Ramadan typically generates a modest pre-holiday build-up and increased demand during its first half; while Valentine’s Day sees significant front-loading in the four weeks preceding it."
+        },
+        {
+          "type": "p",
+          "text": "“With much of the demand being perishables, smart shippers will plan their inventory builds of non-perishables, especially those needing to go between China and the Middle East, earlier in order to minimise rate spikes,” said Mr Wormer."
+        },
+        {
+          "type": "p",
+          "text": "He added that the overlap should, “all else being equal”, put upward pressure on global airfreight rates, although developments in the Gulf, ocean freight volumes, and fuel prices remained key uncertainties."
+        },
+        {
+          "type": "p",
+          "text": "However, Xeneta chief analyst Peter Sand was less concerned about the CNY and Ramadan overlap. He told The Loadstar: “We don’t expect the overlap in Ramadan and CNY to have a compounded effect on the overall air cargo market.”"
+        },
+        {
+          "type": "p",
+          "text": "Using Rotate data, Xeneta notes that freighter capacity out of China and Hong Kong typically falls around 40% in the week following CNY, and remains down 20% the following week. Including passenger belly capacity, the respective reductions are around 25% and 15%."
+        },
+        {
+          "type": "p",
+          "text": "On ocean freight, Mr Sand said: “CNY is the dominant effect to watch out for. The Ramadan overlap has little impact on the greater scheme of things.”"
+        },
+        {
+          "type": "p",
+          "text": "Nevertheless, he added, poor ocean schedule reliability could prompt some shippers to switch time-sensitive cargo to airfreight."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, Ceva Logistics warned, in its December market update, that Chinese factory closures would exacerbate pre-Ramadan capacity constraints on Middle Eastern tradelanes, with temperature-controlled capacity for food and perishables particularly exposed."
+        },
+        {
+          "type": "p",
+          "text": "The forwarder advised shippers to move Ramadan stock out of Asia in late January, before CNY factory closures, secure cold chain capacity, and pre-position inventory in regional hubs."
+        },
+        {
+          "type": "p",
+          "text": "Reduced working hours, slower customs clearance, and lower trucking and warehouse throughput during Ramadan could further complicate replenishment, with Ceva anticipating a demand rebound following Eid al-Fitr in March."
+        },
+        {
+          "type": "p",
+          "text": "Have an account? Enter your existing login details below."
+        },
+        {
+          "type": "p",
+          "text": "New to The Loadstar? Enter your email and choose a password. Not sure? Use the \"Forgotten your password?\" link below. Next, choose a subscription - or return to the article if you already subscribe."
+        },
+        {
+          "type": "h3",
+          "text": "Comment on this article"
         }
       ],
       "category": "capacity",
-      "published": "2026-12-16T13:05:18+08:00",
-      "source": "STAT Trade Times",
-      "source_url": "https://www.stattimes.com/air-cargo/atlas-vietnam-airlines-explore-cargo-tie-up-12913351",
+      "published": "2026-12-17T20:21:37+08:00",
+      "source": "The Loadstar",
+      "source_url": "https://theloadstar.com/triple-holiday-overlap-may-spark-new-year-air-cargo-capacity-squeeze",
       "reading_minutes": 3,
-      "cover_image": "/assets/about/capacity_loading.webp",
-      "region": "asia-global",
-      "translation": "untranslated",
-      "zh_translated": false,
-      "word_count": 221
-    },
-    {
-      "slug": "test-flights-begin-for-second-airbus-a350f-7d063c2b",
-      "title_en": "Test flights begin for second Airbus A350F",
-      "summary_en": "Data from FlightRadar 24 shows that the aircraft which has the test registration F-WCGO took off at 10 26am local time and conducted a flight lasting three hours heading up past Bordeaux and La Rochelle before completing a loop over the Bay of Biscay and heading…",
-      "blocks_en": [
-        {
-          "type": "p",
-          "text": "Airbus has started tests flights with its second A350 freighter as the airframer reaches “another milestone” in the development of the aircraft."
-        },
-        {
-          "type": "p",
-          "text": "Airbus confirmed on social media that the second test aircraft, MSN701, today took to the skies over Toulouse."
-        },
-        {
-          "type": "p",
-          "text": "Data from FlightRadar 24 shows that the aircraft, which has the test registration F-WCGO, took off at 10:26am local time and conducted a flight lasting three hours, heading up past Bordeaux and La Rochelle before completing a loop over the Bay of Biscay and heading back to Toulouse."
-        },
-        {
-          "type": "p",
-          "text": "Airbus said the flight was “another milestone” in the programme. It follows the first flight of sister aircraft, MSN700 , on 29 September."
-        },
-        {
-          "type": "p",
-          "text": "Airbus believes that the test and certification campaign will take around nine months from the first flight."
-        },
-        {
-          "type": "p",
-          "text": "Having two freighters gives Airbus the opportunity to run tests in parallel and save time."
-        },
-        {
-          "type": "p",
-          "text": "While MSN700 has been focused on aerodynamics, flight-control laws, performance and handling, MSN701 will concentrate on systems testing, reports Air Cargo News sister publication FlightGlobal ."
-        },
-        {
-          "type": "p",
-          "text": "This includes validation of air conditioning, smoke detection, and participation in the hot- and cold-weather campaigns."
-        },
-        {
-          "type": "p",
-          "text": "It will also be used to check loading and unloading procedures and take part in customer demonstrations."
-        },
-        {
-          "type": "p",
-          "text": "The company is targeting simultaneous certification from EASA and the FAA under the latest Amendment 27 safety regulations. It hopes to begin delivering aircraft to customers in the second half of next year."
-        },
-        {
-          "type": "p",
-          "text": "Airbus has so far secured 115 orders for the model from 14 confirmed customers."
-        },
-        {
-          "type": "p",
-          "text": "Most recently, the company secured eight orders from an unnamed customer back in September."
-        }
-      ],
-      "category": "capacity",
-      "published": "2026-12-16T03:47:33+08:00",
-      "source": "Air Cargo News",
-      "source_url": "https://www.aircargonews.net/freighter-operator/2026/12/test-flights-begin-for-second-airbus-a350f",
-      "reading_minutes": 3,
-      "cover_image": "/assets/news/test-flights-begin-for-second-airbus-a350f-7d063c2b-0.webp",
-      "region": "global",
-      "translation": "untranslated",
-      "zh_translated": false,
-      "word_count": 262
-    },
-    {
-      "slug": "ai-driven-demand-to-sustain-airfreight-growth-as-fuel-costs-keep-3014136e",
-      "title_en": "AI-driven demand to sustain airfreight growth as fuel costs keep rates elevated in 2027",
-      "summary_en": "Data centre hardware has overtaken e-commerce as the main driver of air cargo growth, with demand expected to remain strong next year. Political resistance to US data centre construction and tighter chip export controls pose risks, while elevated jet fuel prices are likely to support rates.",
-      "blocks_en": [
-        {
-          "type": "p",
-          "text": "Data centre hardware has overtaken e-commerce as the main driver of air cargo growth, with demand expected to remain strong next year. Political resistance to US data centre construction and tighter chip export controls pose risks, while elevated jet fuel prices are likely to support rates."
-        },
-        {
-          "type": "p",
-          "text": "Data centre hardware has overtaken e-commerce as the principal driver of airfreight volume growth, with the expansion of artificial intelligence infrastructure expected to sustain demand across global cargo markets in 2027."
-        },
-        {
-          "type": "p",
-          "text": "The surge in AI investment is generating demand for hardware used in data centres, shifting the composition of air cargo growth at a time when changes to European Union de minimis rules have delivered another setback to e-commerce shipments."
-        },
-        {
-          "type": "p",
-          "text": "High-tech cargo is expected to remain a major contributor to global airfreight demand next year, although political and regulatory developments could temper growth on some of the industry’s busiest trade lanes."
-        },
-        {
-          "type": "p",
-          "text": "Opposition to data centre construction in the US could slow the pace of infrastructure investment, while tighter controls on chip exports could constrain shipments across transpacific and intra-Asia markets. The overall contribution from technology-related cargo is nevertheless expected to remain substantial."
-        },
-        {
-          "type": "p",
-          "text": "Fuel costs support airfreight rates Airfreight rates are forecast to remain broadly in line with 2026 levels in 2027, with seasonal price movements following a similar pattern."
-        },
-        {
-          "type": "p",
-          "text": "Airlines are shifting capacity to meet demand, while continued data centre hardware shipments are expected to support cargo volumes. Elevated jet fuel prices are providing an additional source of upward cost pressure, linked to the closure of the Strait of Hormuz and disruption to Gulf operations."
-        },
-        {
-          "type": "p",
-          "text": "The duration of the disruption is likely to be important for pricing. Fuel costs are expected to remain elevated until Hormuz reopens, and refined fuel markets may take time to normalise even after shipping movements through the strait resume."
-        },
-        {
-          "type": "p",
-          "text": "Higher fuel costs could therefore persist into a substantial part of 2027, limiting the scope for airfreight rates to decline despite adjustments to airline capacity."
-        }
-      ],
-      "category": "policy",
-      "published": "2026-12-16T00:16:57+08:00",
-      "source": "Air Cargo Week",
-      "source_url": "https://aircargoweek.com/ai-demand-sustain-airfreight-growth-fuel-costs",
-      "reading_minutes": 3,
-      "cover_image": "/assets/news/ai-driven-demand-to-sustain-airfreight-growth-as-fuel-costs-keep-3014136e-0.webp",
-      "region": "asia-global",
-      "translation": "untranslated",
-      "zh_translated": false,
-      "word_count": 325
-    },
-    {
-      "slug": "brussels-airport-bucks-the-trend-with-cargo-volumes-on-the-rise-ba753162",
-      "title_en": "Brussels Airport bucks the trend with cargo volumes on the rise",
-      "summary_en": "Brussels Airport continued to see its air cargo volumes rise in November despite the impact of the European Union’s (EU) e-commerce charge earlier in the year.",
-      "blocks_en": [
-        {
-          "type": "p",
-          "text": "Brussels Airport continued to see its air cargo volumes rise in November despite the impact of the European Union’s (EU) e-commerce charge earlier in the year."
-        },
-        {
-          "type": "p",
-          "text": "The Belgian airport reported a 9.3% year-on-year increase in air cargo volumes in November to 75,477 tonnes despite European cargo volumes coming under pressure as a result of lower e-commerce demand."
-        },
-        {
-          "type": "p",
-          "text": "Brussels Airport said that growth of 9% was recorded in flown cargo while trucked cargo was up by 10%."
-        },
-        {
-          "type": "p",
-          "text": "The increase in flown cargo is mainly due to growth in integrator volumes which improved by 18% and full cargo which was up by 4%."
-        },
-        {
-          "type": "p",
-          "text": "On the other hand, belly cargo registered a slight year-on-year decrease of 0.3%."
-        },
-        {
-          "type": "p",
-          "text": "Looking at regional performance for the airport’s three main import locations, Asia registered a decline in demand in November, but North and South America recorded growth."
-        },
-        {
-          "type": "p",
-          "text": "On the export side, Asia also saw a slight decline but remains the leading export region, while South America and Africa recorded growth."
-        },
-        {
-          "type": "p",
-          "text": "The increase in demand comes despite the EU introducing a €3 per item low-value package charge in July."
-        },
-        {
-          "type": "p",
-          "text": "The charge has resulted in many of Europe’s airports seeing cargo volumes come under pressure."
-        },
-        {
-          "type": "p",
-          "text": "Figures from consultant Rotate show that compared with June, before the EU charge was added, e-commerce imports into Europe were down 48% in August, 44% in September and were still 39% behind in October."
-        },
-        {
-          "type": "p",
-          "text": "Meanwhile, Frankfurt Airport felt the impact of the EU e-commerce charge in November as air cargo volumes fell for the first time since May."
-        },
-        {
-          "type": "p",
-          "text": "Belgian Airports also suffered from nationwide strike action in November."
-        }
-      ],
-      "category": "capacity",
-      "published": "2026-12-15T22:01:04+08:00",
-      "source": "Air Cargo News",
-      "source_url": "https://www.aircargonews.net/cargo-airport/2026/12/brussels-airport-bucks-the-trend-with-cargo-volumes-on-the-rise",
-      "reading_minutes": 3,
-      "cover_image": "/assets/news/brussels-airport-bucks-the-trend-with-cargo-volumes-on-the-rise-ba753162-0.webp",
-      "region": "asia-global",
-      "translation": "untranslated",
-      "zh_translated": false,
-      "word_count": 267
-    },
-    {
-      "slug": "airfreight-rates-rise-as-jet-fuel-cost-continues-to-ease-6b19b0aa",
-      "title_en": "Airfreight rates rise as jet fuel cost continues to ease",
-      "summary_en": "Global airfreight rates continued to rise last week, extending their traditional peak season gains for a second full week after Black Friday according to the latest data from TAC Index, leading price reporting agency on air freight markets.",
-      "blocks_en": [
-        {
-          "type": "p",
-          "text": "Global airfreight rates continued to rise last week, extending their traditional peak season gains for a second full week after Black Friday according to the latest data from TAC Index, leading price reporting agency on air freight markets."
-        },
-        {
-          "type": "p",
-          "text": "The global Baltic Air Freight Index (BAI00) calculated by TAC went up by a further +3.3 percent in the seven days to December 14, taking its gain over 12 months to +19.7 percent."
-        },
-        {
-          "type": "p",
-          "text": "The continuing decline of jet fuel prices is offering some relief, these have fallen sharply since the US midterm elections in early November, and dropped by a further -9.5 percent over the week to 11th December, reducing their rise over 12 months to +45.4 percent according to the IATA Jet Fuel Price Monitor."
-        },
-        {
-          "type": "p",
-          "text": "Overall rates on the busiest lanes from China were slightly lower over the week both to Europe and the US. But BAI Spot rates out of both Hong Kong and Shanghai continued to rise, until finally starting to ease on 14th December."
-        },
-        {
-          "type": "p",
-          "text": "The full index of outbound routes from Hong Kong (BAI30), reflecting the whole spectrum of spot and forward business going through, was higher by +1.1 percent week on week (WoW), taking its gain to +19.6 percent year on year (YoY)."
-        },
-        {
-          "type": "p",
-          "text": "Outbound Shanghai (BAI80) gained +1.4 percent WoW, leaving its rise at a more modest +2.4 percent YoY. Rates from elsewhere in North Asia were mixed, with gains WoW from Seoul and Taiwan to the US, but declines to Europe. From South East Asia, trends were similar from Bangkok, but from Vietnam were firmer to Europe and weaker to the US. From India, BAI Spot rates were higher WoW, particularly to the US, while rates overall were up by more to Europe."
-        },
-        {
-          "type": "p",
-          "text": "From Europe rates were relatively firm, led by some strong gains WoW on Transatlantic routes to the US as well as on lanes to Australia, Brazil, the UAE and India. There were also some declines on lanes to China, Japan and South Africa."
-        },
-        {
-          "type": "p",
-          "text": "The index of outbound routes from Frankfurt (BAI20) surged by some +20.5 percent WoW, led by large increases on rates to North America, helping push it up to +51.9 percent YoY – and finally above the highs of both the previous two peak seasons. Outbound London Heathrow (BAI40) eased back a little after big recent gains, dropping by -3.8 percent WoW to leave it at +45.6 percent YoY."
-        },
-        {
-          "type": "p",
-          "text": "Out of North America rates were also pretty firm, with further gains WoW to Europe. This included lanes to Germany and the UK, as well as overall increases on lanes to South America."
-        },
-        {
-          "type": "p",
-          "text": "There were also falls on lanes to China. The index of outbound routes from Chicago (BAI50) posted a gain of +9.9 percent WoW, leaving its increase at +46.6 percent YoY. Rates from Mexico to Europe were also a little higher WoW, and remained substantially higher YoY."
-        }
-      ],
-      "category": "rates",
-      "published": "2026-12-15T21:42:57+08:00",
-      "source": "Air Cargo Week",
-      "source_url": "https://aircargoweek.com/airfreight-rates-rise-as-jet-fuel-cost-continues-to-ease",
-      "reading_minutes": 3,
-      "cover_image": "/assets/news/airfreight-rates-rise-as-jet-fuel-cost-continues-to-ease-6b19b0aa-0.webp",
+      "cover_image": "/assets/news/triple-holiday-overlap-may-spark-new-year-air-cargo-capacity-squ-175188dc-0.webp",
       "region": "china",
       "translation": "untranslated",
       "zh_translated": false,
-      "word_count": 490
+      "word_count": 550
     },
     {
-      "slug": "dhl-gf-adds-nairobi-liege-airfreight-service-supporting-perishab-76e5d25f",
-      "title_en": "DHL GF adds Nairobi-Liege airfreight service supporting perishables",
-      "summary_en": "The service, which offers approximately 100 tonnes of airfreight capacity per flight, commenced on 3 November and operates every Tuesday, said DHL in a press release issued today.",
+      "slug": "hawaiian-air-cargo-flies-200-animals-to-safety-after-hurricane-3861c646",
+      "title_en": "Hawaiian Air Cargo flies 200 animals to safety after hurricane",
+      "summary_en": "Hawaiian Air Cargo has transported more than 200 animals from Kauaʻi to mainland US cities over the past 40 days, supporting efforts to ease overcrowding at the Kauaʻi Humane Society (KHS) following Hurricane Lowell in September.",
       "blocks_en": [
         {
           "type": "p",
-          "text": "DHL Global Forwarding has introduced a weekly airfreight connection between Nairobi, Kenya, and Liège, Belgium that supports demand for perishables and engineering equipment."
+          "text": "Hawaiian Air Cargo has transported more than 200 animals from Kauaʻi to mainland US cities over the past 40 days, supporting efforts to ease overcrowding at the Kauaʻi Humane Society (KHS) following Hurricane Lowell in September."
         },
         {
           "type": "p",
-          "text": "The service, which offers approximately 100 tonnes of airfreight capacity per flight, commenced on 3 November and operates every Tuesday, said DHL in a press release issued today."
+          "text": "The animals were flown from Līhu‘e to destinations including Seattle, Portland and San Diego, where they were placed in temporary homes."
         },
         {
           "type": "p",
-          "text": "Operating as part of DHL’s existing airfreight network, the connection serves demand for cut flowers, fresh fruit, vegetables and engineering equipment."
+          "text": "The initiative comes as KHS faces longstanding capacity constraints, with limited shelter space and few mainland partners able to accommodate animals. The hurricane further intensified pressure on the shelter, leaving many animals without homes."
         },
         {
           "type": "p",
-          "text": "The service provides both lower-deck and main-deck cargo capacity, accommodating a range of shipment requirements."
+          "text": "Working with KHS, Hawaiian Air Cargo has helped relocate animals to partner organisations on the US West Coast and elsewhere, freeing up shelter capacity for pets displaced by the storm."
         },
         {
           "type": "p",
-          "text": "Confirmed for the winter operating season, there are also plans to extend the service into the summer schedule."
+          "text": "Tanya Ramseth, Director of Development at Kaua‘i Humane Society , said, “ The Alaska Airlines team was nothing short of incredible in the aftermath of Hurricane Lowell. From the people coordinating behind the scenes to the teams making each flight possible, everyone went above and beyond to make a difference. Not only in the lives of the animals who traveled, but for our entire organization and the community we serve. We are deeply grateful for their generosity, commitment, and the care they showed our animals when we needed it most.”"
         },
         {
           "type": "p",
-          "text": "Liège Airport was chosen for the service as it provides a gateway to key markets across Western and Southern Europe, with onward distribution through DHL Global Forwarding’s European network."
+          "text": "Despite operational disruptions following the hurricane, Hawaiian Air Cargo's Lihu'e team maintained close communication with KHS throughout the animal transfers. The Cargo Call Center and facility teams coordinated complex routing and bookings, handled kennels with care and worked late to secure overnight flights while minimising layovers wherever possible."
         },
         {
           "type": "p",
-          "text": "This new service also responds to longstanding demand for additional airfreight capacity out of Kenya, said DHL."
+          "text": "The operation involved close coordination between KHS, the Lihu‘e station, Cargo Call Center and onward stations. Hawaiian Air Cargo said the initiative reflected its teams' commitment to ensuring the animals reached temporary homes and, ultimately, their permanent families."
         },
         {
           "type": "p",
-          "text": "The company said it decided to add the service now as growth “in DHL Global Forwarding’s airfreight volumes across several trade corridors has created an opportunity to introduce additional capacity at a commercially sustainable cost”."
+          "text": "Relocation efforts are continuing, with half of the animals transported off-island having already been placed in permanent homes."
         },
         {
           "type": "p",
-          "text": "“Africa has significant potential to grow its exports, particularly in the perishables sector, where reliable access to international markets is essential,” said Tobias Maier, chief executive of DHL Global Forwarding Middle East & Africa."
-        },
-        {
-          "type": "p",
-          "text": "“But that potential can only be realised if businesses have the logistics capacity to meet international demand. This new connection is an important step in addressing that challenge, strengthening trade links between Africa and Europe and supporting the growth of Kenyan exporters.”"
-        },
-        {
-          "type": "p",
-          "text": "“Demand for airfreight capacity out of Kenya has been growing, particularly from exporters looking to reach European markets,” added Ben Lambert, vice president, head of airfreight Middle East & Africa at DHL Global Forwarding."
-        },
-        {
-          "type": "p",
-          "text": "“This new connection allows us to respond to that demand with additional capacity, while combining the benefits of a dedicated airfreight service with the flexibility and expertise of a freight forwarder.”"
+          "text": "Beyond its work with KHS, Alaska and Hawaiian's air cargo operations provide an essential link to communities across their network, transporting time-sensitive goods such as medicines, household supplies and groceries. In 2025, the combined carrier moved more than 157,000 tonnes of cargo to, from and within Hawai‘i and Alaska."
         }
       ],
       "category": "capacity",
-      "published": "2026-12-15T18:34:45+08:00",
-      "source": "Air Cargo News",
-      "source_url": "https://www.aircargonews.net/editorial/2026/12/dhl-gf-adds-nairobi-liege-airfreight-service-supporting-perishables",
+      "published": "2026-12-16T18:30:37+08:00",
+      "source": "STAT Trade Times",
+      "source_url": "https://www.stattimes.com/air-cargo/hawaiian-air-cargo-flies-200-animals-to-safety-after-hurricane-12915002",
       "reading_minutes": 3,
-      "cover_image": "/assets/news/dhl-gf-adds-nairobi-liege-airfreight-service-supporting-perishab-76e5d25f-0.webp",
-      "region": "global",
+      "cover_image": "/assets/news/hawaiian-air-cargo-flies-200-animals-to-safety-after-hurricane-3861c646-0.webp",
+      "region": "china",
       "translation": "untranslated",
       "zh_translated": false,
-      "word_count": 327
+      "word_count": 370
     },
     {
-      "slug": "cargo-iq-launches-new-smart-data-platform-to-benchmark-air-cargo-2e6aa72f",
-      "title_en": "Cargo iQ launches new Smart Data Platform to benchmark air cargo performance",
-      "summary_en": "Cargo iQ has launched its new Smart Data platform, enabling members to benchmark operational performance against community data and monitor data quality across the air cargo shipment lifecycle.",
+      "slug": "pactl-security-management-uplift-with-iata-sems-certification-f37bdf65",
+      "title_en": "PACTL security management uplift with IATA SeMS certification",
+      "summary_en": "Shanghai Pudong International Airport Cargo Terminal Co., Ltd. (PACTL) and its subsidiary PACTL WEST have each obtained the IATA Security Management System (SeMS) Certification, becoming the first air cargo terminal operators on the Chinese mainland to achieve this recognition.",
       "blocks_en": [
         {
           "type": "p",
-          "text": "Cargo iQ has launched its new Smart Data platform, enabling members to benchmark operational performance against community data and monitor data quality across the air cargo shipment lifecycle."
+          "text": "Shanghai Pudong International Airport Cargo Terminal Co., Ltd. (PACTL) and its subsidiary PACTL WEST have each obtained the IATA Security Management System (SeMS) Certification, becoming the first air cargo terminal operators on the Chinese mainland to achieve this recognition."
         },
         {
           "type": "p",
-          "text": "The platform uses the Cargo iQ Shipment Route Map data to provide actionable insights through individual member dashboards and Scorecards, a Tiers matrix to monitor their improvement journey, and analytics for congruence advancement."
+          "text": "‘The certification marks an important milestone in PACTL’s ongoing efforts to strengthen its security management framework and embed a systematic, proactive approach to security risk management across its operations,’ PACTL commented."
         },
         {
           "type": "p",
-          "text": "“Data alone does not create transparency, but a common standard applied to every dataset does,” said Marie Seco-Köppen, Executive Director, Cargo iQ."
+          "text": "Developed by IATA, the SeMS Certification program provides a structured framework for evaluating and continuously improving an organisation’s security management system."
         },
         {
           "type": "p",
-          "text": "“When everyone is measured the same way, data becomes insight, benchmarking becomes meaningful, and improvement becomes measurable.”"
+          "text": "It promotes a data-driven approach to identifying and managing security risks, threats and vulnerabilities, while strengthening security oversight and organisational accountability."
         },
         {
           "type": "p",
-          "text": "The data will be used to monitor membership performance and inform work on digitalisation, training, and standards, while supporting Cargo iQ’s four pillars for industry collaboration and quality management."
+          "text": "PACTL has established an integrated security management framework that embeds security responsibilities, risk management and performance monitoring across all levels of the organisation."
         },
         {
           "type": "p",
-          "text": "“Smart Data allows members to move beyond reviewing milestone data in isolation and carry out deep-dive analysis in the context of the wider network,” said Franziska Merz, Head of Operational Excellence, Lufthansa Cargo."
+          "text": "Supported by the Security Monitoring Centre (SMC), which provides 24/7 site-wide security oversight and incident monitoring, the framework is reinforced by regular security training and awareness programs, as well as established procedures for risk assessment, incident reporting and corrective action."
         },
         {
           "type": "p",
-          "text": "“It helps provide complete transparency of the members’ service commitments, providing the membership with a more informed basis for improvement initiatives shaped by what the operational data reveals.”"
+          "text": "Together, these measures help foster a proactive security culture across daily operations."
+        },
+        {
+          "type": "quote",
+          "text": "“Achieving the IATA SeMS Certification reflects our commitment to building a systematic and proactive approach to security management. From risk identification and assessment to the implementation of mitigation measures and continuous improvement, we have established a range of mechanisms to strengthen security management across our operations. The achievement also reflects the dedication and coordinated efforts of our teams at PACTL and PACTL WEST,” noted Lu Min, Deputy General Manager in charge of Safety, Security and Technical Engineering at PACTL. “An effective Security Management System is essential to strengthening security resilience in the air cargo industry. By adopting a structured and proactive approach to identifying and managing security risks, organisations can strengthen their security oversight and foster a culture of continuous improvement. PACTL and PACTL WEST’s achievement reflects their commitment to advancing security management in air cargo operations, and we congratulate both teams on this milestone,” said Frederic Leger, IATA’s Senior Vice President, Products & Services. “Security is fundamental to reliable air cargo operations and an essential part of the service we provide to our airline and logistics partners. This certification reinforces our commitment to high operational standards and strengthens the confidence our customers place in PACTL. We will continue to enhance our capabilities and work closely with our partners to support the evolving needs of the air cargo industry,” added Carsten Hernig, Deputy General Manager, VP Sales & Marketing and Production at PACTL."
         },
         {
           "type": "p",
-          "text": "The platform serves airlines, freight forwarders, ground handling agents, and IT system providers, with further development planned to extend its coverage to airports and road feeder service providers."
+          "text": "For PACTL, security management is not only about meeting requirements, but also about providing a reliable operating environment for airlines and logistics partners. A systematic approach to security helps strengthen operational resilience and supports the continuity and reliability of cargo handling services."
         },
         {
           "type": "p",
-          "text": "The platform also incorporates Cargo iQ’s Excellence Tower dashboards, providing community and tailored industry insights into shipment performance and data quality."
-        },
-        {
-          "type": "p",
-          "text": "The next phase of development will focus on enhancements to the trade lane analyses, service extensions through daily API feeds, and publishing industry insights for the wider community, with AI-enabled capabilities planned for the platform’s longer-term development."
+          "text": "Through this achievement, PACTL reaffirms its broader commitment to Safety Always and continuous improvement, further strengthening the security foundation that supports their air cargo handling operations."
         }
       ],
-      "category": "capacity",
-      "published": "2026-12-15T17:36:03+08:00",
-      "source": "Payload Asia",
-      "source_url": "https://payloadasia.com/2026/12/cargo-iq-launches-smart-data-platform-benchmark-air-cargo-performance",
+      "category": "markets",
+      "published": "2026-12-17T17:50:21+08:00",
+      "source": "Air Cargo Week",
+      "source_url": "https://aircargoweek.com/pactl-security-management-uplift-with-iata-sems-certification",
       "reading_minutes": 3,
-      "cover_image": "/assets/news/cargo-iq-launches-new-smart-data-platform-to-benchmark-air-cargo-2e6aa72f-0.webp",
+      "cover_image": "/assets/about/cap_load_side.webp",
+      "region": "china",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 487
+    },
+    {
+      "slug": "fedex-atlas-air-to-help-vietnam-airlines-develop-air-cargo-busin-12d1c8f6",
+      "title_en": "FedEx, Atlas Air to help Vietnam Airlines develop air cargo business",
+      "summary_en": "FedEx and Atlas Air are actively seeking to expand air cargo business in Vietnam, a fast-growing economy and exporter in Southeast Asia, including through the establishment of framework discussion agreements with Vietnam Airlines that could lead to freighter contracts and other logistics collaboration.",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "FedEx and Atlas Air are actively seeking to expand air cargo business in Vietnam, a fast-growing economy and exporter in Southeast Asia, including through the establishment of framework discussion agreements with Vietnam Airlines that could lead to freighter contracts and other logistics collaboration."
+        },
+        {
+          "type": "p",
+          "text": "Both companies this week signed memoranda of understanding with Vietnam Airlines in Miami in which they agreed to explore opportunities to collaborate on advancing air cargo logistics infrastructure and services in Vietnam."
+        },
+        {
+          "type": "p",
+          "text": "The announcements coincided with the signing of a trade agreement between the United States and Vietnam on Monday at the G20 Summit in Miami. The deal includes an end to nearly all tariffs on American goods and the previously announced purchase of 20 Boeing 777 passenger jets by another Vietnamese airline."
+        },
+        {
+          "type": "p",
+          "text": "Potential areas of collaboration between FedEx ( NYSE: FDX ) and Vietnam Airlines include the development of express cargo terminals in Vietnam. Atlas Air said discussions will focus on how it can support Vietnam Airline’s global growth, including through aircraft leasing and freighter-as-a-service agreements, expertise on how to develop a freighter fleet and network, and offering cargo capacity on Atlas Air-operated flights."
+        },
+        {
+          "type": "p",
+          "text": "Vietnam is an important market for FedEx and Atlas Air."
+        },
+        {
+          "type": "p",
+          "text": "In an application to the U.S. Department of Transportation last week seeking more flying rights between Hong Kong and the Philippines, FedEx also indicated that it intends to operate four freighter aircraft on that route with an intermediate stop in Ho Chi Minh City, the largest city in Vietnam to support growing freight volumes and improve network efficiency."
+        },
+        {
+          "type": "p",
+          "text": "FedEx is the largest all-cargo carrier in the world and Atlas Air is the largest operator of Boeing 747 cargo jets, with a total fleet in excess of 100 aircraft."
+        },
+        {
+          "type": "p",
+          "text": "Last month, Atlas Air CEO Michael Steen met in Hanoi with senior leaders from Vietnam’s government and aviation sector to discuss strengthening aviation and logistics cooperation to support Vietnam’s goal of becoming a leading regional logistics hub. New York-based Atlas Air is one of the largest freight operators in the country."
+        },
+        {
+          "type": "p",
+          "text": "Vietnam doesn’t have a domestic all-cargo airline. One possibility that could arise from future discussions is for Vietnam Airlines to use its domestic passenger fleet to feed shipments from around the country to FedEx and Atlas Air for onward transportation to export markets."
+        },
+        {
+          "type": "p",
+          "text": "Vietnam’s national flag carrier operates more than 100 passenger aircraft, including Boeing 787 Dreamliners and Airbus A350s, connecting 22 domestic and 43 international destinations across 23 countries."
+        },
+        {
+          "type": "h2",
+          "text": "Trade growth and logistics needs in Vietnam"
+        },
+        {
+          "type": "p",
+          "text": "Vietnam has become a major U.S. trading partner over the past decade, with imports of Vietnamese goods growing by a factor of five to $194 billion in 2025. The U.S. trade deficit with Vietnam reached $178 billion last year and widened to $225 billion for the first 10 months of this year, according to U.S. Census Bureau figures."
+        },
+        {
+          "type": "p",
+          "text": "Vietnamese President To Lam at the G20 said he wants his country to be a home for U.S. business investment."
+        },
+        {
+          "type": "p",
+          "text": "Officials also are looking for outside help to address high logistics costs, which stand at an estimated 16% to 17% of GDP, nearly twice that of Singapore (8.5%) and above the global average of 11.6%. By comparison, U.S. business costs for logistics services last year were 7.8%, down from 8.7% in 2024, according to the Council of Supply Chain Management Professionals. Economists say countries with more efficient logistics systems are more competitive."
+        },
+        {
+          "type": "p",
+          "text": "Vietnam has emerged as a manufacturing export alternative to China and a large e-commerce market in recent years. In response, the country has expanded its freight transportation infrastructure, but transport hubs are not well connected to each other and other modes. Experts say the country needs more integrated planning, investment, operations and data sharing between localities, transport providers and manufacturers to make logistics more efficient."
+        },
+        {
+          "type": "p",
+          "text": "Vietnam’s government last October issued a long-term national logistics development strategy with the goal of expanding its logistics services sector by 12% to 15% annually over the next decade, cutting logistics costs to between 12% and 15% of GDP, and building five to 10 international logistics hubs. Vietnam plans to upgrade multimodal transport networks, modernize logistics hubs in key economic zones, and expand free trade zones. Infrastructure priorities include roads, railways, inland waterways, airports, seaports, container depots, e-commerce handling centers, smart warehouses, and agricultural logistics hubs."
+        },
+        {
+          "type": "p",
+          "text": "The strategy also calls for policies to encourage investment from multinational manufacturers and logistics providers."
+        },
+        {
+          "type": "p",
+          "text": "The potential FedEx and Atlas Air collaboration with Vietnam Airlines could help ease logistics bottlenecks, support growing trade volumes and strengthen Vietnam’s position as a regional manufacturing and export hub, the companies said."
+        },
+        {
+          "type": "p",
+          "text": "“This Memorandum of Understanding with FedEx marks an important step in our cargo development strategy. By leveraging our complementary strengths, expertise and networks, we aim to enhance operational capabilities, build an integrated and internationally connected air cargo and logistics ecosystem, unlock greater market potential and support Vietnam’s emergence as a major regional aviation and logistics hub,” said Nguyen The Bao, executive vice president of Vietnam Airlines, in a news release."
+        },
+        {
+          "type": "p",
+          "text": "Last summer, FedEx and China Southern Airlines announced plans to explore cargo cooperation."
+        }
+      ],
+      "category": "rates",
+      "published": "2026-12-16T23:25:22+08:00",
+      "source": "FreightWaves",
+      "source_url": "https://www.freightwaves.com/news/fedex-atlas-air-to-help-vietnam-airlines-develop-air-cargo-business",
+      "reading_minutes": 4,
+      "cover_image": "/assets/about/route_deck.webp",
+      "region": "asia-global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 847
+    },
+    {
+      "slug": "airfreight-growth-faces-a-tougher-economic-environment-871035b4",
+      "title_en": "Airfreight growth faces a tougher economic environment",
+      "summary_en": "Air cargo volumes are forecast to increase by 5 3 percent in 2026 but growth is expected to slow to 3 1 percent next year as the exceptional conditions supporting the market begin to ease The forecast from IATA’s December 2026 Global Outlook for Air Transport…",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Air cargo volumes are forecast to increase by 5.3 percent in 2026, but growth is expected to slow to 3.1 percent next year as the exceptional conditions supporting the market begin to ease. The forecast from IATA’s December 2026 Global Outlook for Air Transport reflects a market benefiting from demand for artificial intelligence-related equipment and disruption to maritime shipping, but facing a less favourable combination of energy prices, financing costs and geopolitical uncertainty."
+        },
+        {
+          "type": "p",
+          "text": "The underlying figures point to a substantial difference between the performance of individual cargo markets and the wider economic environment. Global merchandise trade is forecast to grow by 3.9 percent in 2026 and 4.1 percent in 2027, against global GDP growth of approximately 3 percent in both years. Investment in AI infrastructure has become an important source of trade expansion, supporting shipments of semiconductors, servers and related technology equipment."
+        },
+        {
+          "type": "p",
+          "text": "The value of trade in AI-enabling goods increased by 67 percent year on year in the first half of 2026, accounting for 47 percent of the increase in world merchandise trade by value. The concentration of growth in these products has helped airfreight outperform earlier expectations, particularly given their value and time-sensitive transportation requirements."
+        },
+        {
+          "type": "p",
+          "text": "IATA expects this investment-led demand to continue in 2027, although at a slower rate. The recent increase in volumes has been driven disproportionately by a relatively narrow category of goods. A slowdown in technology investment would therefore have a greater effect on air cargo than the headline merchandise trade forecast might suggest."
+        },
+        {
+          "type": "p",
+          "text": "AI investment provides an important source of demand The infrastructure expenditure underpinning technology-related freight demand extends beyond immediate procurement. BloombergNEF forecasts installed US data-centre power capacity of 118 GW by 2030, 52 percent above its December 2025 forecast. The figure indicates the scale of planned infrastructure investment, although the timing of equipment shipments will depend on power availability, grid connections and the execution of individual projects."
+        },
+        {
+          "type": "p",
+          "text": "Semiconductors, servers and associated equipment have benefited from the preference for air transport when delivery speed and supply-chain reliability are important. The continued expansion of data-centre infrastructure should therefore provide support for high-value air cargo, even as the exceptional growth recorded during 2026 moderates."
+        },
+        {
+          "type": "p",
+          "text": "The broader trade picture is less encouraging. Higher living costs are restricting household purchasing power in several economies, creating a risk that investment-related shipments will continue to outperform consumer goods. A prolonged imbalance would leave air cargo demand more dependent on technology spending and less broadly supported by household consumption."
+        },
+        {
+          "type": "p",
+          "text": "Global merchandise trade has also benefited from supply-chain adjustments following disruption in the Middle East. The World Trade Organization raised its 2026 forecast for merchandise trade growth to 3.9 percent, from 1.9 percent in March. The improvement reflected stronger AI investment and changes in supply-chain arrangements that helped businesses maintain trade flows despite disruption."
+        },
+        {
+          "type": "p",
+          "text": "Maritime disruption has altered airfreight economics The disruption to ocean shipping has provided another source of support for air cargo. Congestion, rerouting and capacity shortages increased the relative attractiveness of air transport for shipments where delivery times carried a commercial premium."
+        },
+        {
+          "type": "p",
+          "text": "Air cargo yields, including surcharges, averaged US$2.92 per kg during January–September 2026, an increase of 21.9 percent year on year. They reached US$3.23 per kg in April–May before easing to US$3.06 in September. Rates remained considerably higher than a year earlier."
+        },
+        {
+          "type": "p",
+          "text": "The relative price difference between air and sea freight also narrowed. IATA’s air-to-sea rate ratio fell from approximately 12.8 in April to 6.2 in September, principally because container freight rates increased. Airfreight consequently became less expensive relative to ocean transport, even though air cargo rates remained elevated."
+        },
+        {
+          "type": "p",
+          "text": "The change in relative pricing improved air transport’s position for time-sensitive shipments. However, the rate ratio alone does not establish how much freight transferred between the two modes."
+        },
+        {
+          "type": "p",
+          "text": "IATA expects the contribution from maritime disruption to diminish during 2027 as congestion and exceptional rerouting ease. This will remove part of the support behind elevated air cargo yields, potentially making it more difficult for operators to maintain the pricing achieved during 2026."
+        },
+        {
+          "type": "p",
+          "text": "The recovery in passenger services will add to that pressure. Passenger aircraft provide cargo capacity in their lower holds, and the restoration of international passenger networks should increase available belly capacity. Greater availability will give shippers more options but could reduce the pricing advantage enjoyed by dedicated freighter operators."
+        },
+        {
+          "type": "p",
+          "text": "Dedicated freighters supplied most of the additional international cargo traffic in the available 2026 year-to-date figures. Their cargo tonne-kilometres increased by 7.5 percent, compared with 2.8 percent for passenger belly capacity. Freighters added 7.8 billion CTK, against 2.1 billion for belly cargo, increasing their share of international demand to 58.6 percent."
+        },
+        {
+          "type": "p",
+          "text": "This reversed part of the shift towards passenger aircraft that followed the pandemic. It also showed the importance of freighter networks capable of serving cargo demand independently of passenger schedules."
+        },
+        {
+          "type": "p",
+          "text": "The restoration of Middle Eastern passenger connectivity is expected to increase belly capacity during 2027. Cargo volumes could consequently continue growing even as yields decline. IATA forecasts cargo revenue of US$192 billion in both 2026 and 2027, suggesting that higher volumes will broadly compensate for weaker freight pricing at the industry level."
+        },
+        {
+          "type": "p",
+          "text": "Trade policy is changing cargo distribution Customs changes in Europe affected Asia–Europe cargo flows during 2026. Traffic on the corridor contracted in July before returning to year-on-year growth of 3.1 percent in August. The recovery came entirely from passenger belly capacity, while dedicated freighter demand fell for a second consecutive month."
+        },
+        {
+          "type": "p",
+          "text": "China–Europe flight data showed a similar divergence. Growth in cargo-only flights nearly stalled during July and August, whereas mixed passenger-and-cargo services remained approximately 20 percent above the level recorded a year earlier."
+        },
+        {
+          "type": "p",
+          "text": "The adjustments may change how e-commerce shipments enter air cargo networks. IATA identifies greater use of consolidated general cargo and local warehousing as possible responses by shippers, platforms and airlines adapting to the new customs arrangements."
+        },
+        {
+          "type": "p",
+          "text": "For freight forwarders and logistics providers, the implications extend beyond the choice of aircraft."
+        },
+        {
+          "type": "p",
+          "text": "Changes in customs procedures and distribution arrangements can affect consolidation, shipment routing and the location at which goods enter local distribution networks. The available evidence points to uneven adaptation across the Europe–Asia market, with the recovery in aggregate traffic concealing continued weakness in dedicated freighter demand."
+        },
+        {
+          "type": "p",
+          "text": "Geopolitical disruption presents a separate operational constraint. Airspace restrictions and closures have removed or severely constrained approximately 3.5 million sq km of airspace, an area slightly larger than India. The resulting concentration of traffic into fewer available corridors increases flight distances and congestion, affecting fuel consumption, crew requirements and aircraft utilisation."
+        },
+        {
+          "type": "p",
+          "text": "IATA estimates that restrictions affecting Middle Eastern airspace can increase effective distances on affected routes by approximately 5–20 percent. Operating costs may rise by 2–10 percent, equivalent to around US$10–45 per passenger."
+        },
+        {
+          "type": "p",
+          "text": "The additional expense is unevenly distributed between carriers, depending on their geographical position, network structure and access to alternative routes. Longer flight times can also reduce aircraft productivity by affecting schedules and the number of rotations an aircraft can operate."
+        },
+        {
+          "type": "p",
+          "text": "Cargo operations face further exposure through delays to aircraft components, engines and maintenance materials. Military demand also competes with civil aviation for aerospace manufacturing capacity and critical components."
+        },
+        {
+          "type": "p",
+          "text": "The Strait of Hormuz and Bab-el-Mandab remain important variables in the regional outlook. IATA’s Middle East forecast assumes that disruption eases, but prolonged restrictions could redirect further volumes towards airfreight. The region’s role as a transfer hub linking Asia, Europe and Africa means that disruption can affect cargo flows well beyond the immediate area."
+        },
+        {
+          "type": "p",
+          "text": "Fuel costs remain a major threat to airline economics The increase in jet fuel prices during 2026 has added substantial pressure to airline operating costs."
+        },
+        {
+          "type": "p",
+          "text": "Between January and November, global jet fuel prices increased by 98 percent, compared with a 58 percent rise in Brent crude. The difference pushed the jet fuel crack spread above US$90 per barrel."
+        },
+        {
+          "type": "p",
+          "text": "The increase added approximately US$120 billion to airlines’ fuel bills during the first 11 months of 2026. Disruption to refinery output, reduced availability of refined products, higher insurance and freight costs, and longer tanker routes contributed to the divergence between crude and jet fuel prices."
+        },
+        {
+          "type": "p",
+          "text": "IATA forecasts an average jet fuel price of US$162 per barrel in 2027, compared with US$156 in 2026."
+        },
+        {
+          "type": "p",
+          "text": "Brent crude is expected to average US$102 per barrel, leaving a projected crack spread of approximately US$60."
+        },
+        {
+          "type": "p",
+          "text": "The industry’s total fuel expenditure is forecast to increase from US$372 billion in 2026 to US$438 billion in 2027. Fuel would account for 34.3 percent of operating costs, compared with 31.9 percent in 2026."
+        },
+        {
+          "type": "p",
+          "text": "The impact on individual airlines will depend partly on their fuel hedging arrangements. IATA estimates that existing contracts and hedging positions absorbed approximately 30–40 percent of the initial fuel-price shock at industry level. As lower-priced positions expire, more of the prevailing market cost will enter airline accounts."
+        },
+        {
+          "type": "p",
+          "text": "The delayed effect is particularly relevant to freight customers because fuel surcharges are frequently used to recover changes in operating costs. Continued pressure on fuel expenditure could therefore constrain the scope for lower freight rates, even as additional aircraft capacity becomes available."
+        },
+        {
+          "type": "p",
+          "text": "Non-fuel expenses are also increasing. Total airline cost per available tonne-kilometre rose by 16 percent in 2026, including a 47 percent increase in fuel cost per ATK. Non-fuel unit costs increased by a further 5 percent."
+        },
+        {
+          "type": "p",
+          "text": "IATA expects total cost per ATK to rise by another 5 percent in 2027, with fuel cost per ATK increasing by 12 percent. Maintenance expenses are a particular concern. Engine availability, spare-parts shortages and maintenance, repair and overhaul capacity continue to increase the cost of keeping aircraft serviceable."
+        },
+        {
+          "type": "p",
+          "text": "Aircraft deliveries are improving, but the global order backlog exceeds 18,000 aircraft, more than half the active fleet. The additional capital required to finance deliveries comes at a time when borrowing costs are at their highest since 2007."
+        },
+        {
+          "type": "p",
+          "text": "For freighter operators, aircraft acquisition and maintenance expenses are particularly important because dedicated cargo capacity requires substantial capital investment. The gradual improvement in aircraft availability should ease some capacity restrictions, but maintenance constraints and financing costs will continue to influence how quickly additional aircraft can enter service."
+        },
+        {
+          "type": "p",
+          "text": "The wider economy is becoming less forgiving Global GDP growth is expected to remain around 3 percent in 2027. That figure conceals a highly concentrated expansion, with only 32 countries expected to account for 95 percent of global GDP growth, compared with 54 in the International Monetary Fund’s April forecast."
+        },
+        {
+          "type": "p",
+          "text": "The concentration leaves international trade more exposed to economic conditions in a relatively small number of markets. Economies benefiting from technology investment, strong domestic demand and access to capital are performing differently from countries constrained by debt, weak currencies and higher energy costs."
+        },
+        {
+          "type": "p",
+          "text": "Global debt exceeded US$365 trillion in the first half of 2026, following an increase of US$10 trillion. More than US$30 trillion is approaching maturity. Higher interest rates are progressively increasing the cost of refinancing government and corporate borrowing, diverting resources away from investment and consumption."
+        },
+        {
+          "type": "p",
+          "text": "For airfreight, the consequences extend to both customers and service providers. Manufacturers facing higher financing costs may delay investment, while importers and distributors must manage more expensive inventory financing. Higher borrowing costs can also affect demand for the capital-intensive aircraft and infrastructure required to move freight."
+        },
+        {
+          "type": "p",
+          "text": "Currency movements add another complication. Fuel, aircraft leases, maintenance and many financing arrangements are denominated in US dollars. Airlines earning revenue predominantly in weaker local currencies face higher operating costs when their currencies depreciate."
+        },
+        {
+          "type": "p",
+          "text": "The pressure on household purchasing power presents a further risk to trade. Lower inflation does not reverse the cumulative increase in prices experienced during the preceding years. Food, housing, energy and transport continue to absorb a greater share of household budgets in many economies, leaving less available for discretionary expenditure."
+        },
+        {
+          "type": "p",
+          "text": "This matters to airfreight because consumer demand supports a wide range of international shipments. If households reduce purchases, the resulting weakness can spread through retailers, manufacturers, distributors and their transport providers. Investment in AI infrastructure currently provides a substantial counterweight, but it cannot be assumed to compensate indefinitely for weaker consumer demand across the wider economy."
+        },
+        {
+          "type": "p",
+          "text": "Geopolitical fragmentation is adding to the cost of international business. Trade restrictions, duplicated supply chains, industrial subsidies and longer transport routes can increase the amount of capital required to maintain production and distribution networks. Companies may hold more inventory or diversify sourcing arrangements, but these decisions also increase working-capital requirements."
+        },
+        {
+          "type": "p",
+          "text": "Environmental costs add to the operating burden Sustainable aviation fuel production is expected to increase from approximately 2.4 million tonnes in 2026 to 3.2 million tonnes in 2027. Even at that level, SAF would represent only 0.8 percent of global jet fuel consumption in 2026 and 1 percent in 2027."
+        },
+        {
+          "type": "p",
+          "text": "The price remains a substantial obstacle, as IATA assumes an average SAF price of US$3,090 per tonne in both years, equivalent to approximately 2.5 times the projected conventional jet fuel price in 2027."
+        },
+        {
+          "type": "p",
+          "text": "The additional cost associated with the SAF premium is forecast at US$4.4 billion across the airline industry in 2026 and US$5.8 billion in 2027. European and UK fuel mandates contribute to the higher prices paid in those markets."
+        },
+        {
+          "type": "p",
+          "text": "Carbon offsetting and emissions trading obligations will also increase expenditure. From 2027, 134 states are expected to participate in the Carbon Offsetting and Reduction Scheme for International Aviation (CORSIA), compared with 130 in 2026."
+        },
+        {
+          "type": "p",
+          "text": "IATA estimates that airline expenditure on CORSIA could rise from US$1.1–1.5 billion in 2026 to US$1.5–2.9 billion in 2027, depending on traffic levels and the price of eligible emissions units. European Economic Area airlines face additional expenditure under the EU Emissions Trading System."
+        },
+        {
+          "type": "p",
+          "text": "The industry is expected to purchase approximately 65 million allowances at an average price of €80 in 2026, generating an estimated cost of €5.2 billion. At a potential allowance price of €85 in 2027, annual expenditure could exceed €5.7 billion."
+        },
+        {
+          "type": "p",
+          "text": "These obligations form part of a wider increase in the cost of operating aircraft. For cargo airlines and logistics customers, the eventual commercial effect will depend on how carriers incorporate additional expenditure into freight rates and surcharges."
+        },
+        {
+          "type": "p",
+          "text": "Volume growth will not necessarily protect margins IATA’s forecast of 307 billion CTK in 2027, compared with 297.7 billion in 2026, represents continued expansion in global air cargo demand. Freight carried by air is expected to increase from 73.7 million tonnes to 75.7 million tonnes."
+        },
+        {
+          "type": "p",
+          "text": "The nominal freight rate is forecast to decline by 3 percent, from 64.4 US cents per CTK in 2026 to 62.5 cents in 2027. The cargo load factor is also expected to edge down, from 46.7 percent to 46.2 percent, as capacity becomes more readily available."
+        },
+        {
+          "type": "p",
+          "text": "The financial implications extend beyond the cargo division. Airlines are forecast to generate net profit of US$21.6 billion in 2026, falling to US$13.9 billion in 2027. The net profit margin is expected to decline from 1.8 percent to 1.1 percent."
+        },
+        {
+          "type": "p",
+          "text": "Cargo revenue is projected to remain at US$192 billion across both years, providing a source of income as passenger-market cost recovery becomes more difficult. Its contribution will be particularly relevant to full-service carriers operating widebody networks, although the revenue diversification does not necessarily translate into a separate cargo profitability premium."
+        },
+        {
+          "type": "p",
+          "text": "The underlying economic assumptions leave little room for unexpected increases in operating costs or a substantial deterioration in trade. A prolonged Middle East conflict would weaken the merchandise trade outlook, while slower AI investment would remove one of the strongest sources of recent air cargo demand."
+        },
+        {
+          "type": "p",
+          "text": "The industry therefore enters 2027 with further growth forecast, but with less support from the temporary conditions that helped drive the exceptional performance of 2026. The combination of moderating yields, additional belly capacity and higher operating expenditure will determine how much of that volume growth translates into financial returns."
+        }
+      ],
+      "category": "rates",
+      "published": "2026-12-17T19:17:05+08:00",
+      "source": "Air Cargo Week",
+      "source_url": "https://aircargoweek.com/air-cargo-growth-tougher-economic-environment",
+      "reading_minutes": 12,
+      "cover_image": "/assets/about/route_deck.webp",
       "region": "global",
       "translation": "untranslated",
       "zh_translated": false,
-      "word_count": 277
+      "word_count": 2664
     },
     {
       "slug": "oman-air-and-astral-aviation-sign-mou-to-strengthen-air-cargo-co-695be005",
@@ -510,279 +672,709 @@
       "word_count": 362
     },
     {
-      "slug": "boeing-wins-tentative-777-8-order-from-uzbekistan-s-my-freighter-c1db59e5",
-      "title_en": "Boeing wins tentative 777-8 order from Uzbekistan’s My Freighter",
-      "summary_en": "My Freighter, a startup cargo airline based in Tashkent, Uzbekistan, said Monday it has signed a non-binding letter of intent to purchase five Boeing 777-8 next generation to expand its international route network and cargo capabilities.",
+      "slug": "emirates-skycargo-expands-freighter-network-to-68-destinations-d52c8615",
+      "title_en": "Emirates SkyCargo expands freighter network to 68 destinations",
+      "summary_en": "Emirates SkyCargo is expanding its global freighter network with new services across Africa, Europe and Asia in December, taking its network coverage to 68 destinations from just over 40 in March 2026.",
       "blocks_en": [
         {
           "type": "p",
-          "text": "My Freighter, a startup cargo airline based in Tashkent, Uzbekistan, said Monday it has signed a non-binding letter of intent to purchase five Boeing 777-8 next generation to expand its international route network and cargo capabilities."
+          "text": "Emirates SkyCargo is expanding its global freighter network with new services across Africa, Europe and Asia in December, taking its network coverage to 68 destinations from just over 40 in March 2026."
         },
         {
           "type": "p",
-          "text": "My Freighter currently operates a fleet of 10 Boeing 767-300 freighters, all leased from Ohio-based Air Transport Services Group , and one 757 freighter."
+          "text": "The expansion follows the induction of 10 freighters into its fleet since March, including eight new Boeing 777-F production freighters and two converted Boeing 777-300ERSF freighters. As of December 2026, the airline operates 21 Boeing 777 freighters."
         },
         {
           "type": "p",
-          "text": "The transaction is the latest move by Boeing ( NYSE: BA ) to close the gap with Airbus in orders for new-model large freighter aircraft. Two weeks ago, FedEx announced it would take eight 777-8 freighters , along with some current model planes, to modernize its fleet. Once finalized, the My Freighter order will grow Boeing’s orderbook for the 777-8 to 105 aircraft, compared to 115 orders at Airbus for the new A350 freighter."
+          "text": "In Africa, Emirates SkyCargo will launch a freighter service connecting Addis Ababa in Ethiopia and Entebbe in Uganda with Dubai from December 21. The new route follows the recent introduction of a weekly freighter service to Lusaka in Zambia and Harare in Zimbabwe."
         },
         {
           "type": "p",
-          "text": "Boeing says the first delivery of a 777-8 will take place in late 2028, but the plane is already years behind schedule and ongoing certification delays could push production into 2029 or beyond. But a new durability problem with a seal in the aircraft’s dedicated GE9X engine could cause further development delays for the 777-8 and 777-9 passenger variants, as The Air Current reported ."
+          "text": "These services will support the movement of perishables, manufactured goods and other commodities from Africa to international markets through the airline's Dubai hub."
         },
         {
           "type": "p",
-          "text": "Since commencing operations in 2019 with two chartered Boeing freighters, My Freighter has grown to connect key markets across Asia, Europe, Africa and the Middle East. It began flying under its own operating certificate in 2023."
+          "text": "The carrier is also introducing a new freighter rotation connecting Dubai, Casablanca in Morocco and Paris in France from December 17. The service will provide additional dedicated cargo capacity between North Africa and Europe, supplementing existing bellyhold operations."
         },
         {
           "type": "p",
-          "text": "The 777-8 will give My Freighter long-haul capabilities and greater capacity than possible with the 767s, allowing it to enter new markets."
+          "text": "In Asia, Emirates SkyCargo will introduce a weekly freighter service to Colombo in Sri Lanka from December 19. It will also launch a weekly service connecting Dubai with Phnom Penh in Cambodia from December 21."
         },
         {
           "type": "p",
-          "text": "“We see significant long-term opportunities in global air cargo, particularly given Central Asia’s strategic location at the crossroads of major international trade routes. The selection of Boeing’s next-generation freighter reflects our ambition to further expand our global reach, strengthen our competitive position and contribute to Uzbekistan’s development as a major international logistics hub,” said Abdulaziz Abdurakhmanov, founder and CEO of parent company Centrum Holding, in a news release announcing the order."
+          "text": "The new services will improve cargo connectivity between South and Southeast Asia through Dubai, supporting shipments from the region's manufacturing and export sectors."
         },
         {
           "type": "p",
-          "text": "Demand for widebody freighters is strong because air cargo volumes continue to increase annually at a time when the Ukraine and Iran wars are restraining capacity by forcing airlines to take longer routes and aircraft manufacturers face production backlogs due to engine and other issues. Slower passenger production impacts freight because passenger aircraft carry nearly 50% of total global cargo volumes and as airlines hold onto existing planes longer there are fewer units available for the cargo conversion market. Capacity is expected to tighten further because a large portion of the widebody freighter fleet is aging and likely to be retired, analysts say."
+          "text": "The new Asian services will be operated using Boeing 777-300ERSF converted freighters. Emirates SkyCargo became the first global airline cargo carrier to operate this aircraft type in July and has inducted two converted freighters into its fleet."
+        },
+        {
+          "type": "p",
+          "text": "The converted freighter has a payload capacity of 100 tonnes and cargo volume of 811 cubic metres. It is designed to carry volumetric shipments, including perishables, e-commerce goods and other high-volume cargo."
+        },
+        {
+          "type": "p",
+          "text": "Badr Abbas, divisional senior vice-president of Emirates SkyCargo, said the addition of 10 freighters had helped the airline expand its network, connect more markets and offer customers greater capacity and flexibility."
+        },
+        {
+          "type": "p",
+          "text": "He said the airline would continue expanding its operations in 2027, with more aircraft expected to join its fleet."
+        },
+        {
+          "type": "p",
+          "text": "Emirates SkyCargo is also increasing frequencies on existing routes to meet customer demand and strengthen connections between major trading hubs."
+        },
+        {
+          "type": "p",
+          "text": "The airline is adding a second weekly transpacific freighter service connecting Hanoi, Anchorage as a technical stop, Chicago and Dubai from December 17. It will also introduce another transpacific freighter service in early 2027, connecting Dubai, Hong Kong, Anchorage and Chicago."
+        },
+        {
+          "type": "p",
+          "text": "Both services will use Boeing 777-F production freighters. The additional flights will improve cargo connectivity between manufacturing centres in East and Southeast Asia and North America, taking the number of weekly freighter flights to Chicago to seven."
+        },
+        {
+          "type": "p",
+          "text": "From December 18, the airline will introduce a second weekly freighter service between Los Angeles and Dubai, adding 100 tonnes of weekly cargo capacity. The new Friday service will be operated by a Boeing 777-F production freighter and will support shipments of aerospace components, high-tech electronics, pharmaceuticals and other commodities."
+        },
+        {
+          "type": "p",
+          "text": "In South America, Emirates SkyCargo will introduce a sixth weekly freighter flight to Sao Paulo in Brazil from December 19. The service will operate on a rotation connecting Dubai and Hong Kong."
+        },
+        {
+          "type": "p",
+          "text": "The airline had earlier added seven additional weekly freighter flights to various destinations in South America to strengthen trade flows to and from the continent."
+        },
+        {
+          "type": "p",
+          "text": "In China, Emirates SkyCargo will introduce two additional weekly freighter flights to Zhengzhou from early 2027. The services will provide more capacity for high-tech goods, e-commerce shipments and other manufactured products."
+        },
+        {
+          "type": "p",
+          "text": "The additional flights follow earlier expansions across East and Southeast Asia in 2026, including increased frequencies to Hong Kong, Tokyo Narita and Taipei."
+        },
+        {
+          "type": "p",
+          "text": "The airline said its growing fleet of production and converted freighters, combined with bellyhold capacity across Emirates' passenger network, would provide customers with dedicated cargo capacity and access to its global network."
+        }
+      ],
+      "category": "capacity",
+      "published": "2026-12-17T20:16:04+08:00",
+      "source": "STAT Trade Times",
+      "source_url": "https://www.stattimes.com/air-cargo/emirates-skycargo-expands-freighter-network-to-68-destinations-12918861",
+      "reading_minutes": 3,
+      "cover_image": "/assets/news/emirates-skycargo-expands-freighter-network-to-68-destinations-d52c8615-0.webp",
+      "region": "asia-global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 641
+    },
+    {
+      "slug": "pharmaceutical-airfreight-puts-reliability-front-and-centre-7e86f153",
+      "title_en": "Pharmaceutical airfreight puts reliability front and centre",
+      "summary_en": "A delayed pharmaceutical shipment can disrupt treatment schedules, generate substantial financial losses and, in some cases, prevent patients receiving medicines. The consequences are putting supply chain performance under greater scrutiny from pharmaceutical manufacturers.",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Manufacturers are placing greater emphasis on disruption planning, equipment availability and temperature integrity as advanced pharmaceutical therapies create more demanding transport requirements."
+        },
+        {
+          "type": "p",
+          "text": "A delayed pharmaceutical shipment can disrupt treatment schedules, generate substantial financial losses and, in some cases, prevent patients receiving medicines. The consequences are putting supply chain performance under greater scrutiny from pharmaceutical manufacturers."
+        },
+        {
+          "type": "p",
+          "text": "“Supply chain resilience is now firmly a boardroom priority for pharmaceutical manufacturers because they know disruption can have significant knock-on consequences,” Niklas Adamsson, Regional President EMEA at Envirotainer, stated Freight rates and transit times remain relevant when manufacturers select logistics partners, but the ability to anticipate disruption and protect temperature integrity is carrying greater weight in procurement decisions."
+        },
+        {
+          "type": "p",
+          "text": "Alternative routes, temperature-controlled equipment and contingency arrangements need to be established before a shipment enters the network. Once a flight is grounded or a route closes, the scope for recovery can be limited, particularly where alternative airports lack suitable handling facilities."
+        },
+        {
+          "type": "p",
+          "text": "“We’re seeing a shift from responding to disruption towards planning for it before shipments even begin,” Adamsson explained. “Working closely with airlines and ground handlers to agree contingency arrangements in advance also gives logistics teams more options when unexpected events threaten a delivery.”"
+        },
+        {
+          "type": "p",
+          "text": "AI and capacity forecasting Artificial intelligence could help providers identify potential disruption by analysing historical shipment data alongside weather forecasts and operational information. Adamsson also sees opportunities in forecasting demand and positioning temperature-controlled equipment before production schedules change."
+        },
+        {
+          "type": "p",
+          "text": "“AI offers an opportunity to turn that insight into earlier warnings and more informed decisions,” Adamsson continued. However, the challenge is obtaining a sufficiently complete picture of the shipment. Manufacturers, forwarders, airlines and ground handlers often retain information in separate systems, leaving gaps in visibility when cargo changes hands."
+        },
+        {
+          "type": "p",
+          "text": "Better data sharing and clearer communication between operators are therefore necessary if predictive systems are to provide reliable information across the journey."
+        },
+        {
+          "type": "p",
+          "text": "“Think of the supply chain as a relay race. Each participant might perform their section perfectly, but if the handover goes wrong, the whole process suffers,” he outlined."
+        },
+        {
+          "type": "p",
+          "text": "Advanced therapies change the transport equation Biologics, cell and gene therapies and mRNA-based medicines are expanding the range of temperature, handling and delivery requirements that pharmaceutical airfreight networks must accommodate. Some products have limited shelf lives, while patient-specific therapies can be tied to individual treatment schedules, leaving little room for recovery when a shipment is delayed."
+        },
+        {
+          "type": "p",
+          "text": "Manufacturers will need transportation strategies suited to individual products rather than relying exclusively on established distribution models. Specialist handling facilities and temperature-controlled infrastructure remain unevenly distributed, particularly outside major pharmaceutical hubs."
+        },
+        {
+          "type": "p",
+          "text": "“While existing infrastructure can support many of their requirements, the industry isn’t yet equipped to handle them consistently across every market,” Adamsson laid out. “Many of these medicines have demanding temperature requirements, while others have very limited shelf lives, leaving little room for delays. For certain cell and gene therapies, shipments are also tied to individual patients and specific treatment schedules, meaning any disruption could directly affect patient care.”"
+        },
+        {
+          "type": "p",
+          "text": "The economics of protection The clinical and financial consequences of a failed delivery are influencing how manufacturers assess transportation expenditure. Specialist equipment and handling capabilities require investment, but the additional cost needs to be justified by measurable improvements in product protection."
+        },
+        {
+          "type": "p",
+          "text": "Logistics providers therefore face pressure to demonstrate the value of their equipment and services against the potential costs of temperature excursions, replacement product and missed treatment windows. Reliability is becoming part of the commercial proposition rather than simply an operational performance measure."
+        },
+        {
+          "type": "p",
+          "text": "“Manufacturers may be willing to pay a premium for these services, but they’ll expect clear evidence that the additional cost reduces the risk of product loss or treatment disruption,” Adamsson outlined."
+        },
+        {
+          "type": "p",
+          "text": "Temperature risks at handover Airport loading, transfers between facilities and ground transportation remain vulnerable stages. Shipments can encounter extreme temperatures on airport tarmacs, wait for admission to controlled storage or experience delays in vehicles without suitable temperature management."
+        },
+        {
+          "type": "p",
+          "text": "“Some of the biggest vulnerabilities in pharmaceutical airfreight occur when shipments change hands,” Adamsson said. “Coordinating these movements can be difficult when responsibility passes between different operators.”"
+        },
+        {
+          "type": "p",
+          "text": "Temperature-controlled equipment and monitoring need to be supported by consistent handling procedures, trained personnel and clear responsibility at each transfer point. A qualified shipping solution cannot compensate for incorrect handling or gaps in operational coordination."
+        },
+        {
+          "type": "p",
+          "text": "“More consistent handling procedures and clearer ownership at critical handover points are equally important, alongside regular training for ground handling teams. The aim is to prevent avoidable mistakes at the points where medicines are most exposed,” he outlined."
+        },
+        {
+          "type": "p",
+          "text": "Capacity and regional networks Closer airline partnerships and dedicated pharmaceutical corridors are expected to develop further, particularly on established routes with consistent demand. However, specialist aircraft will not necessarily provide the answer in every market. The positioning and availability of temperature-controlled containers remain central to maintaining capacity when manufacturers change production schedules."
+        },
+        {
+          "type": "p",
+          "text": "“Predictable capacity isn’t just about having enough temperature-controlled containers. It’s about making sure they’re available where and when manufacturers need them,” Adamsson explained.."
+        },
+        {
+          "type": "p",
+          "text": "Limited flight connections, unreliable infrastructure and inadequate local cold chain capabilities create additional complications in underserved markets. Multiple transfers and longer journeys increase exposure to delays, while customs procedures and onward transportation vary considerably between destinations."
+        },
+        {
+          "type": "p",
+          "text": "“I expect to see further investment in regional pharmaceutical gateways across Asia and the Middle East, alongside efforts to strengthen cold chain infrastructure in Africa and Latin America. However, investment needs to reflect local demand. The goal should be a network that connects established pharmaceutical hubs with regional facilities, making it easier to serve new markets without compromising existing operations,” he concluded."
+        }
+      ],
+      "category": "rates",
+      "published": "2026-12-17T19:45:03+08:00",
+      "source": "Air Cargo Week",
+      "source_url": "https://aircargoweek.com/pharmaceutical-airfreight-reliability-front-centre",
+      "reading_minutes": 4,
+      "cover_image": "/assets/about/route_deck.webp",
+      "region": "global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 915
+    },
+    {
+      "slug": "air-cargo-s-resilience-and-fragility-tiaca-chair-roos-bakker-s-2-6774a8ae",
+      "title_en": "Air cargo’s resilience and fragility: TIACA Chair Roos Bakker’s 2026 reflection",
+      "summary_en": "The air cargo sector’s success is defined by its ability to demonstrate market agility, resilience and operational collaboration. 2026 has been a year of challenges but from this perspective a year of success in navigating these and keeping global trade flowing.",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "The air cargo sector’s success is defined by its ability to demonstrate market agility, resilience and operational collaboration. 2026 has been a year of challenges but from this perspective a year of success in navigating these and keeping global trade flowing."
+        },
+        {
+          "type": "p",
+          "text": "The International Air Cargo Association (TIACA) has called for the industry to pull together in these times of change. Operational resilience is now of paramount importance."
+        },
+        {
+          "type": "p",
+          "text": "“2026 was the year in which our industry showed both how resilient and how fragile it is. On 28 February, military strikes closed Gulf airspace and removed roughly 12 percent of global air cargo capacity overnight. Jet fuel prices doubled, and AI hardware filled the aircraft that were left. The result was a market with almost no slack, where a single disruption, such as the FAA [Federal Aviation Administration] ground stop on 13 November, can halt flows,” Roos Bakker, Chair of TIACA outlined."
+        },
+        {
+          "type": "p",
+          "text": "“At the same time, growth was carried by high-value goods rather than by a broad shift from sea to air. My main lesson is that resilience is no longer a slogan. It is an operational requirement, and the whole chain shares responsibility for it.”"
+        },
+        {
+          "type": "p",
+          "text": "Differing viewpoints from the chain This was evident following the association’s Air Cargo Forum 2026 in Miami, Florida, where industry leaders from every link in the air cargo supply chain came together to discuss how the sector could best position itself for the years ahead."
+        },
+        {
+          "type": "p",
+          "text": "“For carriers fuel prices rose by 111 percent year on year while yields rose by only 26 percent. That squeezes freighter economics, despite historically strong demand. For shippers, their message in Miami was clear. Forwarders who help when things go wrong will be rewarded at the next contract round. Boeing pointed to the imbalance between lavish new passenger terminals and cargo terminals and cargo theft, trade volatility and the modernisation of security were named as challenges that do not stop at any border,” Bakker highlighted."
+        },
+        {
+          "type": "p",
+          "text": "The TIACA community demonstrated how all stakeholders are affected by varying challenges but while the mood was tangibly upbeat, there is a practical concern regarding how the demand for airfreight can be serviced."
+        },
+        {
+          "type": "p",
+          "text": "A year of change This year also saw change within TIACA itself. Director General Mammen Tharakan took over the reins from Glyn Hughes in August. Hughes had served in the role for five years since 2021, and before this pent six years as global head of cargo at IATA, starting in the role in 2014. In total, he has worked in the industry for 44 years."
+        },
+        {
+          "type": "p",
+          "text": "“The next Director General will inherit a strong platform and an engaged global community, and I am confident they will continue to advance TIACA’s mission with energy and purpose,” Hughes commented at the time."
+        },
+        {
+          "type": "p",
+          "text": "Hughes also described his five years as “amazing” and said time had “flown by.” At the time, Bakker commented: “From the bottom of my heart and from the whole board and the leadership team, a big thank you.”"
+        },
+        {
+          "type": "p",
+          "text": "Tharakan will continue to maintain TIACA operations under the direction of the Board and is responsible for supervising the affairs of the Association, ensuring both financial and operational success."
+        },
+        {
+          "type": "p",
+          "text": "He will lead the execution of TIACA’s vision and strategy into 2027, developed in collaboration with the Executive Committee and approved by the"
+        },
+        {
+          "type": "p",
+          "text": "Board as the organisation is prioritising its membership growth, continuing to refine its value proposition, deliver more value for members and raise TIACA’s profile worldwide."
+        },
+        {
+          "type": "p",
+          "text": "“Shippers remain the most underrepresented group, and TIACA also wants to bring in new airports, smaller forwarders and technology providers,” Bakker added."
+        },
+        {
+          "type": "p",
+          "text": "Given TIACA’s current momentum and trajectory, 2027 looks to be another exciting year for the association."
+        },
+        {
+          "type": "p",
+          "text": "A forward look The latest IATA forecast looks optimistic despite the acknowledgement that margins will be tight and there will be continued challenges to the aviation sector. Cargo growth is expected, and the industry needs to be ready for it."
+        },
+        {
+          "type": "p",
+          "text": "“I expect normalisation, not a crash. IATA forecasts that cargo tonne-kilometre (CTK) growth will moderate from 5.3 percent in 2026 to 3.1 percent in 2027, with cargo revenue flat at USD 192 billion. As passenger belly capacity recovers, the exceptional pricing of 2026 should ease, and nominal rates are expected to fall by about 3 percent,” Bakker concluded."
+        },
+        {
+          "type": "p",
+          "text": "“That does not make it an easy year. Cost per available tonne-kilometre rose by 16 percent in 2026 and is forecast to rise by a further 5 percent in 2027, while the net profit margin of airlines falls to 1.1 percent. Demand remains supported, partly because air cargo has become more price-competitive relative to ocean freight. However, dependence on AI-related goods is high, and geopolitics remains the biggest unknown.”"
+        }
+      ],
+      "category": "rates",
+      "published": "2026-12-17T20:00:34+08:00",
+      "source": "Air Cargo Week",
+      "source_url": "https://aircargoweek.com/resilience-fragility-tiaca-chair-roos-bakker-2026",
+      "reading_minutes": 4,
+      "cover_image": "/assets/about/route_deck.webp",
+      "region": "global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 780
+    },
+    {
+      "slug": "advanced-therapies-raise-the-stakes-for-pharmaceutical-airfreigh-8327acdd",
+      "title_en": "Advanced therapies raise the stakes for pharmaceutical airfreight",
+      "summary_en": "Tariff changes, geopolitical developments and extreme weather can alter pharmaceutical shipment volumes at short notice, leaving logistics providers with limited time to position equipment and secure capacity.",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Shorter treatment windows, specialised temperature requirements and growing demand for shipment visibility are changing the services expected of pharmaceutical logistics providers."
+        },
+        {
+          "type": "p",
+          "text": "Tariff changes, geopolitical developments and extreme weather can alter pharmaceutical shipment volumes at short notice, leaving logistics providers with limited time to position equipment and secure capacity."
+        },
+        {
+          "type": "p",
+          "text": "Forecasting, scenario planning and early warnings from shipment data are among the more immediate applications for artificial intelligence. Temperature, location and thermal-capacity trends could identify developing problems before they become excursions, while lane analysis can help determine the appropriate level of protection."
+        },
+        {
+          "type": "p",
+          "text": "The company monitors equipment availability across its network, including units undergoing repair, inspection or returning from lease. Customer volumes are compared with forecasts to identify where assets need repositioning, supported by contingency plans for different operating scenarios."
+        },
+        {
+          "type": "p",
+          "text": "“Resilience has moved from a planning exercise to an operating requirement. Customers rarely come to us with weeks of runway. By the time a shipment reaches transportation, every upstream delay has already used up the buffer,” Marie Weissmann-Nolting, Vice President of Service Operations at CSafe, outlined. “The most practical gains are in decision speed and foresight, not full automation,” Weissmann-Nolting stated"
+        },
+        {
+          "type": "p",
+          "text": "The accuracy of these applications depends on information being available across organisational boundaries. Manufacturers, forwarders, airlines, handlers and packaging providers often operate separate systems, with visibility deteriorating at handovers."
+        },
+        {
+          "type": "p",
+          "text": "“Shipment events need common definitions and timestamps, especially at the handover points. Platforms need to be open, with APIs and logger-agnostic data ingestion, so no one is locked into a single device or portal,” she added, citing CSafe Connect, which supports data integration through real-time APIs, ERP integration and compatibility with third-party loggers."
+        },
+        {
+          "type": "p",
+          "text": "Transport solutions follow the therapy Refrigerated and controlled room temperature medicines now sit alongside frozen and ultra-low-temperature products in pharmaceutical airfreight. Advanced therapies also introduce more specialised handling and safety requirements, making it necessary to assess the product and transportation route together."
+        },
+        {
+          "type": "p",
+          "text": "“The practical answer is to design the shipping solution around the therapy and the routes together,” Matt Tomkinson, Director of Technical Solutions at CSafe, explained, identifying Failure Mode, Effects and Criticality Analysis (FMECA) as one element of the technical assessment, alongside operational process definition, lane risk analysis, testing, tracking and data logging."
+        },
+        {
+          "type": "p",
+          "text": "Starting this work before commercial launch allows manufacturers to establish procedures and test equipment before regular shipments begin."
+        },
+        {
+          "type": "p",
+          "text": "“The earlier that work starts, and the more information understood before commercial launch, the easier it is to move from one-off shipments to a repeatable, compliant process,” he continued."
+        },
+        {
+          "type": "p",
+          "text": "The economics of protecting shipments For patient-specific therapies, a failed delivery can have consequences extending beyond the replacement value of the medicine. Treatment may need to be rescheduled, additional clinical resources deployed and manufacturing repeated."
+        },
+        {
+          "type": "p",
+          "text": "“When a single patient’s therapy carries enormous clinical and financial value, manufacturers will invest in qualified equipment, real-time visibility, and a control tower team that can intervene,” Tomkinson said."
+        },
+        {
+          "type": "p",
+          "text": "The calculation increasingly includes the cost of investigations, replacement product and the clinical consequences of missing a treatment window. Reusable shipping systems can also improve the economics of recurring movements through predictable performance and lower costs per shipment over time."
+        },
+        {
+          "type": "p",
+          "text": "Additionally, tarmac operations, warehouses, trucks and storage facilities used by forwarders, airlines and customs all present potential temperature risks. Even established corridors can include transfers where cargo waits outside a controlled environment."
+        },
+        {
+          "type": "p",
+          "text": "“Execution matters as much as hardware. Packing, conditioning, logger setup, and staff training can undo even a well-qualified system,” Tomkinson laid out, adding how the protection selected must therefore reflect actual lane conditions, including delays and temperature extremes."
+        },
+        {
+          "type": "p",
+          "text": "Corridors depend on equipment and partnerships More corridor programmes and closer airline partnerships are expected in the industry as manufacturers seek predictable capacity and carriers look to develop pharmaceutical volumes. However, reliability depends on contingency arrangements as much as routine performance."
+        },
+        {
+          "type": "p",
+          "text": "“Corridors work well when conditions hold. The test is what happens when they don’t,” Weissmann-Nolting cautioned."
+        },
+        {
+          "type": "p",
+          "text": "Equipment with independent temperature control can reduce reliance on the conditions of a particular aircraft or handling environment. Its effectiveness still depends on availability at the right locations and airline partners willing to develop their pharmaceutical capabilities."
+        },
+        {
+          "type": "p",
+          "text": "“We choose carrier partners for fit and growth potential, not lowest cost, and we ask where they want to build capability, not just where they’re strong today,” she added."
+        },
+        {
+          "type": "p",
+          "text": "Regional networks and market access Limited flight frequency, inadequate cold storage, shortages of trained handlers and unpredictable customs procedures complicate deliveries into underserved markets. Planning must account for the entire journey, including the availability of local partners and onward distribution."
+        },
+        {
+          "type": "p",
+          "text": "“For us, that means active and passive solutions matched to the lane, real-time monitoring so help can be mobilised, and local partners who know the market,” Weissmann-Nolting stated, predicting investment in regional gateways and temperature-controlled facilities as pharmaceutical volumes grow."
+        },
+        {
+          "type": "p",
+          "text": "Qualification across markets GDP guidelines, IATA’s Temperature Control Regulations and national requirements provide the basis for pharmaceutical transport compliance, but their interpretation can differ between markets, products and transport modes. Advanced therapies and emerging technologies add further technical considerations."
+        },
+        {
+          "type": "p",
+          "text": "CSafe supports design, operational and performance qualification across its equipment portfolio. Its digital platform also provides shipment reporting, monitoring and alerts."
+        },
+        {
+          "type": "p",
+          "text": "“Practical consistency comes down to strong qualification evidence, documented procedures and trained people at every touchpoint, across every partner in the chain,” Weissmann-Nolting concluded."
+        }
+      ],
+      "category": "rates",
+      "published": "2026-12-17T18:32:53+08:00",
+      "source": "Air Cargo Week",
+      "source_url": "https://aircargoweek.com/advanced-therapies-stakes-pharmaceutical-airfreight",
+      "reading_minutes": 4,
+      "cover_image": "/assets/about/route_deck.webp",
+      "region": "global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 872
+    },
+    {
+      "slug": "atlas-air-to-operate-two-more-747-400-freighters-for-nippon-carg-2f1fa991",
+      "title_en": "Atlas Air to operate two more 747-400 freighters for Nippon Cargo",
+      "summary_en": "Atlas Air Worldwide and Nippon Cargo Airlines NCA have extended their crew maintenance and insurance CMI services agreement with the addition of two Boeing 747-400 freighters The agreement will increase the number of aircraft Atlas operates for NCA to seven supporting the Japanese airline's planned international…",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Atlas Air Worldwide and Nippon Cargo Airlines (NCA) have extended their crew, maintenance and insurance (CMI) services agreement with the addition of two Boeing 747-400 freighters. The agreement will increase the number of aircraft Atlas operates for NCA to seven, supporting the Japanese airline's planned international cargo network expansion from 2027."
+        },
+        {
+          "type": "p",
+          "text": "The agreement builds on a decade-long partnership between the two companies, combining Atlas Air's global operating capabilities and widebody freighter expertise with NCA's international cargo network. Both companies said the expansion reflects their continued focus on providing safe, reliable and flexible air cargo services."
+        },
+        {
+          "type": "p",
+          "text": "Michael Steen, Chief Executive Officer of Atlas Air Worldwide, said the company was pleased to support NCA's planned network expansion with the two additional freighters. He said the partnership had developed into a close working relationship over the past decade and would help meet growing customer demand on the trade lanes served by NCA."
+        },
+        {
+          "type": "p",
+          "text": "Hiroyuki Homma, President and Chief Executive Officer of Nippon Cargo Airlines, said the continued partnership with Atlas was an important part of the airline's strategy to strengthen its international cargo network. He added that the two additional freighters and planned increase in weekly flights would improve its ability to respond to customer demand and provide reliable air cargo services."
+        },
+        {
+          "type": "p",
+          "text": "The partnership began in 2016 with one Boeing 747-400 freighter and has expanded over the past decade. The two companies operate on key trade lanes between Asia and North America, including services through NCA's hub at Narita International Airport."
+        }
+      ],
+      "category": "capacity",
+      "published": "2026-12-17T22:40:27+08:00",
+      "source": "STAT Trade Times",
+      "source_url": "https://www.stattimes.com/air-cargo/atlas-air-to-operate-two-more-747-400-freighters-for-nippon-cargo-12919273",
+      "reading_minutes": 3,
+      "cover_image": "/assets/news/atlas-air-to-operate-two-more-747-400-freighters-for-nippon-carg-2f1fa991-0.webp",
+      "region": "asia-global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 247
+    },
+    {
+      "slug": "ups-orders-boeing-777-freighter-aircraft-for-first-time-9b5c9e03",
+      "title_en": "UPS orders Boeing 777 freighter aircraft for first time",
+      "summary_en": "United Parcel Service on Thursday announced it has placed a major order with Boeing for 20 widebody freighter aircraft adding the 777 model to its fleet for the first time to support its growth strategy especially in premium B2B segments such as healthcare high tech manufacturing…",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "United Parcel Service on Thursday announced it has placed a major order with Boeing for 20 widebody freighter aircraft, adding the 777 model to its fleet for the first time to support its growth strategy, especially in premium B2B segments such as healthcare, high tech, manufacturing and automotive ."
+        },
+        {
+          "type": "p",
+          "text": "UPS ( NYSE: UPS ) said it plans to add eight legacy 777 production freighters and 12 next-generation 777-8 freighters, with options for eight more 777-8s."
+        },
+        {
+          "type": "p",
+          "text": "UPS Airlines is the second-largest all-cargo airline in the world with 278 aircraft under its operating certificate, not including more than 208 aircraft on short-term leases or chartered from third parties. The UPS fleet includes Boeing 757-200 narrowbody aircraft, the Airbus A300-600 (small widebody), Boeing 767-300s (medium widebody), 747-400s (older jumbo jet model) and the newer Boeing 747-8."
+        },
+        {
+          "type": "p",
+          "text": "UPS will now become a first-time operator of the 777. FedEx and DHL Express have long operated large fleets of 777 cargo jets."
+        },
+        {
+          "type": "p",
+          "text": "Why It Matters: The transaction is a major investment in UPS’s ongoing growth strategy, which increasingly relies on generating heavy airfreight in high-margin sectors beyond its bread-and-butter parcel business. And it’s a major endorsement of Boeing’s new freighter."
+        },
+        {
+          "type": "p",
+          "text": "Boeing is on a roll with new orders for the all-new 777-8 freighter and has finally caught with, and passed rival Airbus, in the race for who can sell the most large next-generation freighters. FedEx became the first integrated express carrier to commit to one of the new aircraft when it ordered eight Boeing 777-8 freighters, plus eight current-model 777s on Dec. 1. Uzbekistan-based My Freighter this week signed a letter of intent with Boeing to take five 777-8s."
+        },
+        {
+          "type": "p",
+          "text": "Boeing, by FreightWaves count, now has 117 firm orders for the 777-8 versus 115 orders from 14 customers for the Airbus A350 freighter — assuming the My Freighter deal is finalized."
+        },
+        {
+          "type": "p",
+          "text": "“Our customers need a network that can grow and flex with their business,” said UPS Chief Executive Officer Carol Tomé, in a news release. “We’ve been investing in the capabilities to make that possible for years, and these aircraft build on that work. They give us even more reach and flexibility to support our customers as they expand into new markets and manage increasingly complex supply chains.”"
+        },
+        {
+          "type": "p",
+          "text": "In the third quarter, healthcare, high tech, manufacturing and automotive made up a larger share of the company’s U.S. volume. International revenue grew 7.1%, intra-Asia export volume grew 8.4%, and healthcare revenue topped $3 billion for the third consecutive quarter."
+        },
+        {
+          "type": "p",
+          "text": "UPS said it expects to receive its first 777 in 2028, with all eight aircraft expected to be delivered by 2029. Deliveries of the next-generation 777-8F will follow."
+        },
+        {
+          "type": "p",
+          "text": "“The International Pilots Association is encouraged that UPS is expanding our widebody fleet and our pilots look forward to operating the 777 aircraft upon their arrival,” union President Robert Travis said in a statement."
+        },
+        {
+          "type": "p",
+          "text": "Boeing is able to continue selling current model 777s to UPS and FedEx because the Federal Aviation Administration in September granted the manufacturer an exemption to produce 35 additional units beyond the 2028 international production ban on aircraft that don’t meet the latest fuel efficiency and carbon emissions standards."
+        },
+        {
+          "type": "p",
+          "text": "Boeing is pushing for commercial release of the 777-8 in 2028, but the plane is already years behind schedule and ongoing certification delays could push production into 2029 or beyond."
         },
         {
           "type": "p",
           "text": "The 777-8 has a maximum payload of 118 metric tons. It can carry nearly as much cargo as a 747-400 jumbo jet, but has 30% improved fuel efficiency, 25% better operating costs per ton and up to a 60% smaller area for noise impact on the ground, according to Boeing. It also has space for seven additional container positions compared to the 777F."
+        },
+        {
+          "type": "p",
+          "text": "UPS has mostly made up for lost capacity associated with the retirement of MD-11 freighters earlier this year. The company giant has been making up for the 27 aircraft with previously ordered 767s and the use of contract carriers."
         }
       ],
       "category": "capacity",
-      "published": "2026-12-15T05:10:18+08:00",
+      "published": "2026-12-17T23:49:46+08:00",
       "source": "FreightWaves",
-      "source_url": "https://www.freightwaves.com/news/boeing-wins-tentative-777-8-order-from-uzbekistans-my-freighter",
+      "source_url": "https://www.freightwaves.com/news/ups-orders-boeing-777-freighter-aircraft-for-first-time",
       "reading_minutes": 3,
       "cover_image": "/assets/about/capacity_loading.webp",
-      "region": "asia-global",
+      "region": "global",
       "translation": "untranslated",
       "zh_translated": false,
-      "word_count": 489
+      "word_count": 653
     },
     {
-      "slug": "navi-mumbai-airport-cargo-backlog-cleared-after-changes-to-opera-e24fbd00",
-      "title_en": "Navi Mumbai airport cargo backlog cleared after changes to operations",
-      "summary_en": "NMIA says it has handled 42,868 tonnes of cargo since launching dedicated freighter operations in August, with the airport disputing reports that nine airlines suspended services and confirming that corrective measures have cleared outstanding cargo pendency.",
+      "slug": "all-nippon-airways-bringing-freighter-operations-under-one-roof-603db949",
+      "title_en": "All Nippon Airways bringing freighter operations under one roof",
+      "summary_en": "Nippon Cargo Airlines is transferring the flying of two Boeing 747-400s under its control from ASL Airlines in Europe to New York-based Atlas Air bringing the total number of aircraft operated on its behalf by Atlas to seven according to an executive at one of the…",
       "blocks_en": [
         {
           "type": "p",
-          "text": "NMIA says it has handled 42,868 tonnes of cargo since launching dedicated freighter operations in August, with the airport disputing reports that nine airlines suspended services and confirming that corrective measures have cleared outstanding cargo pendency."
+          "text": "Nippon Cargo Airlines is transferring the flying of two Boeing 747-400s under its control from ASL Airlines in Europe to New York-based Atlas Air, bringing the total number of aircraft operated on its behalf by Atlas to seven, according to an executive at one of the companies."
         },
         {
           "type": "p",
-          "text": "Navi Mumbai International Airport (NMIA) has stated that earlier handling backlogs have been cleared following changes to terminal processes, staffing and equipment."
+          "text": "The move is part of a broader move within the All Nippon Airways group to bring freighter operations under Nippon Cargo’s management."
         },
         {
           "type": "p",
-          "text": "The airport has handled 42,868 tonnes of cargo across more than 900 freighter movements since launching dedicated cargo operations on 1 August 2026."
+          "text": "A joint announcement on Thursday characterized the decision as part of a planned expansion of Nippon Cargo Airlines’ global network, but consolidating all the outsourced 747 flying with Atlas Air is mostly intended to improve operational efficiency and flexibility, the source said. The transition of the planes from ASL to Atlas Air’s operating certificate is expected to be completed in early 2027."
         },
         {
           "type": "p",
-          "text": "The figures come as the airport responds to reports of operational disruption, cargo delays and the withdrawal of international freighter services. In a statement addressing the concerns, Navi Mumbai International Airport Limited (NMIAL) said its operational records did not support the reported number of airline suspensions and that cargo terminal operations had been streamlined."
+          "text": "NCA was acquired by ANA Holdings , the parent company of All Nippon Airways, in August 2025. It operates eight Boeing 747-8s. It also owns seven 747-400, which are subleased to Atlas and ASL to fly on its behalf."
         },
         {
           "type": "p",
-          "text": "The airport recorded 33,452 tonnes of international cargo and 9,416 tonnes of domestic freight during the period under review. October and November accounted for more than 22,000 tonnes across approximately 650 freighter movements."
+          "text": "“The addition of two freighter aircraft and our planned increase in weekly flights will enhance our ability to respond to customer demand and deliver reliable, high-quality air cargo services. We look forward to building on our partnership as we continue to expand our network and serve customers worldwide,” said Horoyuki Homma, president and CEO of Nippon Cargo Airlines."
         },
         {
           "type": "p",
-          "text": "On 9 October, NMIA handled eight dedicated cargo freighters in a single operating day, representing approximately 1,000 tonnes of daily cargo capacity."
+          "text": "All Nippon Airways is the largest passenger airline in Japan, but also operates six Boeing 767 freighter aircraft and two Boeing 777 freighters, in addition to managing cargo carried by its passenger aircraft."
         },
         {
           "type": "p",
-          "text": "Disputed airline suspensions Air Cargo Week reported on 11 December that nine international cargo airlines had suspended or reduced freighter operations at NMIA amid complaints about cargo-handling delays, staff shortages, warehouse capacity and operational systems."
+          "text": "The source, who asked not to be named, confirmed a report in Cargo Facts last month that NCA will also take over operation of All Nippon Airways’ two 777 freighters next year, once they are certified to fly long distance over water with the ability to reach an airport on a single engine in an emergency."
         },
         {
           "type": "p",
-          "text": "The airlines identified in that report were Emirates SkyCargo, China Airlines Cargo, Singapore Airlines Cargo, MASkargo, Lufthansa Cargo, Air France KLM Martinair Cargo, Saudia Cargo, EgyptAir Cargo and Ethiopian Cargo & Logistics Services."
+          "text": "And two next-generation Boeing 777-8 aircraft ordered by All Nippon Airways for delivery towards the end of the decade will also be placed with NCA, not ANA, as part of the growth strategy, the source told FreightWaves."
         },
         {
           "type": "p",
-          "text": "NMIAL has challenged the characterisation of these developments, saying the nine airlines had not commenced scheduled operations at the airport."
+          "text": "ANA is working to integrate the companies, including unifying the sales structure outside Japan, consolidating warehouse operations in Japan, and streamlining cargo handling at international destinations, including Chicago O’Hare International Airport. The combined operation will be named ANA Nippon Cargo Airlines as of April 1."
         },
         {
           "type": "p",
-          "text": "“Regarding reports of nine airlines discontinuing services, NMIAL wishes to clarify that these airlines had not commenced scheduled operations at NMIA,” the airport operator said."
+          "text": "The Atlas Air partnership began in 2016, with Atlas Air providing crew, maintenance and insurance for a single 747-400 cargo jet. Atlas Air the five NCA-supplied freighters between NCA’s hub at Narita International Airport in Japan and North America."
         },
         {
           "type": "p",
-          "text": "The operator acknowledged temporary interruptions involving Lufthansa, Challenge and Air Hong Kong during the initial operational ramp-up. Lufthansa and Challenge have since resumed scheduled freighter operations, while Air Hong Kong operates on a non-scheduled charter basis."
-        },
-        {
-          "type": "p",
-          "text": "“NMIAL’s available operational records do not indicate further scheduled cargo carrier suspensions during the period under review.”"
-        },
-        {
-          "type": "p",
-          "text": "The airport also named Emirates, Ethiopian Airlines, EgyptAir, China Airlines, Malaysia Airlines and Air France among the international carriers with which it is discussing potential future services."
-        },
-        {
-          "type": "p",
-          "text": "The airport’s clarification distinguishes between airlines that had expressed interest in operating at NMIA and those that had actually established scheduled services. Its account also identifies the temporary interruptions separately from the nine airlines named in the original report."
-        },
-        {
-          "type": "p",
-          "text": "Operational problems and corrective measures The disruption came during a period of considerable pressure on Mumbai’s air cargo network. Dedicated freighter operations at Chhatrapati Shivaji Maharaj International Airport (CSMIA) were suspended from August 2026 until 31 May 2027 to accommodate airside infrastructure works, including runway and cargo apron improvements. NMIA consequently became the principal alternative for dedicated freighter operations serving the Mumbai metropolitan region."
-        },
-        {
-          "type": "p",
-          "text": "The Brihanmumbai Custom Brokers Association (BCBA) had raised concerns about the handling difficulties, stating: “Based on our nearly 50 years of experience in the air cargo industry, we have rarely witnessed such a paralysed state of affairs in cargo operations.”"
-        },
-        {
-          "type": "p",
-          "text": "The association also said: “The EXIM trade cannot be expected to bear the financial and operational consequences of deficiencies in airport cargo handling and infrastructure management.”"
-        },
-        {
-          "type": "p",
-          "text": "NMIAL said it had adopted a programme of corrective measures covering cargo-handling processes, material handling equipment, manpower and supervisory resources, cargo tracking and inventory management."
-        },
-        {
-          "type": "p",
-          "text": "The airport operator reported that the earlier backlog had been cleared, with no outstanding cargo pendency reported. It added that airline partners had acknowledged the improvements and that proposals to increase operating frequencies had been received."
-        },
-        {
-          "type": "p",
-          "text": "“The airport remains committed to sustaining these improvements through continuous monitoring, proactive stakeholder engagement and a continued focus on service reliability and operational excellence,” NMIAL said."
-        },
-        {
-          "type": "p",
-          "text": "Warehouse systems and security approvals The airport has also addressed questions about its cargo inventory systems. Its terminal operates on the Kale Warehouse Management System (WMS), which NMIAL said was not responsible for the difficulties experienced during the initial operational period."
-        },
-        {
-          "type": "p",
-          "text": "“Transition-period challenges were not due to any WMS failure. They arose mainly from gaps in timely capture of manual updates while cargo was broken down on the floor, and from technical defects in communications from an external interfacing system.”"
-        },
-        {
-          "type": "p",
-          "text": "The operator said the problems had been addressed through stricter standard operating procedures requiring the prompt recording of manual handling activities and the resolution of interface issues with the relevant stakeholders. It described the system as fully functional and stable, with improvements to inventory accuracy, traceability, reconciliation and visibility."
-        },
-        {
-          "type": "p",
-          "text": "Cargo security operations are subject to approvals and oversight from India’s Bureau of Civil Aviation Security (BCAS), alongside Customs supervision and airline-specific requirements."
-        },
-        {
-          "type": "p",
-          "text": "NMIAL said the airport had received BCAS approval for Regulated Agent cargo-security operations and final security vetting covering both passenger and cargo terminals. The regulator’s oversight includes security inspections and audits."
-        },
-        {
-          "type": "p",
-          "text": "Sky High Airport Services holds site-specific European Union and UK aviation-security validation as a Third Country Regulated Agent (RA3). The approvals, EU-UAI IN/RA3/00034-04 and UK-UAI IN/RA3/00047-01, remain valid until 25 June 2029."
-        },
-        {
-          "type": "p",
-          "text": "The validation followed an on-site assessment covering security controls, screening, staff competence, cargo acceptance and the protection of secure cargo."
-        },
-        {
-          "type": "p",
-          "text": "Airlines retain their own due-diligence and readiness procedures, including rights to inspect screened consignments and audit terminal facilities, subject to the prescribed approvals. NMIA said it supports operators with documentation, facility audits and regulatory approvals before services begin."
-        },
-        {
-          "type": "p",
-          "text": "Capacity and network development NMIA currently has cargo-handling capacity of approximately 300,000 tonnes annually, of which only part is being utilised. Its master plan provides for capacity of approximately 3.25 million tonnes a year at full development, with expansion beyond three million tonnes targeted within five years."
-        },
-        {
-          "type": "p",
-          "text": "A dedicated FedEx Express terminal is planned within approximately two and a half years. The airport is also accommodating specialised heavy-lift operations involving Antonov An-124 aircraft."
-        },
-        {
-          "type": "p",
-          "text": "Its freighter network covers 24 international cargo destinations and includes 18 airlines. NMIAL said round-the-clock access for cargo vehicles is available, subject to operational and security requirements, offering freight operators an alternative gateway for shipments serving the Mumbai metropolitan region."
-        },
-        {
-          "type": "p",
-          "text": "The airport’s cargo infrastructure is being developed alongside the existing passenger operation. NMIA has established domestic passenger connectivity to more than 40 Indian destinations and received LEED Gold certification for its passenger terminal building."
-        },
-        {
-          "type": "p",
-          "text": "The cargo expansion comes as Mumbai’s established airport continues to handle substantial freight volumes through its passenger-flight belly capacity. CSMIA processed 862,029 tonnes of cargo during financial year 2025–26, representing year-on-year growth of 4.1 percent, according to figures cited by NMIAL. Dedicated freighter and passenger-flight cargo remain distinct components of that market."
-        },
-        {
-          "type": "p",
-          "text": "NMIAL said it continues to engage with the Bombay Customs Brokers’ Association, the Air Cargo Agents Association of India (ACCAI), freight forwarders, customs brokers, airlines and ground-handling agencies to address operational concerns."
-        },
-        {
-          "type": "p",
-          "text": "The airport’s reported cargo throughput of 42,868 tonnes since August and its account of the backlog clearance provide an update on operations following the difficulties reported earlier in December. Its planned expansion to 3.25 million tonnes of annual capacity will require further development of the terminal and supporting cargo infrastructure as airline activity grows."
+          "text": "Atlas Air is collaborating with several passenger airlines in Asia to support growth of their cargo businesses. Earlier this week, the company agreed to help Vietnam Airlines develop its international cargo network, which could take the form of advice on how to operate a freighter fleet for the first time, the chartering of Atlas Air aircraft or other capacity sharing arrangements. Atlas Air this year began providing 747 aircraft to Japan Airlines and is operating them to North America under a transportation services agreement."
         }
       ],
       "category": "capacity",
-      "published": "2026-12-15T01:57:08+08:00",
-      "source": "Air Cargo Week",
-      "source_url": "https://aircargoweek.com/navi-mumbai-airport-claims-backlog-cleared",
-      "reading_minutes": 6,
-      "cover_image": "/assets/news/navi-mumbai-airport-cargo-backlog-cleared-after-changes-to-opera-e24fbd00-0.webp",
-      "region": "asia-global",
+      "published": "2026-12-18T02:16:39+08:00",
+      "source": "FreightWaves",
+      "source_url": "https://www.freightwaves.com/news/all-nippon-airways-bringing-freighter-operations-under-one-roof",
+      "reading_minutes": 3,
+      "cover_image": "/assets/about/capacity_loading.webp",
+      "region": "global",
       "translation": "untranslated",
       "zh_translated": false,
-      "word_count": 1213
+      "word_count": 521
     },
     {
-      "slug": "global-air-cargo-volume-growth-slows-as-asia-europe-trade-slumps-f05102d0",
-      "title_en": "Global air cargo volume growth slows as Asia-Europe trade slumps",
-      "summary_en": "Analysis of data for 30 November to 6 December by the air cargo market data provider found that year-on-year worldwide air cargo tonnage growth that has been up an average of 5 in 2026 has softened in recent weeks to 2 growth in November and just…",
+      "slug": "titan-aviation-leasing-appoints-eamonn-forbes-as-president-e2f05cdb",
+      "title_en": "Titan Aviation Leasing appoints Eamonn Forbes as President",
+      "summary_en": "Titan Aviation Leasing, an Atlas Air Worldwide company, has promoted Eamonn Forbes to President, effective January 1, 2027. He previously served as Senior Vice President and Chief Commercial Officer of Titan.",
       "blocks_en": [
         {
           "type": "p",
-          "text": "Global air cargo volumes have continued to ease year on year, with Asia Pacific-Europe tonnages hit the hardest, WorldACD has reported."
+          "text": "Titan Aviation Leasing, an Atlas Air Worldwide company, has promoted Eamonn Forbes to President, effective January 1, 2027. He previously served as Senior Vice President and Chief Commercial Officer of Titan."
         },
         {
           "type": "p",
-          "text": "Analysis of data for 30 November to 6 December by the air cargo market data provider found that year-on-year worldwide air cargo tonnage growth that has been up an average of 5% in 2026 has softened in recent weeks to 2% growth in November and just 1% last week."
+          "text": "In his new role, Forbes will lead Titan's overall business and oversee its continued growth. He will focus on advancing the company's strategic and commercial priorities while providing aircraft leasing solutions to customers worldwide."
         },
         {
           "type": "p",
-          "text": "“Some are forecasting that a lower level of growth will lead to a drop in rates next year. But we remain in volatile geopolitical times, and it may be premature for air cargo buyers and stakeholders to confidently build in lower rates within their budget forecasts for 2027,” said WorldACD."
+          "text": "Since joining Titan in August 2021, Forbes has played a key role in the company's growth strategy. He has expanded its global customer relationships and strengthened its position in the aircraft leasing market."
         },
         {
           "type": "p",
-          "text": "The analyst found year-on-year declines were concentrated on Asia-Europe trade lanes."
+          "text": "Under his commercial leadership, Titan has grown and diversified its portfolio and advanced its strategic partnership with Bain Capital. Since 2019, the partnership has secured more than $800 million in capital commitments across two freighter aircraft investment funds."
         },
         {
           "type": "p",
-          "text": "Overall, Asia Pacific-Europe tonnages were down 19%. Tonnages have slumped since 1 July when the EU ended the de minimis exemption for low-value parcels, pointed out WorldACD."
+          "text": "Atlas Air Worldwide Chief Executive Officer Michael Steen said Forbes had played an important role in Titan's growth and in strengthening relationships with customers and partners. He added that Forbes' commercial experience and knowledge of aircraft leasing made him the right person to lead the company."
         },
         {
           "type": "p",
-          "text": "Chargeable weight between Hong Kong and Europe dropped 33%, while China-Europe was down 18%. Thailand-Europe did not fare much better with a drop of 17%."
+          "text": "Forbes said he would continue to expand Titan's portfolio with the support of its team, Bain Capital and Atlas Air Worldwide, while providing flexible leasing solutions to customers."
         },
         {
           "type": "p",
-          "text": "However, Malaysia to Europe and Singapore to Europe were both up by 15% year on year. Japan to Europe was also up 3% and Taiwan to Europe was up 1%."
+          "text": "Forbes brings more than 20 years of experience in aviation leasing, legal and finance to the role. Before joining Titan, he served as Chief Commercial Officer of FPG Amentum and held senior positions at SMBC Aviation Capital and Goshawk. He began his career as a lawyer."
         },
         {
           "type": "p",
-          "text": "This is in contrast to sustained year-on-year growth on the transpacific as strong demand for AI-related cargo has continued."
+          "text": "He holds a Bachelor of Civil Law from University College Cork and an MBA from University College Dublin."
         },
         {
           "type": "p",
-          "text": "Compared with last year, chargeable weight from Asia Pacific origins to the US was up 13% year on year."
+          "text": "Titan Aviation Leasing is a freighter-focused leasing company that provides dry leasing solutions to airlines worldwide. Its fleet supports international flag carriers, express operators, e-commerce providers and regional and domestic carriers."
         },
         {
           "type": "p",
-          "text": "There was a 28% increase in traffic from South Korea, a 19% increase from Taiwan, and an 18% increase from Thailand."
-        },
-        {
-          "type": "p",
-          "text": "Additionally, there were increases of 13% from both mainland China and Japan to the US."
-        },
-        {
-          "type": "p",
-          "text": "Worldwide, global spot rates were up 37% year on year to an average of $4.22 per kg. Average global contract rates remain 27% higher year on year."
+          "text": "The company also provides management services to Titan Aircraft Investments I and II, its joint ventures with Bain Capital. These services include aircraft acquisitions, lease management, passenger-to-freighter conversion oversight, technical expertise and aircraft disposal."
         }
       ],
-      "category": "policy",
-      "published": "2026-12-14T20:34:19+08:00",
-      "source": "Air Cargo News",
-      "source_url": "https://www.aircargonews.net/data/2026/12/global-air-cargo-volume-growth-slows-as-asia-europe-trade-slumps",
+      "category": "capacity",
+      "published": "2026-12-17T13:59:31+08:00",
+      "source": "STAT Trade Times",
+      "source_url": "https://www.stattimes.com/air-cargo/titan-aviation-leasing-appoints-eamonn-forbes-as-president-12917353",
       "reading_minutes": 3,
-      "cover_image": "/assets/news/global-air-cargo-volume-growth-slows-as-asia-europe-trade-slumps-f05102d0-0.webp",
-      "region": "asia-global",
+      "cover_image": "/assets/news/titan-aviation-leasing-appoints-eamonn-forbes-as-president-e2f05cdb-0.webp",
+      "region": "global",
       "translation": "untranslated",
       "zh_translated": false,
-      "word_count": 315
+      "word_count": 339
+    },
+    {
+      "slug": "airbus-adds-second-a350f-to-flight-test-campaign-44953a24",
+      "title_en": "Airbus adds second A350F to flight-test campaign",
+      "summary_en": "Airbus has expanded the A350F flight-test campaign with the first flight of its second test aircraft, MSN701, which will join MSN700 in supporting the freighter's certification programme.",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Airbus has expanded the A350F flight-test campaign with the first flight of its second test aircraft, MSN701, which will join MSN700 in supporting the freighter's certification programme."
+        },
+        {
+          "type": "p",
+          "text": "MSN700 completed its maiden flight in September 2026, while MSN701 has now joined the campaign. The two aircraft will work together towards certification by the European Union Aviation Safety Agency (EASA) in 2027."
+        },
+        {
+          "type": "p",
+          "text": "Although both aircraft share similar configurations and much of the same flight-test instrumentation, they have different roles in the programme. MSN700 will focus primarily on validating aerodynamic performance, while MSN701 will support testing of internal systems and their integration, with some overlap between the two aircraft's activities."
+        },
+        {
+          "type": "p",
+          "text": "Mehdi Zeddoun, Test Flight Engineer (TFE) , said, “ Up to now, MSN700 has performed more than 120 flight hours – out of 300 planned – and over 30 flights. These are mainly dedicated to ‘overall aircraft design’ (OAD) testing, which typically includes handling qualities, performance characterisation and structural testing under all possible flight conditions and up to the maximum operating speed and Mach number ”."
+        },
+        {
+          "type": "p",
+          "text": "Testing is continuing across multiple configurations, with early milestones including initial stall tests, anemometry characterisation to calibrate flight instruments, initial autoland trials and ongoing flutter evaluations. MSN700 is also fitted with a protective tail bumper for high-angle ground contact tests assigned to the aircraft."
+        },
+        {
+          "type": "p",
+          "text": "As the A350F is derived from the established A350-900 and A350-1000 platforms, its overall handling characteristics have been in line with expectations. This has allowed the flight-test team to focus on evaluating flight dynamics specific to the freighter variant."
+        },
+        {
+          "type": "p",
+          "text": "While MSN700 focuses on testing the aircraft's physical performance, MSN701 is dedicated to overall system design (OSD), with approximately 110 flight-test hours planned."
+        },
+        {
+          "type": "p",
+          "text": "A key objective for MSN701 is to certify the Class E smoke detection system installed in the main-deck cargo compartment. Testing will first assess the aircraft's ventilation system. Once completed and calibrated, engineers will establish the precise positioning of smoke detectors before conducting tests to verify that smoke can be detected throughout each cargo compartment."
+        },
+        {
+          "type": "p",
+          "text": "In addition to evaluating environmental and fire protection systems, MSN701 is serving as the primary test aircraft for several freighter-specific technologies. These include a tail-tipping warning system that monitors the aircraft's pitch on the ground and automatically stops the cargo loading system (CLS) to prevent the aircraft from tipping during loading operations. The aircraft is also equipped with a complete water and waste system to assess its operational reliability, alongside automated wireless technologies designed to streamline cargo management and improve turnaround times for operators."
+        },
+        {
+          "type": "p",
+          "text": "Flexible allocation of tasks between two aircraft Having two aircraft in the flight test campaign allows greater flexibility in allocating tasks across the testing schedule. As both prototypes share common flight test instrumentation (FTI) architectures, MSN701 can undertake selected OAD tasks where beneficial, while MSN700 can also support certain OSD activities. For instance, autoland testing, which falls under OAD, will be conducted on both aircraft to account for their slightly different weights. Similarly, both aircraft will share bleed leak detection testing, an OSD activity."
+        },
+        {
+          "type": "p",
+          "text": "Earlier, Airbus’ A350F completed its maiden flight from Toulouse and launched a certification campaign targeting EASA approval ahead of entry into service. According to IBA’s market intelligence, the A350F’s projected value of $197 million to $198 million positions it as a strong competitor to Boeing in the freighter market."
+        }
+      ],
+      "category": "capacity",
+      "published": "2026-12-16T19:13:54+08:00",
+      "source": "STAT Trade Times",
+      "source_url": "https://www.stattimes.com/air-cargo/airbus-adds-second-a350f-to-flight-test-campaign-12915342",
+      "reading_minutes": 3,
+      "cover_image": "/assets/news/airbus-adds-second-a350f-to-flight-test-campaign-44953a24-0.webp",
+      "region": "global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 546
     }
   ]
 }
