@@ -1,0 +1,1221 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IATA Airport Code Lookup — City, Country, Customs &amp; Rates | ONESTEP GLOBAL</title>
+<meta name="description" content="Search 9,900+ IATA airport codes by code, city, airport name or country (English or Chinese). See city code, customs status, ICAO, timezone, interactive map and live air freight rates. Free tool for freight forwarders.">
+<link rel="canonical" href="https://www.onestepgsc.com/tools/airport-codes.html">
+<link rel="alternate" hreflang="en" href="https://www.onestepgsc.com/tools/airport-codes.html">
+<link rel="alternate" hreflang="x-default" href="https://www.onestepgsc.com/tools/airport-codes.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ONESTEP GLOBAL">
+<meta property="og:title" content="IATA Airport Code Lookup — City, Country, Customs &amp; Rates | ONESTEP GLOBAL">
+<meta property="og:description" content="Search IATA airport codes by code, city, airport name or country. See customs status, maps and indicative air freight rates.">
+<meta property="og:url" content="https://www.onestepgsc.com/tools/airport-codes.html">
+<meta property="og:image" content="https://www.onestepgsc.com/assets/og-image.png">
+<meta property="og:image:alt" content="ONESTEP GLOBAL air freight tools">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IATA Airport Code Lookup | ONESTEP GLOBAL">
+<meta name="twitter:description" content="Search airport codes, cities, countries and customs information, with indicative air freight rates.">
+<meta name="twitter:image" content="https://www.onestepgsc.com/assets/og-image.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"IATA Airport Code Lookup","url":"https://www.onestepgsc.com/tools/airport-codes.html","description":"Search IATA airport codes by code, city, airport name or country, with customs details, maps and indicative air freight rates.","inLanguage":"en","applicationCategory":"BusinessApplication","operatingSystem":"Any modern web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<link rel="icon" type="image/png" href="/assets/favicon.png?v=202611301002">
+<link rel="preload" as="fetch" href="/data/airports_core.json" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site-shell.css">
+  <link rel="stylesheet" href="/assets/css/tools.css">
+<script src="/js/fuzzy-search.js?v=202612011615" defer></script>
+<script src="/js/map-view.js?v=202611301349" defer></script>
+<script src="/assets/js/api.js"></script>
+<style>
+  [hidden]{display:none!important}
+  :root{--header-h:72px}
+  /* 注意：不要给 .tool-wrap 加 overflow:hidden —— 它是 sticky 表头的祖先，
+     overflow 非 visible 会让表头相对该容器定位，从而压住首行数据。 */
+  .tool-wrap{max-width:1200px;width:100%;box-sizing:border-box;margin:0 auto;padding:26px 20px 64px}
+
+  /* ---------- Hero ---------- */
+  .tool-hero{background:linear-gradient(100deg,var(--navy-900),var(--navy-600));color:#fff;border-radius:16px;padding:26px 32px;margin-bottom:18px;box-shadow:0 10px 30px -18px rgba(10,36,71,.6)}
+  .tool-hero h1{font-size:30px;margin:0 0 8px;letter-spacing:-.6px;color:#fff;line-height:1.2}
+  .hero-sub{margin:0;color:#d7e6f8;font-size:15.5px;line-height:1.6;max-width:840px}
+  .tool-hero .stat{display:inline-block;margin-top:14px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 15px;font-size:13.5px;font-weight:500}
+  .tool-hero .stat.loading{animation:pulse 1.4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+
+  /* ---------- 搜索面板 ---------- */
+  .search-panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:8px;box-shadow:0 2px 10px rgba(10,36,71,.06);position:relative;z-index:10}
+  .searchbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .input-wrap{position:relative;flex:1;min-width:240px}
+  .input-wrap svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--ink-400);pointer-events:none}
+  .searchbar input[type=search]{width:100%;font-size:16.5px;padding:13px 16px 13px 42px;border:2px solid var(--line);border-radius:10px;outline:none;box-sizing:border-box;-webkit-appearance:none;transition:border-color .15s,box-shadow .15s}
+  .searchbar input[type=search]:focus{border-color:var(--navy-600);box-shadow:0 0 0 3px rgba(29,90,168,.12)}
+  .btn-search{background:var(--navy-800,#0b3d75);color:#fff;border:0;border-radius:10px;padding:13px 28px;font-size:16px;font-weight:600;cursor:pointer;white-space:nowrap;transition:background .15s,transform .12s}
+  .btn-search:hover{background:var(--navy-900,#082c56);transform:translateY(-1px)}
+  .btn-search:disabled{opacity:.55;cursor:not-allowed}
+  /* 自动补全下拉（seebay 式：输入即候选，鼠标/键盘选择进入详情） */
+  .ac{position:absolute;left:0;right:0;top:calc(100% + 8px);z-index:70;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 16px 44px -16px rgba(10,36,71,.42);overflow:hidden;max-height:min(46vh,300px);overflow-y:auto}
+  .ac-head{padding:8px 16px;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-500);background:#f8fbff;border-bottom:1px solid var(--line-soft);font-weight:800}
+  .ac-item{display:flex;align-items:center;gap:12px;width:100%;border:0;background:transparent;text-align:left;cursor:pointer;padding:11px 16px;border-bottom:1px solid var(--line-soft);transition:background .12s}
+  .ac-item:last-child{border-bottom:0}
+  .ac-item:hover,.ac-item.active{background:#f1f7ff}
+  .ac-code{font-weight:800;color:var(--navy-800);font-size:15px;letter-spacing:.5px;flex:0 0 52px}
+  .ac-main{min-width:0;flex:1;overflow:hidden}
+  .ac-name{display:block;max-width:100%;font-size:14.5px;color:var(--ink-900);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ac-name em{font-style:normal;color:var(--navy-700);background:#fff3d6;padding:0 1px;border-radius:2px}
+  .ac-sub{display:block;max-width:100%;font-size:12.8px;color:var(--ink-500);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ac-sub .dot{margin:0 6px;color:#cbd5e1}
+  .ac-match{margin-left:auto;font-size:12px;color:var(--ink-400);flex:0 0 auto;padding-left:8px}
+  .ac-empty{padding:16px;color:var(--ink-500);font-size:14px;text-align:center}
+
+  /* ---------- 结果表 ---------- */
+  .result-meta{font-size:14.5px;color:var(--ink-600);margin:2px 0 8px;font-weight:500}
+  .result-meta:empty{display:none}
+  table.tbl{width:100%;min-width:0;table-layout:auto;border-collapse:separate;border-spacing:0;background:#fff;border-radius:12px;box-shadow:0 2px 8px rgba(10,36,71,.07)}
+  /* 表头 sticky：吸附在主站 header 之下（top = header 高度）。
+     注意：祖先元素不能有 overflow:hidden —— 否则 sticky 相对该容器而非视口定位，
+     表头会跟着表格走并压住首行数据（这就是"搜索结果被挡住"的根因）。
+     这里用 border-radius + 阴影代替 overflow 裁剪。 */
+  table.tbl th{background:var(--bg-alt);color:var(--ink-700);font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;text-align:left;padding:14px 16px;position:sticky;top:var(--header-h);z-index:5;pointer-events:none;border-bottom:1px solid var(--line)}
+  table.tbl thead tr:first-child th:first-child{border-top-left-radius:12px}
+  table.tbl thead tr:first-child th:last-child{border-top-right-radius:12px}
+  table.tbl td{padding:13px 16px;border-top:1px solid var(--line-soft);font-size:15px;vertical-align:middle;background:#fff}
+  table.tbl tbody tr{cursor:pointer}
+  table.tbl tbody tr:focus-visible{outline:3px solid #0284c7;outline-offset:-3px}
+  table.tbl tbody tr.sel td{background:#eaf2ff}
+  table.tbl tbody tr:hover td{background:#f6faff}
+  .code{font-weight:700;color:var(--navy-800);font-size:17px;letter-spacing:.5px}
+  .badge{display:inline-block;border-radius:6px;padding:3px 10px;font-size:13px;font-weight:600;white-space:nowrap}
+  .b-customs{background:#dcfce7;color:#166534}
+  .b-nocustoms{background:#f1f5f9;color:#64748b}
+  .b-unverified{background:#fff7ed;color:#9a3412}
+  .b-city{background:#dbeafe;color:#1e40af}
+  .sub{font-size:13.5px;color:var(--ink-500);margin-top:2px}
+  .cn{color:var(--ink-600,#42618f);font-weight:500}
+  .empty-row{padding:38px;text-align:center;color:var(--ink-500);line-height:1.7;font-size:15px}
+  .more-row td{text-align:center;padding:15px!important}
+  .more-row button{border:1px solid var(--navy-700);background:#fff;color:var(--navy-800);border-radius:9px;padding:10px 22px;font-size:14.5px;font-weight:600;cursor:pointer}
+  .more-row button:hover{background:var(--sky-50)}
+  .spin{display:inline-block;width:14px;height:14px;border:2px solid var(--line);border-top-color:var(--navy-600);border-radius:50%;animation:spin .8s linear infinite;vertical-align:-3px;margin-right:8px}
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  /* ---------- 空状态 ---------- */
+  .empty-state{background:#fff;border:1px dashed var(--line);border-radius:14px;padding:30px 26px;text-align:center}
+  .empty-state .ico{width:50px;height:50px;border-radius:50%;background:#eaf2ff;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;color:var(--navy-700)}
+  .empty-state h2{font-size:20px;margin:0 0 8px;color:var(--navy-900)}
+  .empty-state p{margin:0;color:var(--ink-600);font-size:15px;line-height:1.65}
+  .quick{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;margin-top:18px}
+  .qchip{border:1px solid var(--line);background:var(--bg-alt);border-radius:9px;padding:9px 14px;font-size:14px;cursor:pointer;color:var(--ink-700);transition:border-color .15s,background .15s}
+  .qchip:hover{border-color:var(--navy-600);color:var(--navy-800);background:#fff}
+  .qchip b{color:var(--navy-800);font-size:14.5px;margin-right:5px}
+
+  /* ---------- 地图 ---------- */
+  .map-box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;position:relative}
+  .map-stage{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line-soft)}
+  .map-box svg{width:100%;max-width:100%;height:auto;display:block;touch-action:none;cursor:grab;background:#eef4fb;max-height:520px}
+  .map-box svg.mv-grabbing{cursor:grabbing}
+  /* 地图样式挂在 .mv-svg 上（两个地图：列表视图 map-box / 详情页 map-pane 共用）。
+     注意不要写成 ".map-box ..." —— 详情页地图不在 .map-box 内，
+     选择器匹配不上会让 SVG 退回默认黑色填充。 */
+  .mv-svg .mv-sea{fill:#eef4fb}
+  .mv-svg .mv-grid line{stroke:#d5e0ee;stroke-width:.4}
+  .mv-svg .mv-land path{fill:#dbe4ef;stroke:#b9c8db;stroke-width:.5;vector-effect:non-scaling-stroke}
+  .mv-svg .mv-pt{fill:#0b63c5;opacity:.72;cursor:pointer;transition:opacity .15s}
+  .mv-svg .mv-pt:hover{opacity:1}
+  .mv-svg .mv-pt-hub{fill:#e07a00;opacity:.9}
+  .mv-svg .mv-pt-sel{fill:#dc2626;opacity:1}
+  .mv-svg .mv-arc-bg{fill:none;stroke:#94a3b8;stroke-width:1.1;opacity:.22;vector-effect:non-scaling-stroke}
+  .mv-svg .mv-arc{fill:none;stroke:#e07a00;stroke-width:1.5;opacity:.62;vector-effect:non-scaling-stroke}
+  .mv-svg .mv-arc-sel{stroke:#dc2626;stroke-width:1.9;opacity:.9}
+  .mv-svg .mv-arc-flow{fill:none;stroke:#f59e0b;stroke-width:2.1;stroke-dasharray:7 11;stroke-linecap:round;opacity:.95;vector-effect:non-scaling-stroke;animation:mvdash 1.6s linear infinite}
+  @keyframes mvdash{to{stroke-dashoffset:-36}}
+  .mv-svg .mv-lbl-bg{fill:rgba(255,255,255,.94);stroke:#cbd5e1;stroke-width:.6}
+  .mv-svg .mv-lbl-tx{font-size:12.5px;font-weight:700;fill:#1f2d45;font-family:inherit;dominant-baseline:middle}
+  .mv-svg .mv-lbl-bg-sel{fill:#0a2447;stroke:#0a2447}
+  .mv-svg .mv-lbl-tx-sel{font-size:13.5px;font-weight:700;fill:#fff}
+  .mv-svg .mv-lbl{cursor:pointer}
+  /* 缩放控件：缩小并贴角，避免压住地图标注 */
+  .map-ctrls{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:5px;z-index:3}
+  .map-ctrls button{width:30px;height:30px;border-radius:8px;border:1px solid var(--line);background:rgba(255,255,255,.94);color:var(--navy-800);font-size:17px;line-height:1;cursor:pointer;box-shadow:0 2px 7px rgba(10,36,71,.16);display:flex;align-items:center;justify-content:center;padding:0;transition:background .15s,border-color .15s}
+  .map-ctrls button:hover{background:#fff;border-color:var(--navy-600)}
+  .map-ctrls button:disabled{opacity:.45;cursor:default}
+  .map-ctrls .mv-reset{font-size:11.5px;font-weight:700}
+  .map-hint{position:absolute;left:12px;bottom:10px;background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:7px;padding:4px 10px;font-size:12.5px;color:var(--ink-600);pointer-events:none;z-index:2}
+  .map-cap{font-size:13.5px;color:var(--ink-500);margin-top:10px;line-height:1.6}
+  .map-cap b{color:var(--ink-700)}
+
+  /* ---------- 详情面板 ---------- */
+  /* 桌面详情：限高到视口内 + 内部滚动，保证 CTA 按钮无需下拉就可见。
+     scroll-margin 让 scrollIntoView 避开 sticky 顶栏，不被盖住标题。 */
+  .detail{background:#fff;border:1px solid var(--line);border-radius:16px;margin-top:18px;overflow:clip;box-shadow:0 4px 16px rgba(10,36,71,.09);max-width:100%;scroll-margin-top:calc(var(--header-h) + 16px)}
+  @media(min-width:901px){
+    /* 限高到视口内，CTA sticky bottom 常驻可见。注意卡片必须用 overflow:clip
+       而非 hidden —— hidden 会把 sticky 的定位基准从视口变成卡片，CTA 就钉不住了。 */
+    .detail{display:flex;flex-direction:column;max-height:calc(100vh - var(--header-h) - 24px)}
+    .detail-hd,.d-facts{flex:0 0 auto}
+    .detail-body{flex:1 1 auto;min-height:0}
+    .map-pane,.lanes-pane{min-height:0}
+    .lanes-pane{max-height:none}
+    .map-pane .map-stage{min-height:360px}
+    .map-pane svg{max-height:none;min-height:340px;height:100%}
+  }
+  .detail-hd{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:20px 24px;border-bottom:1px solid var(--line-soft);background:linear-gradient(100deg,#f6faff,#fff)}
+  .detail-hd>div:first-child{min-width:0;flex:1}
+  .detail-hd h2{margin:0;font-size:22px;color:var(--navy-900);word-break:break-word;letter-spacing:-.3px}
+  .detail-hd .meta{font-size:14px;color:var(--ink-600);margin-top:6px;line-height:1.6;word-break:break-word}
+  .detail-hd .close{border:0;background:var(--bg-alt);border-radius:9px;width:36px;height:36px;cursor:pointer;font-size:20px;color:var(--ink-600);flex-shrink:0;transition:background .15s}
+  .detail-hd .close:hover{background:var(--line)}
+  .detail-hd .close:focus-visible{outline:3px solid #0284c7;outline-offset:2px}
+  /* 结构化字段栏：栅格卡片，字号放大 */
+  .d-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:2px 20px;padding:14px 24px 16px;border-bottom:1px solid var(--line-soft);background:#fbfdff}
+  .d-facts .f{display:flex;flex-direction:column;gap:3px;font-size:14.5px;padding:6px 0;min-width:0}
+  .d-facts .f span{color:var(--ink-500);font-size:12.5px;font-weight:600;text-transform:uppercase;letter-spacing:.4px}
+  .d-facts .f b{color:var(--navy-900);font-weight:700;word-break:break-word;line-height:1.45;font-size:15px}
+  /* Customs：徽章 + ⓘ，详情放气泡里，不再常驻一段文字占掉手机半屏 */
+  .cust-wrap{position:relative;display:inline-flex;align-items:center;gap:5px;vertical-align:middle}
+  .cust-info{width:19px;height:19px;flex:0 0 19px;border-radius:50%;border:1px solid var(--navy-600);background:#fff;color:var(--navy-700);font-size:11.5px;font-weight:800;line-height:1;cursor:pointer;padding:0;display:inline-flex;align-items:center;justify-content:center;transition:background .15s,color .15s}
+  .cust-info:hover,.cust-wrap.open .cust-info{background:var(--navy-700);color:#fff}
+  .cust-pop{position:absolute;left:0;top:calc(100% + 8px);width:248px;max-width:70vw;background:#0a2447;color:#eef6ff;font-size:13px;line-height:1.55;padding:10px 12px;border-radius:9px;box-shadow:0 8px 24px rgba(10,36,71,.28);opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity .16s,transform .16s,visibility .16s;z-index:30;pointer-events:none}
+  .cust-wrap.open .cust-pop{opacity:1;visibility:visible;transform:translateY(0)}
+  /* hover 只在真正支持悬停的设备生效：触屏上 tap 会粘住 :hover，
+     导致点第二次也关不掉气泡（只能用 click 切换 .open）。 */
+  @media(hover:hover){
+    .cust-wrap:hover .cust-pop{opacity:1;visibility:visible;transform:translateY(0)}
+  }
+  .cust-pop:after{content:"";position:absolute;top:-5px;left:14px;width:10px;height:10px;background:#0a2447;transform:rotate(45deg)}
+  /* 详情字段：桌面全部铺开；手机只留核心 4 项，其余折叠 */
+  .facts-toggle{display:none}
+  .facts-more{display:contents}
+  /* 详情主体：地图与价格表两栏，等高对齐 */
+  .detail-body{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:0;align-items:stretch}
+  .map-pane{padding:16px;border-right:1px solid var(--line-soft);min-width:0;display:flex;flex-direction:column}
+  .map-pane .map-stage{flex:1;display:flex;align-items:center;justify-content:center;background:#f7fafe}
+  .map-pane svg{width:100%;height:100%;max-height:460px;display:block;touch-action:none;cursor:grab}
+  .map-pane svg.mv-grabbing{cursor:grabbing}
+  .mv-svg .mv-grabbing{cursor:grabbing}
+  .lanes-pane{padding:14px 22px 0;display:flex;flex-direction:column;min-width:0;max-height:540px}
+  .lanes-pane h3{font-size:15px;color:var(--navy-900);margin:0 0 4px;text-transform:uppercase;letter-spacing:.5px;font-weight:700;display:flex;align-items:center;gap:7px}
+  .lanes-pane .lanes-sub{font-size:14px;color:var(--ink-600);margin-bottom:10px;line-height:1.55}
+  /* Air freight rates 旁的 ℹ 提示标签 */
+  .info-tag{position:relative;display:inline-flex;width:18px;height:18px;flex:0 0 18px;border-radius:50%;border:1px solid var(--navy-600);background:#fff;color:var(--navy-700);font-size:11.5px;font-weight:800;line-height:1;cursor:help;align-items:center;justify-content:center;transition:background .15s,color .15s}
+  .info-tag:hover,.info-tag.open{background:var(--navy-700);color:#fff}
+  .info-pop{position:absolute;left:0;top:calc(100% + 9px);width:260px;max-width:74vw;background:#0a2447;color:#eef6ff;font-size:13px;line-height:1.58;padding:11px 13px;border-radius:9px;box-shadow:0 10px 28px rgba(10,36,71,.3);opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity .16s,transform .16s,visibility .16s;z-index:30;pointer-events:none;text-transform:none;letter-spacing:0;font-weight:400}
+  .info-tag.open .info-pop{opacity:1;visibility:visible;transform:translateY(0)}
+  @media(hover:hover){.info-tag:hover .info-pop{opacity:1;visibility:visible;transform:translateY(0)}}
+  .info-pop:after{content:"";position:absolute;top:-5px;left:13px;width:10px;height:10px;background:#0a2447;transform:rotate(45deg)}
+  .lanes-list{flex:1;overflow:auto;min-height:0;margin:0 -6px;padding:0 6px}
+  .lane{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid var(--line-soft);font-size:14.5px;gap:12px}
+  .lane:last-child{border-bottom:0}
+  .lane .rt{font-weight:600;color:var(--navy-800);font-size:15px}
+  .lane .rt small{display:block;font-weight:400;color:var(--ink-500);font-size:13px;margin-top:3px}
+  .lane .pr{color:#b91c1c;font-weight:700;white-space:nowrap;font-size:17px}
+  .lane .pr small{font-weight:400;color:var(--ink-500);font-size:13px}
+  .lanes-empty{color:var(--ink-600);font-size:14.5px;padding:16px 0;line-height:1.7}
+  .loading-line{font-size:14px;color:var(--ink-500);padding:8px 0}
+  /* CTA 常驻底部：sticky 在价格栏内，永远可见 */
+  .cta-row{display:flex;gap:10px;margin:0 -22px;padding:14px 22px;border-top:1px solid var(--line);background:#fff;position:sticky;bottom:0;z-index:4;flex-wrap:wrap;box-shadow:0 -6px 16px -10px rgba(10,36,71,.28)}
+  .cta-row a{display:inline-block;background:var(--navy-800);color:#fff;text-decoration:none;border-radius:9px;padding:11px 20px;font-size:14.5px;font-weight:600;transition:background .15s,transform .12s}
+  .cta-row a:hover{background:var(--navy-900);transform:translateY(-1px)}
+  .cta-row a.ghost{background:#fff;color:var(--navy-800);border:1px solid var(--navy-700)}
+  .cta-row a.ghost:hover{background:var(--sky-50)}
+
+  @media(max-width:900px){
+    :root{--header-h:64px}
+    .detail-body{grid-template-columns:minmax(0,1fr)}
+    .map-pane{border-right:0;border-bottom:1px solid var(--line-soft)}
+    .map-pane svg{max-height:320px}
+    .lanes-pane{max-height:none}
+    .lanes-list{overflow:visible;max-height:none}
+  }
+  @media(min-width:681px) and (max-width:900px){
+    body.detail-open{overflow:hidden}
+    .detail{position:fixed;inset:0;z-index:1000;margin:0;border:0;border-radius:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+    .detail-hd{position:sticky;top:0;z-index:6}
+  }
+  @media(max-width:680px){
+    .tool-wrap{padding:16px 13px 44px}
+    .tool-hero{padding:20px 18px;border-radius:14px;margin-bottom:14px}
+    .tool-hero h1{font-size:23px;margin-bottom:7px}
+    .hero-sub{font-size:14px;line-height:1.55;display:block;overflow:visible}
+    .tool-hero .stat{margin-top:11px;font-size:12.5px;padding:5px 12px}
+    .search-panel{padding:13px;border-radius:12px;margin-bottom:8px}
+    .ac-item{gap:8px;padding:10px 12px}
+    .ac-match{max-width:76px;padding-left:4px;white-space:normal;line-height:1.35;text-align:right}
+    .searchbar{display:grid;grid-template-columns:1fr;gap:9px}
+    .input-wrap{grid-column:1/-1;min-width:0}
+    .searchbar input[type=search]{padding:12px 13px 12px 40px;font-size:16px}
+    .btn-search{width:100%;padding:13px;font-size:15.5px}
+    .view-toggle{font-size:13.5px;margin-top:12px;padding-top:12px}
+    .view-toggle button{padding:7px 15px;font-size:13.5px}
+    .result-meta{font-size:13.5px;margin:0 0 8px}
+    .empty-state{padding:22px 18px;border-radius:12px}
+    .empty-state h2{font-size:18px}
+    .empty-state p{font-size:14px}
+    .quick{gap:7px;margin-top:15px}
+    .qchip{padding:8px 11px;font-size:13px}
+    table.tbl{background:transparent;box-shadow:none;border-radius:0;border-spacing:0}
+    table.tbl thead{display:none}
+    table.tbl,table.tbl tbody,table.tbl tr,table.tbl td{display:block;width:100%;box-sizing:border-box}
+    table.tbl tr{background:#fff;border:1px solid var(--line);border-radius:11px;margin-bottom:9px;padding:5px 0;box-shadow:0 1px 3px rgba(10,36,71,.05)}
+    table.tbl td{border:0;padding:6px 14px;display:flex;align-items:flex-start;gap:10px;font-size:14.5px}
+    table.tbl td:before{content:attr(data-l);display:inline-block;width:78px;flex:0 0 78px;color:var(--ink-500);font-size:11.5px;font-weight:600;text-transform:uppercase;padding-top:3px}
+    table.tbl td>span,table.tbl td>div{min-width:0}
+    table.tbl tr.more-row{padding:0;border:0;background:transparent;box-shadow:none}
+    table.tbl tr.more-row td{display:block;padding:4px 0 14px!important}
+    /* 手机：详情全屏弹层 */
+    .detail{position:fixed;inset:0;z-index:1000;margin:0;border:0;border-radius:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+    .detail-hd{position:sticky;top:0;z-index:6;padding:15px 16px}
+    .detail-hd h2{font-size:19px}
+    .detail-hd .meta{font-size:13.5px}
+    .d-facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;padding:11px 16px}
+    .d-facts .f{font-size:13.5px;padding:5px 0}
+    .d-facts .f span{font-size:11.5px}
+    .facts-toggle{display:inline-flex;grid-column:1/-1;align-items:center;gap:5px;justify-self:start;margin:2px 0 1px;border:0;background:transparent;color:var(--navy-700);font-size:12.5px;font-weight:700;cursor:pointer;padding:5px 0}
+    .facts-toggle .arw{display:inline-block;transition:transform .16s}
+    .facts-toggle[aria-expanded=true] .arw{transform:rotate(180deg)}
+    .facts-more{display:none}
+    .facts-more.open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;grid-column:1/-1;padding-top:2px}
+    .cust-info{width:22px;height:22px;flex-basis:22px;font-size:13px}
+    .cust-pop{font-size:12.5px;width:min(250px,74vw)}
+    .map-pane{padding:10px}
+    .map-pane svg{max-height:240px}
+    .map-ctrls{right:6px;top:6px;gap:4px}
+    .map-ctrls button{width:28px;height:28px;font-size:16px;border-radius:7px}
+    .map-ctrls .mv-reset{font-size:10.5px}
+    .map-hint{font-size:11.5px;left:8px;bottom:7px;padding:3px 8px}
+    .lanes-pane{padding:14px 16px 0}
+    /* 给常驻 CTA 留出空间，否则最后一条价格会被按钮压住 */
+    .lanes-list{padding-bottom:124px}
+    .lanes-pane h3{font-size:14.5px}
+    .lane{font-size:14.5px;padding:10px 0}
+    .lane .rt{font-size:14.5px}
+    .lane .pr{font-size:16px}
+    .cta-row{margin:0 -16px;padding:12px 16px;flex-wrap:wrap;overflow-x:visible}
+    .cta-row a{white-space:normal;font-size:14px;padding:10px 14px}
+    .cta-row #d-quote{flex:1 1 100%;text-align:center}
+    .cta-row #d-all-rates,.cta-row #d-copy{flex:1 1 0;min-width:0;text-align:center}
+    .cta-copy-status{flex:1 1 100%;width:100%;overflow-wrap:anywhere}
+  }
+
+  /* ---------- 最近搜索 + 同城机场对比（2026-12-01 Seabay 对标增强） ---------- */
+  .quick-label{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-500);font-weight:800;margin:14px 0 8px}
+  .quick-label:first-child{margin-top:0}
+  .d-citylist{padding:11px 18px;border-top:1px solid var(--line-soft)}
+  .d-citylist h4{margin:0 0 8px;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-500);font-weight:800}
+  .d-citychips{display:flex;gap:8px;flex-wrap:wrap}
+  .d-citychip{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--bg-alt);border-radius:9px;padding:7px 12px;font-size:13.5px;color:var(--ink-700);cursor:pointer;transition:border-color .15s,background .15s;font-family:inherit}
+  .d-citychip:hover{border-color:var(--navy-600);background:#fff;color:var(--navy-800)}
+  .d-citychip .cc-code{font-weight:800;color:var(--navy-800);letter-spacing:.5px}
+  .d-citychip .cc-pr{font-weight:800;color:var(--navy-600);font-variant-numeric:tabular-nums}
+  .d-citychip .cc-pr.onreq{color:var(--ink-400);font-weight:600;font-size:12px}
+  .d-citychip.cur{border-color:var(--navy-600);background:var(--sky-50);cursor:default}
+</style>
+</head>
+<body>
+<nav class="os-nav" aria-label="Main navigation">
+  <div class="os-nav-inner">
+    <a class="os-logo" href="/" aria-label="ONESTEP home">
+      <img src="/assets/brand/onestep-mark.webp" width="36" height="36" alt="" />
+      <span class="os-logo-copy"><strong>ONESTEP GLOBAL</strong></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </button>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/air-freight/">Air Freight</a>
+      <a href="/rates/" class="os-live-rates"><span class="os-live-dot" aria-hidden="true"></span><span>Live Rates</span><span class="os-live-badge">LIVE</span></a>
+      <a href="/videos/">Videos</a>
+      <a href="/news/">News</a>
+      <a href="/about/">About</a>
+      <div class="nav-drop active">
+        <button class="nav-drop-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-current="page">
+          Tools
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="nav-drop-menu">
+          <a href="/tools/air-calculator.html"><span class="nd-t">Air Cargo Calculator</span><span class="nd-d">Volumetric weight &amp; CBM estimator</span></a>
+          <a href="/tools/airport-codes.html" class="active" aria-current="page"><span class="nd-t">Airport Codes</span><span class="nd-d">IATA airport directory &amp; lane lookup</span></a>
+          <a href="/tools/airline-codes.html"><span class="nd-t">Airline Codes</span><span class="nd-d">Airline code &amp; carrier directory</span></a>
+        </div>
+      </div>
+      <a href="/contact/" class="nav-cta">Contact Us</a>
+    </div>
+  </div>
+</nav>
+
+<main class="tool-wrap">
+  <section class="tool-hero">
+    <h1>IATA Airport Code Lookup</h1>
+    <p class="hero-sub">Search IATA / ICAO codes, airports, cities or countries in English or 中文 — even with typos. See city code, customs status, live map and air freight rates.</p>
+    <span class="stat loading" id="stat-line">Loading airport database&hellip;</span>
+  </section>
+
+  <div class="search-panel">
+    <div class="searchbar">
+      <div class="input-wrap">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <input type="search" id="q" placeholder="Try PVG, Shanghai, 浦东, Egypt, 埃及, Heathrow… (typos OK)" autocomplete="off" aria-label="Search airports" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="ac">
+        <div class="ac" id="ac" hidden role="listbox" aria-label="Search suggestions"></div>
+      </div>
+      <button class="btn-search" id="btn-search" type="button">Search</button>
+    </div>
+  </div>
+
+  <div class="result-meta" id="meta"></div>
+
+  <!-- 默认状态：引导 + 热门机场快捷入口 -->
+  <div id="empty-state" class="empty-state">
+    <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></div>
+    <h2>Find any airport in seconds</h2>
+    <p>Type a code, airport, city or country — in English or 中文.</p>
+    <div id="recent-wrap" hidden>
+      <div class="quick-label">Recent searches · 最近搜索</div>
+      <div class="quick" id="quick-recent"></div>
+    </div>
+    <div class="quick-label">Popular airports · 热门机场</div>
+    <div class="quick" id="quick"></div>
+  </div>
+
+  <div id="list-view" hidden>
+    <table class="tbl">
+      <thead><tr><th>IATA</th><th>Airport</th><th>City</th><th>Country</th><th>City code</th><th>Customs</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+
+  <div id="map-view" class="map-box" hidden>
+    <div class="map-stage">
+      <svg id="worldmap" class="mv-svg" role="img" aria-label="World airport map"></svg>
+      <div class="map-ctrls">
+        <button id="m-zoom-in" type="button" aria-label="Zoom in">+</button>
+        <button id="m-zoom-out" type="button" aria-label="Zoom out">&minus;</button>
+        <button id="m-reset" class="mv-reset" type="button" aria-label="Reset view">Reset</button>
+      </div>
+      <div class="map-hint">Scroll to zoom · drag to pan</div>
+    </div>
+    <div class="map-cap" id="m-cap"></div>
+  </div>
+
+  <section class="detail" id="detail" role="dialog" aria-labelledby="d-title" aria-describedby="d-meta" hidden>
+    <div class="detail-hd">
+      <div>
+        <h2 id="d-title">Airport</h2>
+        <div class="meta" id="d-meta"></div>
+      </div>
+      <button class="close" id="d-close" type="button" aria-label="Close airport details">&times;</button>
+    </div>
+    <div class="d-facts" id="d-facts"></div>
+    <div class="d-citylist" id="d-samecity" hidden>
+      <h4>Same city — compare airports · 同城机场对比</h4>
+      <div class="d-citychips" id="d-citychips"></div>
+    </div>
+    <div class="detail-body">
+      <div class="map-pane">
+        <div class="map-stage">
+          <svg id="localmap" class="mv-svg" role="img" aria-label="Airport location map"></svg>
+          <div class="map-ctrls">
+            <button id="l-zoom-in" type="button" aria-label="Zoom in">+</button>
+            <button id="l-zoom-out" type="button" aria-label="Zoom out">&minus;</button>
+            <button id="l-reset" class="mv-reset" type="button" aria-label="Reset view">Reset</button>
+          </div>
+          <div class="map-hint">Scroll to zoom · drag to pan</div>
+        </div>
+        <div class="map-cap" id="d-mapcap"></div>
+      </div>
+      <div class="lanes-pane" id="lanes">
+        <h3>Air freight rates<span class="info-tag" id="rate-info" tabindex="0" role="button" aria-label="About these rates" aria-expanded="false" aria-controls="rate-info-pop">i<span class="info-pop" id="rate-info-pop" role="tooltip">Indicative air freight rates in USD/kg from the current public rate dataset, updated regularly. Rates are reference only and exclude fuel/security surcharges, local charges and customs. Confirm a firm quote via <b>Get a quote</b>.</span></span></h3>
+        <div class="lanes-sub" id="lanes-sub"></div>
+        <div class="lanes-list" id="lanes-body"><div class="loading-line"><span class="spin"></span>Loading map &amp; rates…</div></div>
+        <div class="cta-row">
+          <a href="/rates/" id="d-quote">Check Rates to Airport →</a>
+          <a href="/rates/" class="ghost" id="d-all-rates">All air rates</a>
+          <button type="button" class="ghost" id="d-copy">Copy Airport Info</button>
+          <span class="cta-copy-status" id="d-copy-status" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+// 首屏只下载 core（约 446KB）；geo/价格/地图均为空闲或点击后加载
+const CORE_URL='/data/airports_core.json';
+const GEO_URL='/data/airports_geo.json';
+const LANES_FALLBACK_URL='/data/lane_prices.json';
+const MAP_URL='/data/world-outline.json';
+const ALIAS_URL='/data/search_alias.json';
+const LEGACY_URL='/data/airports_compact.json';
+
+let DATA=[],BYCODE={},GEO={},COUNTRIES={},ALIASES={},LANES=null,LANES_FAILED=false,WORLD=null;
+let loaded=false,curView='list',shown=60,timer=null,curCode=null,lastTr=null;
+let detailReturnFocus=null,bodyOverflowBeforeDetail='',detailBodyLocked=false,backgroundInertStates=[];
+const detailMobileMQ=window.matchMedia('(max-width:900px)');
+let geoPromise=null,p1l=null,p2l=null,worldMap=null,localMap=null,_worldKick=false;
+const HOT=['PVG','CAN','PEK','SZX','HKG','JFK','LAX','LHR','FRA','CDG','DXB','SIN'];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const idle=window.requestIdleCallback?cb=>requestIdleCallback(cb,{timeout:2500}):cb=>setTimeout(cb,300);
+
+// 带超时的 fetch
+function fetchJSON(url,timeout=15000,tries=2){
+  let lastErr;
+  const one=()=>new Promise((resolve,reject)=>{
+    const ctl=new AbortController();const t=setTimeout(()=>ctl.abort(),timeout);
+    fetch(url,{signal:ctl.signal,cache:'force-cache'})
+      .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
+      .then(j=>{clearTimeout(t);resolve(j);})
+      .catch(e=>{clearTimeout(t);reject(e);});
+  });
+  return one().catch(e=>{lastErr=e;return tries>1?one():Promise.reject(e);});
+}
+
+// 轻量 IndexedDB 缓存：机场/地图基本静态，缓存 7 天；价格始终实时
+const DB_NAME='onestep_tools',DB_STORE='kv',DB_VER=1,TTL=7*86400000;
+function idb(){
+  return new Promise(res=>{
+    try{
+      const r=indexedDB.open(DB_NAME,DB_VER);
+      r.onupgradeneeded=()=>{if(!r.result.objectStoreNames.contains(DB_STORE))r.result.createObjectStore(DB_STORE);};
+      r.onsuccess=()=>res(r.result);r.onerror=()=>res(null);
+    }catch(e){res(null);}
+  });
+}
+async function loadCached(key,url,ttl=TTL){
+  const db=await idb();
+  if(db){
+    try{
+      const rec=await new Promise(res=>{const q=db.transaction(DB_STORE,'readonly').objectStore(DB_STORE).get(key);q.onsuccess=()=>res(q.result);q.onerror=()=>res(null);});
+      if(rec&&Date.now()-rec.t<ttl)return rec.v;
+    }catch(e){}
+  }
+  const v=await fetchJSON(url);
+  if(db){try{db.transaction(DB_STORE,'readwrite').objectStore(DB_STORE).put({v,t:Date.now()},key);}catch(e){}}
+  return v;
+}
+
+// core: [code,name,city,country,city_code,customs]
+function buildHay(a){
+  const cn=COUNTRIES[a.country]||[];
+  a.hay=[a.code,a.name,a.city,a.country,cn[0]||'',cn[1]||'',a.city_code||'',a.icao||'',a.cn_name||''].join(' ').toLowerCase();
+}
+function parseCore(j){
+  return (j.d||[]).map(r=>({code:r[0]||'',name:r[1]||'',city:r[2]||'',country:r[3]||'',
+    city_code:r[4]||'',customs:(r[5]===1?1:(r[5]===0?0:-1)),icao:'',cn_name:'',tz:'',lat:null,lon:null}));
+}
+// 旧 compact 兜底：下标 code,icao,name,city,country,tz,city_code,cn_name,customs,lat,lon
+function parseLegacy(j){
+  return (j.d||[]).map(r=>({code:r[0]||'',icao:r[1]||'',name:r[2]||'',city:r[3]||'',country:r[4]||'',
+    tz:r[5]||'',city_code:r[6]||'',cn_name:r[7]||'',customs:(r[8]===1?1:(r[8]===0?0:-1)),
+    lat:(r.length>9?r[9]:null),lon:(r.length>10?r[10]:null)}));
+}
+function showError(msg){
+  $('#stat-line').textContent='Database unavailable';$('#stat-line').classList.remove('loading');
+  $('#empty-state').innerHTML='<div class="ico">!</div><h2>Could not load the database</h2><p>'+esc(msg)+'</p><button type="button" class="qchip" id="retry" style="margin-top:16px;background:#0b3d75;color:#fff;border:0;padding:11px 20px">Retry</button>';
+  $('#retry').addEventListener('click',()=>location.reload());
+}
+
+async function init(){
+  let core,countries,aliases;
+  try{
+    [core,countries,aliases]=await Promise.all([
+      loadCached('core',CORE_URL),
+      fetchJSON('/data/countries.json').catch(()=>({})),
+      loadCached('alias',ALIAS_URL).catch(()=>({}))
+    ]);
+  }catch(e){
+    try{core=parseLegacy(await fetchJSON(LEGACY_URL,20000,1));countries={};aliases={};}
+    catch(e2){showError('Check your connection and retry.');return;}
+  }
+  if(!core||!core.d){showError('Check your connection and retry.');return;}
+  COUNTRIES=(countries&&countries.v)||countries||{};
+  ALIASES=aliases||{};
+  DATA=parseCore(core);
+  BYCODE={};DATA.forEach(a=>BYCODE[a.code]=a);
+  // 把别名/拼音并入机场对象，供模糊搜索使用
+  DATA.forEach(a=>{
+    const al=ALIASES[a.code]||[];
+    a.py=al.filter(x=>/^[a-z ]+$/i.test(x)).join(' ');
+    a.py_initials=al.filter(x=>/^[a-z]{2,5}$/i.test(x)&&!x.includes(' ')).join('');
+    // 中文别名序列：[机场中文名, 城市中文名, ...]（search_alias 由 gen_merged_data 生成，
+    // KMG=['昆明长水国际机场','昆明',...]、BRU=['布鲁塞尔',...]）
+    a.cn_all=al.filter(x=>/[\u4e00-\u9fff]/.test(x));
+    a.cn_name=a.cn_all[0]||'';
+    a.city_cn=a.cn_all[1]||(a.cn_all[0]||'');
+    buildHay(a);
+  });
+  if(window.FuzzySearch)window.FuzzySearch.buildIndex(DATA,COUNTRIES);
+  loaded=true;
+  const stat=$('#stat-line');stat.classList.remove('loading');
+  stat.textContent=DATA.length.toLocaleString()+' airports · smart search · customs · map & rates';
+  fillQuick();
+  renderRecent();
+  render();
+  idle(()=>loadGeo());
+  // URL hash 深链：/#…/tools/airport-codes.html#KMG 直接打开详情（分享/刷新不丢）
+  const hm=location.hash.match(/^#([A-Za-z]{3})$/);
+  if(hm&&BYCODE[hm[1].toUpperCase()])openDetail(hm[1].toUpperCase());
+}
+
+function fillQuick(){
+  $('#quick').innerHTML=HOT.map(c=>{
+    const a=BYCODE[c];return a?'<button type="button" class="qchip" data-code="'+esc(c)+'"><b>'+esc(c)+'</b>'+esc(a.city||a.name)+'</button>':'';
+  }).join('');
+  $('#quick').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>openDetail(b.dataset.code)));
+}
+
+// ================= 最近搜索（localStorage，最多 6 条） =================
+const RECENT_KEY='onestep_recent_airports';
+function getRecent(){
+  try{return JSON.parse(localStorage.getItem(RECENT_KEY)||'[]')}catch(e){return[]}
+}
+function pushRecent(code){
+  if(!code)return;
+  let r=getRecent().filter(c=>c!==code);
+  r.unshift(code);
+  r=r.slice(0,6);
+  try{localStorage.setItem(RECENT_KEY,JSON.stringify(r))}catch(e){}
+  renderRecent();
+}
+function renderRecent(){
+  const r=getRecent().filter(c=>BYCODE[c]);
+  const wrap=$('#recent-wrap');
+  if(!r.length){wrap.hidden=true;return;}
+  wrap.hidden=false;
+  $('#quick-recent').innerHTML=r.map(c=>{
+    const a=BYCODE[c];return '<button type="button" class="qchip" data-code="'+esc(c)+'"><b>'+esc(c)+'</b>'+esc(a.city||a.name)+'</button>';
+  }).join('');
+  $('#quick-recent').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>openDetail(b.dataset.code)));
+}
+
+function loadGeo(){
+  if(geoPromise)return geoPromise;
+  geoPromise=loadCached('geo',GEO_URL).then(j=>{
+    GEO=j&&j.d?j.d:{};
+    Object.keys(GEO).forEach(code=>{
+      const a=BYCODE[code];if(!a)return;
+      const g=GEO[code];
+      a.icao=g[0]||'';a.tz=g[1]||'';
+      if(!a.cn_name)a.cn_name=g[2]||'';
+      a.lat=g.length>3?g[3]:null;a.lon=g.length>4?g[4]:null;
+      // seabay 扩展字段：时区偏移/电话/枢纽/洲/州省/类型
+      a.tz_offset=g[5]||'';a.phone=g[6]||'';a.hub=g[7]||'';
+      a.continent=g[8]||'';a.state=g[9]||'';a.atype=g[10]||'';
+      buildHay(a);
+      // 增量补 ICAO token：core 数据里 icao 是空的，geo 到达后才有值。
+      // 不补的话搜 "ZGGG"/"RJTT" 一无所获 —— 而搜索框明确承诺支持 ICAO。
+      if(window.FuzzySearch&&a.icao)window.FuzzySearch.updateToken(a,a.icao,70,true);
+    });
+    if(curCode)renderDetail(BYCODE[curCode]);
+    if(curView==='map')renderMap(getResults()||[]);
+  }).catch(()=>{});
+  return geoPromise;
+}
+function needExtras(){
+  const p1=LANES?Promise.resolve():(p1l||(p1l=window.OnestepApi.getRateData('lane-prices',{timeoutMs:15000,staticUrl:LANES_FALLBACK_URL}).then(j=>{LANES=j;LANES_FAILED=false;}).catch(()=>{LANES_FAILED=true;})));
+  // 2026-12-01 修复：世界地图数据此前一次加载失败会把 memo 化 promise 毒化——
+  // catch 静默吞错、本会话永不再试、地图永远灰盒（手机弱网高发）。
+  // 现在：失败自动重试 3 次（0.8s/1.6s/2.4s 退避），最终失败清空 memo 允许手动重试。
+  const p2=WORLD?Promise.resolve():(p2l||(p2l=(function(){
+    let n=0;
+    const one=()=>loadCached('world',MAP_URL,30*86400000).then(j=>{
+      if(!j||!j.paths)throw new Error('bad world data'); // 缓存损坏也走重试
+      return j;
+    });
+    const retry=()=>one().catch(e=>{
+      if(++n>=3)throw e;
+      return new Promise(r=>setTimeout(r,800*n)).then(retry);
+    });
+    return retry().then(j=>{WORLD=j;_worldKick=false;});
+  })().catch(()=>{p2l=null;})));
+  return Promise.all([loadGeo(),p1,p2]);
+}
+
+function customsStatusText(a){
+  return a.customs===1?'Customs port':(a.customs===0?'Domestic':'Unverified');
+}
+
+function airportInfoText(a){
+  const ctry=COUNTRIES[a.country]||[a.country];
+  const ctryTxt=(ctry[0]||a.country)+((ctry[1]&&ctry[1]!==ctry[0])?' / '+ctry[1]:'');
+  const airportName=a.name+(a.cn_name?' ('+a.cn_name+')':'');
+  const cityName=[a.city,a.city_cn].filter(Boolean).join(' / ');
+  const lines=[
+    'IATA: '+(a.code||'—'),
+    'ICAO: '+(a.icao||'—'),
+    'Airport: '+(airportName||'—'),
+    'City: '+(cityName||'—'),
+    'City code: '+(a.city_code||'—'),
+    'Country: '+(ctryTxt||'—'),
+    'Customs: '+customsStatusText(a)
+  ];
+  if(a.state)lines.push('State / Province: '+a.state);
+  if(a.continent)lines.push('Continent: '+a.continent);
+  if(a.hub)lines.push('Hub for: '+a.hub);
+  const latitude=Number(a.lat),longitude=Number(a.lon);
+  const hasCoordinates=a.lat!=null&&a.lon!=null&&String(a.lat).trim()!==''&&String(a.lon).trim()!==''&&Number.isFinite(latitude)&&Number.isFinite(longitude);
+  if(hasCoordinates)lines.push('Coordinates: '+latitude.toFixed(4)+', '+longitude.toFixed(4));
+  return lines.join('\n');
+}
+
+function fallbackCopyText(text){
+  const area=document.createElement('textarea');
+  area.value=text;
+  area.setAttribute('readonly','');
+  area.style.position='fixed';
+  area.style.top='-9999px';
+  area.style.opacity='0';
+  document.body.appendChild(area);
+  area.select();
+  area.setSelectionRange(0,area.value.length);
+  let copied=false;
+  try{copied=document.execCommand('copy');}catch(e){copied=false;}
+  area.remove();
+  return copied;
+}
+
+async function copyCurrentAirport(){
+  const a=curCode?BYCODE[curCode]:null;
+  const status=$('#d-copy-status');
+  if(!a)return;
+  const text=airportInfoText(a);
+  status.classList.remove('is-error');
+  try{
+    if(navigator.clipboard&&window.isSecureContext){
+      await navigator.clipboard.writeText(text);
+    }else if(!fallbackCopyText(text)){
+      throw new Error('copy unavailable');
+    }
+    status.textContent='Airport info copied to clipboard.';
+  }catch(e){
+    status.textContent='Copy failed. Please select and copy the airport details manually.';
+    status.classList.add('is-error');
+  }
+}
+$('#d-copy').addEventListener('click',copyCurrentAirport);
+
+function customsBadge(a,withInfo){
+  const cls=a.customs===1?'b-customs':(a.customs===0?'b-nocustoms':'b-unverified');
+  const txt=a.customs===1?'Customs port':(a.customs===0?'Domestic':'Unverified');
+  if(!withInfo)return '<span class="badge '+cls+'">'+txt+'</span>';
+  // 详情里只给徽章 + ⓘ：桌面 hover 出气泡，手机点一下切换
+  const note=a.customs===1
+    ?'Customs officials are stationed here — international air cargo can be cleared at this airport.'
+    :(a.customs===0?'Non-customs / domestic airport — no customs clearance on site.':'Customs status not yet verified. Confirm before booking international cargo.');
+  return '<span class="cust-wrap"><span class="badge '+cls+'">'+txt+'</span>'+
+    '<button class="cust-info" type="button" aria-label="Customs details" aria-expanded="false" title="Customs details">i</button>'+
+    '<span class="cust-pop">'+esc(note)+'</span></span>';
+}
+function getResults(){
+  if(!loaded)return null;
+  const q=$('#q').value.trim().toLowerCase();
+  if(!q)return null;
+  let out;
+  if(window.FuzzySearch){
+    // 最佳匹配：拼写容错 + 前缀/包含 + 中英别名/拼音
+    out=window.FuzzySearch.search(DATA,q,1200);
+  }else{
+    const terms=q.split(/\s+/).filter(Boolean);
+    out=DATA.filter(a=>terms.every(t=>a.hay.includes(t)));
+  }
+  return out;
+}
+// 结果数展示：召回上限会让"命中数"虚高（如 1,200 results），损害可信度。
+// 只有真正可能的结果数才精确展示；被截断时说明是前 N 条。
+function resultCountText(out){
+  const n=out.length;
+  if(!n)return 'No match. Try a code, city or country.';
+  if(n>=1200)return '1,200+ matches — showing the most relevant';
+  return n.toLocaleString()+' result'+(n>1?'s':'');
+}
+// ================= 地图 =================
+function ensureMapInstance(){
+  if(!window.MapView)return null;
+  if(!worldMap){
+    worldMap=new MapView($('#worldmap'),{maxK:20});
+    worldMap.on('click',function(e){openDetail(e.code);});
+  }
+  if(!localMap){
+    localMap=new MapView($('#localmap'),{maxK:28});
+    localMap.on('click',function(e){openDetail(e.code);});
+  }
+  if(WORLD){worldMap.setWorld(WORLD);localMap.setWorld(WORLD);}
+  return worldMap;
+}
+
+// 视图页地图：按结果集自适应取景
+function renderMap(out){
+  const cap=$('#m-cap');
+  if(!ensureMapInstance()){cap.textContent='Loading map…';return;}
+  if(!WORLD){
+    cap.textContent=_worldKick?'Map unavailable — check connection, then tap Reset.':'Loading map…';
+    if(!_worldKick){_worldKick=true;needExtras().then(()=>{if(curView==='map')renderMap(getResults()||[]);});}
+    return;
+  }
+  const pts=out.filter(a=>a.lat!=null&&a.lon!=null).slice(0,400);
+  worldMap.render({points:pts,arcs:[],selected:null,showLabels:true});
+  if(pts.length>1){
+    // 结果集通常同属一国/一地区 → 聚焦到该区域，而不是整个世界
+    worldMap.fitTo(pts,{maxK:12});
+    cap.innerHTML='<b>'+pts.length.toLocaleString()+'</b> airports on map · view auto-fitted · scroll to zoom, drag to pan, click a dot for live rates.';
+  }else{
+    worldMap.reset();
+    cap.innerHTML=pts.length?'<b>1</b> airport · scroll to zoom, drag to pan, click the dot for live rates.':'No airport with coordinates in this result set.';
+  }
+}
+
+// 详情页地图：整条航线包围盒取景，起点与终点都强制在视野内
+function renderDetailMap(a,lanes,isDest){
+  if(!ensureMapInstance())return [];
+  if(!WORLD){
+    const cap=$('#d-mapcap');
+    cap.textContent=_worldKick?'Map unavailable — check connection, then tap Reset.':'Loading map…';
+    if(!_worldKick){
+      _worldKick=true;
+      needExtras().then(()=>{
+        if(WORLD&&curCode&&BYCODE[curCode]){
+          const l=currentLanes();
+          renderDetailMap(BYCODE[curCode],l.lanes,l.isDest);
+        }
+      });
+    }
+    return [];
+  }
+  const pts=[],arcs=[],seenPt={},seenArc={},origins=[];
+  const self={code:a.code,city:a.city,name:a.name,lon:a.lon,lat:a.lat};
+  function addPt(p){
+    if(!p||p.lon==null||p.lat==null||seenPt[p.code])return;
+    seenPt[p.code]=1;pts.push(p);
+  }
+  function addArc(from,to,flon,flat,tlon,tlat){
+    // 同一条航线可能有多家航司 / 多档价格，地图上只画一条
+    const k=from+'>'+to;
+    if(seenArc[k])return;
+    seenArc[k]=1;
+    arcs.push({from:from,to:to,fromLon:flon,fromLat:flat,toLon:tlon,toLat:tlat});
+  }
+  addPt(self);
+  lanes.forEach(l=>{
+    const parts=l.r.split('-');
+    // 经停点不画：只取这条价格记录的另一端（首段或末段）
+    const other=isDest?parts[0]:parts[parts.length-1];
+    const o=BYCODE[other];
+    if(!o||o.lat==null||o.lon==null)return;
+    addPt({code:o.code,city:o.city,name:o.name,lon:o.lon,lat:o.lat,customs:o.customs});
+    // 进港：货从中国机场飞到当前机场；出港：从当前机场飞出。箭头必须跟着货流方向。
+    if(isDest){
+      addArc(o.code,a.code,o.lon,o.lat,a.lon,a.lat);
+      origins.push(o.code);
+    }else{
+      addArc(a.code,o.code,a.lon,a.lat,o.lon,o.lat);
+    }
+  });
+  localMap.render({points:pts,arcs:arcs,selected:self,showLabels:true});
+
+  // 旧逻辑用中位数剔除"离群点"，结果把目的地 DXB 本身剔掉，
+  // 只剩中国一侧（截图图一）。这里 keepAll=true 让起终点都留在视野内；
+  // maxK 3.5 是默认上限，手动缩放仍可继续放大。
+  const fitPts=pts.filter(p=>p.lon!=null&&p.lat!=null);
+  if(fitPts.length>1)localMap.fitTo(fitPts,{maxK:3.5,keepAll:true});
+  else localMap.reset();
+  return origins.filter((c,i)=>origins.indexOf(c)===i);
+}
+
+function render(){
+  if(!loaded)return;
+  const out=getResults();
+  const isEmpty=out===null;
+  $('#empty-state').hidden=!isEmpty;
+  $('#list-view').hidden=isEmpty||curView!=='list';
+  $('#map-view').hidden=isEmpty||curView!=='map';
+  $('#meta').textContent=isEmpty?'':resultCountText(out)+(out.length>shown?' — showing first '+shown:'');
+  if(isEmpty)return;
+  if(curView==='map'){renderMap(out);return;}
+  if(!out.length){$('#rows').innerHTML='<tr><td colspan="6" class="empty-row">No match. Try a code, city or country.</td></tr>';return;}
+  let h=out.slice(0,shown).map(a=>{
+    const nm=a.cn_name?esc(a.name)+' <span class="sub">'+esc(a.cn_name)+'</span>':esc(a.name);
+    // 城市后附中文名（如 "Antwerp 安特卫普"）；国家后附中文名（"Belgium 比利时"）
+    const cityCn=(a.city_cn&&a.city_cn!==a.city)?' <span class="cn">'+esc(a.city_cn)+'</span>':'';
+    const cc=a.city_code&&a.city_code!==a.code?esc(a.city)+cityCn+' <span class="badge b-city">'+esc(a.city_code)+'</span>':esc(a.city)+cityCn;
+    const ctry=COUNTRIES[a.country]||[a.country];
+    const ctryTxt=esc(ctry[0]||a.country)+((ctry[1]&&ctry[1]!==ctry[0])?' <span class="cn">'+esc(ctry[1])+'</span>':'');
+    return '<tr data-code="'+esc(a.code)+'" tabindex="0" aria-haspopup="dialog" aria-label="View details for '+esc(a.code)+' '+esc(a.name)+'">'+
+      '<td data-l="IATA"><span class="code">'+esc(a.code)+'</span></td>'+
+      // 2026-12-01 修复：td 是 flex，机场名裸文本节点与 .sub div 会并排成一行
+      // 导致冲出卡片右缘/中英文叠字 —— 内容必须包进单个 div 里
+      '<td data-l="Airport"><div class="v">'+nm+'<div class="sub">ICAO '+esc(a.icao||'—')+' · '+esc(a.tz||'')+'</div></div></td>'+
+      '<td data-l="City"><div class="v">'+cc+'</div></td>'+
+      '<td data-l="Country"><div class="v">'+ctryTxt+'</div></td>'+
+      '<td data-l="City code">'+esc(a.city_code||'—')+'</td>'+
+      '<td data-l="Customs">'+customsBadge(a)+'</td></tr>';
+  }).join('');
+  if(out.length>shown)h+='<tr class="more-row"><td colspan="6"><button type="button" id="show-more">Show more ('+(out.length-shown).toLocaleString()+' left)</button></td></tr>';
+  $('#rows').innerHTML=h;
+  const more=$('#show-more');if(more)more.addEventListener('click',()=>{shown+=60;render();});
+}
+
+// View toggle removed: list view is always the default presentation.
+
+// 地图缩放控件
+['m','l'].forEach(pfx=>{
+  const zin=$('#'+pfx+'-zoom-in'),zout=$('#'+pfx+'-zoom-out'),rst=$('#'+pfx+'-reset');
+  const mv=()=>pfx==='m'?worldMap:localMap;
+  if(zin)zin.addEventListener('click',()=>{const v=mv();if(v)v.zoomBy(1.35);});
+  if(zout)zout.addEventListener('click',()=>{const v=mv();if(v)v.zoomBy(1/1.35);});
+  if(rst)rst.addEventListener('click',()=>{
+    _worldKick=false; /* 手动重试：允许再次拉取地图数据 */
+    if(p2l&&!WORLD)p2l=null;
+    const v=mv();if(v)v.zoomBy(1); /* no-op 触发实例就绪 */
+    if(pfx==='m'){const out=getResults();renderMap(out||[]);}
+    else if(curCode){const a=BYCODE[curCode];const lanes=currentLanes();renderDetailMap(a,lanes.lanes,lanes.isDest);}
+  });
+});
+
+async function openDetail(code,tr){
+  const a=BYCODE[code];if(!a)return;
+  const wasOpen=!!curCode;
+  if(!wasOpen){
+    detailReturnFocus=tr||(document.activeElement&&document.activeElement!==document.body?document.activeElement:$('#q'));
+  }
+  if(lastTr)lastTr.classList.remove('sel');
+  lastTr=tr||null;
+  if(lastTr)lastTr.classList.add('sel');
+  curCode=code;
+  pushRecent(code);
+  const copyStatus=$('#d-copy-status');
+  copyStatus.textContent='';
+  copyStatus.classList.remove('is-error');
+  // 最近搜索会重建快捷按钮；若原入口被替换，关闭时回到对应新按钮。
+  if(detailReturnFocus&&!detailReturnFocus.isConnected&&detailReturnFocus.dataset&&detailReturnFocus.dataset.code){
+    const returnCode=detailReturnFocus.dataset.code;
+    detailReturnFocus=document.querySelector('#quick-recent [data-code="'+returnCode+'"], #quick [data-code="'+returnCode+'"]')||$('#q');
+  }
+  try{history.replaceState(null,'','#'+code.toUpperCase())}catch(e){}
+  const detail=$('#detail');
+  // 桌面端把详情移到结果列表上方，点击后立即在视线内看到
+  if(window.innerWidth>680){
+    const anchor=$('#meta');
+    if(detail.parentNode!==anchor.parentNode||detail.nextSibling!==anchor.nextSibling){
+      anchor.parentNode.insertBefore(detail,anchor.nextSibling);
+    }
+  }
+  detail.hidden=false;
+  syncDetailMode();
+  renderDetail(a);
+  if(window.innerWidth<=680)detail.scrollTop=0;
+  else detail.scrollIntoView({behavior:'smooth',block:'start'});
+  $('#d-close').focus({preventScroll:window.innerWidth<=680});
+  needExtras().then(()=>{if(curCode===code)renderDetail(BYCODE[code]);});
+}
+
+// 当前机场的航线数据（出港/进港）
+function currentLanes(){
+  const a=curCode?BYCODE[curCode]:null;
+  if(!a)return {lanes:[],isDest:false};
+  const arr=(LANES&&LANES.pod&&LANES.pod[a.code])||[];
+  const dep=(LANES&&LANES.pol&&LANES.pol[a.code])||[];
+  const lanes=arr.length?arr:dep;
+  return {lanes:lanes,isDest:arr.length>0};
+}
+
+function renderDetail(a){
+  const nm=a.cn_name?a.name+' ('+a.cn_name+')':a.name;
+  $('#d-title').textContent=a.code+' — '+(a.city||a.name)+((a.city_cn&&a.city_cn!==a.city)?' '+a.city_cn:'');
+  const ccMeta=(a.city_code&&a.city_code!==a.code)?' · City code '+esc(a.city_code):'';
+  const ctry=COUNTRIES[a.country]||[a.country];
+  const ctryTxt=(ctry[0]||a.country)+((ctry[1]&&ctry[1]!==ctry[0])?' '+ctry[1]:'');
+  const cityTxt=(a.city||'—')+((a.city_cn&&a.city_cn!==a.city)?' '+a.city_cn:'');
+  $('#d-meta').innerHTML=esc(nm)+' · ICAO '+esc(a.icao||'—')+' · '+esc(ctryTxt)+
+    ccMeta+' · '+customsBadge(a,true);
+  // 结构化字段：手机只留 4 个核心字段，其余点 "More details" 展开
+  const core=[['IATA',a.code],['ICAO',a.icao||'—'],['City',cityTxt],['Country',ctryTxt]];
+  // 用户反馈：时区 / 坐标 / 电话无需展示，业务字段只留 Hub for
+  const more=[];
+  if(a.state)more.push(['State / Province',a.state]);
+  if(a.continent)more.push(['Continent',a.continent]);
+  if(a.hub)more.push(['Hub for',a.hub.replace(/,/g,' / ')]);
+  const fh=f=>'<div class="f"><span>'+esc(f[0])+'</span><b>'+esc(f[1])+'</b></div>';
+  $('#d-facts').innerHTML=core.map(fh).join('')+
+    (more.length?'<button class="facts-toggle" type="button" aria-expanded="false">More details <span class="arw">▾</span></button><div class="facts-more">'+more.map(fh).join('')+'</div>':'');
+  $('#d-quote').href='/rates/?pod='+encodeURIComponent(a.code);
+  $('#d-quote').textContent='Check Rates to '+a.code+' →';
+
+  const {lanes:lanes,isDest:isDest}=currentLanes();
+  const origins=renderDetailMap(a,lanes,isDest);
+  // caption 写"起点 → 目的地"，不再拿目的地自身的坐标冒充中国机场坐标
+  $('#d-mapcap').textContent=(lanes.length&&isDest&&origins.length)
+    ?origins.join(' · ')+' → '+a.code+' · '+origins.length+' origin'+(origins.length>1?'s':'')+' · click a label for live rates'
+    :(lanes.length
+      ?(isDest?'Inbound lanes to ':'Outbound lanes from ')+a.code+' · click a label for live rates'
+      :a.code+' location · '+(a.lat!=null?a.lat.toFixed(2)+'°, ':'')+(a.lon!=null?a.lon.toFixed(2)+'°':''));
+
+  const body=$('#lanes-body');
+  if(lanes.length){
+    $('#lanes-sub').textContent=isDest?'Indicative rates to '+a.code+' · USD/kg':'Indicative rates from '+a.code+' · USD/kg';
+    body.innerHTML=lanes.map(l=>{
+      const parts=l.r.split('-'),label=isDest?parts[0]+' → '+a.code:l.r;
+      return '<div class="lane"><div class="rt">'+esc(label)+'<small>'+esc(l.c||'')+' · '+esc(l.tt||'')+' · '+esc(l.s||'')+'</small></div><div class="pr">$'+l.p.toFixed(2)+'<small>/kg</small></div></div>';
+    }).join('');
+  }else{
+    $('#lanes-sub').textContent='';
+    body.innerHTML=LANES?'<div class="lanes-empty">No published rate for this airport yet. The current public dataset includes '+Object.keys(LANES.pod||{}).length+' destination airports; other lanes may be available on request. <b>Request a quote</b> and we’ll get back within hours.</div>'
+      :(LANES_FAILED?'<div class="lanes-empty">Rate data is temporarily unavailable. You can retry by reloading the page, or request a quote and we’ll confirm the current rate.</div>'
+      :'<div class="loading-line"><span class="spin"></span>Loading rates…</div>');
+  }
+  renderSameCity(a);
+}
+// 同城机场对比：同 city_code 的兄弟机场 + 最低挂价（LANES 到达后由 renderDetail 重跑自动补上）
+function renderSameCity(a){
+  const box=$('#d-samecity'),chips=$('#d-citychips');
+  if(!box||!chips)return;
+  if(!a.city_code){box.hidden=true;return;}
+  const sibs=DATA.filter(x=>x.city_code===a.city_code&&x.code!==a.code);
+  if(!sibs.length){box.hidden=true;return;}
+  box.hidden=false;
+  chips.innerHTML=sibs.slice(0,10).map(s=>{
+    const cityCn=(s.city_cn&&s.city_cn!==s.city)?' '+s.city_cn:'';
+    const lanes=(LANES&&LANES.pod&&LANES.pod[s.code])||[];
+    let pr='<span class="cc-pr onreq">on request</span>';
+    if(lanes.length){
+      const best=Math.min.apply(null,lanes.map(l=>l.p));
+      pr='<span class="cc-pr">from $'+best.toFixed(2)+'/kg</span>';
+    }
+    return '<button class="d-citychip" type="button" data-code="'+esc(s.code)+'">'+
+      '<span class="cc-code">'+esc(s.code)+'</span>'+esc(s.city)+cityCn+pr+'</button>';
+  }).join('');
+  chips.querySelectorAll('.d-citychip').forEach(b=>b.addEventListener('click',()=>openDetail(b.dataset.code)));
+}
+// 详情内交互：元素会被重绘，事件委托挂在不变的容器上
+$('#d-meta').addEventListener('click',e=>{
+  const b=e.target.closest('.cust-info');
+  if(!b)return;
+  const open=b.closest('.cust-wrap').classList.toggle('open');
+  b.setAttribute('aria-expanded',open?'true':'false');
+});
+// 点面板其它位置收起气泡
+$('#detail').addEventListener('click',e=>{
+  if(e.target.closest('.cust-wrap'))return;
+  $('#detail').querySelectorAll('.cust-wrap.open').forEach(w=>{
+    w.classList.remove('open');
+    const b=w.querySelector('.cust-info');if(b)b.setAttribute('aria-expanded','false');
+  });
+});
+$('#d-facts').addEventListener('click',e=>{
+  const b=e.target.closest('.facts-toggle');
+  if(!b)return;
+  const open=b.nextElementSibling.classList.toggle('open');
+  b.setAttribute('aria-expanded',open?'true':'false');
+});
+// 触屏设备没有滚轮，提示文案要跟实际输入方式一致
+const coarsePointer=window.matchMedia&&matchMedia('(pointer:coarse)').matches;
+document.querySelectorAll('.map-hint').forEach(el=>{
+  el.textContent=coarsePointer?'Pinch or buttons to zoom · drag to pan':'Scroll to zoom · drag to pan';
+});
+function setRateInfoOpen(open){
+  const info=$('#rate-info');
+  if(!info)return;
+  info.classList.toggle('open',open);
+  info.setAttribute('aria-expanded',open?'true':'false');
+}
+function closeDetailPopovers(){
+  $('#detail').querySelectorAll('.cust-wrap.open').forEach(w=>{
+    w.classList.remove('open');
+    const b=w.querySelector('.cust-info');if(b)b.setAttribute('aria-expanded','false');
+  });
+  setRateInfoOpen(false);
+}
+// 移动端把详情作为模态层：保留各元素原有 inert 状态，切回桌面时完整恢复。
+function lockDetailBackground(){
+  if(detailBodyLocked)return;
+  detailBodyLocked=true;
+  backgroundInertStates=[];
+  bodyOverflowBeforeDetail=document.body.style.overflow;
+  document.body.style.overflow='hidden';
+  const main=$('main.tool-wrap');
+  const detail=$('#detail');
+  const lock=el=>{
+    if(!el||el===main||el===detail||el.tagName==='SCRIPT'||el.tagName==='STYLE')return;
+    backgroundInertStates.push({el:el,wasInert:el.hasAttribute('inert')});
+    el.setAttribute('inert','');
+  };
+  Array.from(document.body.children).forEach(lock);
+  if(main)Array.from(main.children).forEach(el=>{if(el!==detail)lock(el);});
+}
+function unlockDetailBackground(){
+  if(detailBodyLocked){
+    backgroundInertStates.forEach(item=>{
+      if(item.wasInert)item.el.setAttribute('inert','');
+      else item.el.removeAttribute('inert');
+    });
+  }
+  backgroundInertStates=[];
+  if(detailBodyLocked)document.body.style.overflow=bodyOverflowBeforeDetail;
+  detailBodyLocked=false;
+}
+function syncDetailMode(){
+  if($('#detail').hidden)return;
+  const mobile=detailMobileMQ.matches;
+  $('#detail').setAttribute('aria-modal',mobile?'true':'false');
+  if(mobile)lockDetailBackground();else unlockDetailBackground();
+}
+function getDetailFocusable(){
+  return Array.from($('#detail').querySelectorAll('a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])'))
+    .filter(el=>el.getClientRects().length&&!el.closest('[hidden]'));
+}
+function closeDetail(restoreFocus){
+  if(restoreFocus===undefined)restoreFocus=true;
+  const wasOpen=!!curCode||!$('#detail').hidden;
+  const returnTarget=detailReturnFocus;
+  $('#detail').hidden=true;
+  curCode=null;
+  closeDetailPopovers();
+  unlockDetailBackground();
+  try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}
+  if(lastTr){lastTr.classList.remove('sel');lastTr=null;}
+  detailReturnFocus=null;
+  if(restoreFocus&&wasOpen){
+    let target=returnTarget;
+    if(target&&!target.isConnected&&target.dataset&&target.dataset.code){
+      const returnCode=target.dataset.code;
+      target=document.querySelector('#quick-recent [data-code="'+returnCode+'"], #quick [data-code="'+returnCode+'"]');
+    }
+    if(!target||!target.isConnected||typeof target.focus!=='function')target=$('#q');
+    try{target.focus({preventScroll:true});}catch(e){target.focus();}
+  }
+}
+$('#d-close').addEventListener('click',()=>closeDetail());
+$('#rows').addEventListener('click',e=>{const tr=e.target.closest('tr[data-code]');if(tr)openDetail(tr.dataset.code,tr);});
+$('#rows').addEventListener('keydown',e=>{
+  const tr=e.target.closest('tr[data-code]');
+  if(!tr||e.target.closest('a,button,input,select,textarea'))return;
+  if(e.key==='Enter'||e.key===' '){
+    e.preventDefault();
+    openDetail(tr.dataset.code,tr);
+  }
+});
+$('#detail').addEventListener('keydown',e=>{
+  if(e.key==='Escape'){
+    const custOpen=$('#detail').querySelector('.cust-wrap.open .cust-info');
+    const rateOpen=$('#rate-info.open');
+    if(custOpen||rateOpen){
+      e.preventDefault();e.stopPropagation();
+      closeDetailPopovers();
+      if(custOpen)custOpen.focus();else $('#rate-info').focus();
+      return;
+    }
+    e.preventDefault();e.stopPropagation();
+    closeDetail();
+    return;
+  }
+  if(e.key!=='Tab'||!detailMobileMQ.matches)return;
+  const focusable=getDetailFocusable();
+  if(!focusable.length){e.preventDefault();return;}
+  const first=focusable[0],last=focusable[focusable.length-1];
+  if(e.shiftKey&&(document.activeElement===first||!$('#detail').contains(document.activeElement))){
+    e.preventDefault();last.focus();
+  }else if(!e.shiftKey&&document.activeElement===last){
+    e.preventDefault();first.focus();
+  }
+});
+if(detailMobileMQ.addEventListener)detailMobileMQ.addEventListener('change',syncDetailMode);
+else if(detailMobileMQ.addListener)detailMobileMQ.addListener(syncDetailMode);
+// ================= 自动补全（seebay 式：输入即候选，点选进详情） =================
+let acItems=[],acActive=-1,acOpen=false;
+const ac=$('#ac'),qEl=$('#q');
+
+// 把候选里命中的词高亮（简单前缀/包含匹配，中英都标）
+function hl(text,q){
+  if(!q)return esc(text);
+  const t=text||'',lt=t.toLowerCase(),lq=q.toLowerCase();
+  let i=lt.indexOf(lq);
+  if(i<0)return esc(t);
+  return esc(t.slice(0,i))+'<em>'+esc(t.slice(i,i+q.length))+'</em>'+esc(t.slice(i+q.length));
+}
+function buildAC(){
+  const q=qEl.value.trim();
+  const popular=['PVG','CAN','PEK','SZX','HKG','JFK','LAX','LHR','FRA','CDG','DXB','SIN'];
+  let out,head;
+  if(!q){
+    out=DATA.filter(a=>popular.indexOf(a.code)>=0).slice(0,8);
+    head='<div class="ac-head">Smart suggestions · popular airports</div>';
+  }else{
+    if(window.FuzzySearch)out=window.FuzzySearch.search(DATA,q.toLowerCase(),15);
+    else out=DATA.filter(a=>a.hay.indexOf(q.toLowerCase())>=0).slice(0,15);
+    head='<div class="ac-head">Smart suggestions · '+esc(q)+'</div>';
+  }
+  acItems=out||[];
+  if(!acItems.length){
+    ac.innerHTML=head+'<div class="ac-empty">No match for “'+esc(q)+'”. Try a code, city or country.</div>';
+    ac.hidden=false;acOpen=true;setARIA();return;
+  }
+  ac.innerHTML=head+acItems.map((a,i)=>{
+    const cc=(a.city_code&&a.city_code!==a.code)?' <span class="badge b-city">'+esc(a.city_code)+'</span>':'';
+    const ctry=COUNTRIES[a.country]||[a.country];
+    const ctryTxt=(ctry[0]||a.country)+((ctry[1]&&ctry[1]!==ctry[0])?' '+ctry[1]:'');
+    const cityTxt=a.city+((a.city_cn&&a.city_cn!==a.city)?' '+a.city_cn:'');
+    return '<button class="ac-item" type="button" role="option" data-i="'+i+'" data-code="'+esc(a.code)+'">'+
+      '<span class="ac-code">'+esc(a.code)+'</span>'+
+      '<span class="ac-main"><span class="ac-name">'+hl(a.name,q)+(a.cn_name?' <span class="sub" style="font-weight:400">'+esc(a.cn_name)+'</span>':'')+'</span>'+
+      '<span class="ac-sub">'+hl(cityTxt,q)+'<span class="dot">·</span>'+hl(ctryTxt,q)+cc+'</span></span>'+
+      (a.customs===1?'<span class="ac-match">Customs</span>':'')+
+      '</button>';
+  }).join('');
+  ac.hidden=false;acOpen=true;acActive=-1;setARIA();
+}
+function setARIA(){qEl.setAttribute('aria-expanded',acOpen?'true':'false');}
+function closeAC(){ac.hidden=true;acOpen=false;acActive=-1;setARIA();}
+function openFromAC(i){
+  const a=acItems[i];if(!a)return;
+  closeAC();
+  qEl.value=a.code;
+  closeDetail(false);
+  render();
+  const resultRow=Array.from($('#rows').querySelectorAll('tr[data-code]')).find(tr=>tr.dataset.code===a.code);
+  openDetail(a.code,resultRow||null);
+}
+ac.addEventListener('mousedown',e=>{ // mousedown 先于 blur，避免点击被吞
+  const it=e.target.closest('.ac-item');
+  if(it){e.preventDefault();openFromAC(+it.dataset.i);}
+});
+function debounceAC(){clearTimeout(timer);timer=setTimeout(buildAC,80);}
+qEl.addEventListener('input',debounceAC);
+qEl.addEventListener('compositionend',debounceAC);
+qEl.addEventListener('search',debounceAC);
+qEl.addEventListener('focus',buildAC);
+qEl.addEventListener('keydown',e=>{
+  if(!acOpen){if(e.key==='Enter'){e.preventDefault();shown=60;closeDetail(false);closeAC();render();}return;}
+  if(e.key==='ArrowDown'){e.preventDefault();acActive=Math.min(acItems.length-1,acActive+1);syncACActive();}
+  else if(e.key==='ArrowUp'){e.preventDefault();acActive=Math.max(0,acActive-1);syncACActive();}
+  else if(e.key==='Enter'){e.preventDefault();if(acActive>=0)openFromAC(acActive);else{closeAC();showACAsResults();}}
+  else if(e.key==='Escape'){closeAC();}
+});
+function syncACActive(){
+  ac.querySelectorAll('.ac-item').forEach((el,i)=>el.classList.toggle('active',i===acActive));
+  const el=ac.querySelector('.ac-item.active');if(el)el.scrollIntoView({block:'nearest'});
+}
+// 回车但没选候选：把当前候选直接当成结果列表展示（原行为）
+function showACAsResults(){shown=60;closeDetail(false);render();}
+// 点击别处收起下拉
+document.addEventListener('click',e=>{if(!e.target.closest('.input-wrap'))closeAC();});
+// Search 按钮：有候选选中就进详情，否则出结果列表
+$('#btn-search').addEventListener('click',()=>{
+  if(acOpen&&acItems.length){openFromAC(acActive>=0?acActive:0);}
+  else{shown=60;closeDetail(false);closeAC();render();}
+  qEl.blur();
+});
+// ℹ 提示标签：点一下切换（hover 由 CSS 处理）
+const rateInfo=$('#rate-info');
+rateInfo.addEventListener('click',e=>{e.stopPropagation();setRateInfoOpen(!rateInfo.classList.contains('open'));});
+rateInfo.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();setRateInfoOpen(!rateInfo.classList.contains('open'));}});
+document.addEventListener('click',e=>{if(!e.target.closest('.info-tag'))setRateInfoOpen(false);});
+
+init();
+</script>
+<script src="/assets/js/site-config.js"></script>
+<script src="/assets/js/nav.js"></script>
+</body>
+</html>

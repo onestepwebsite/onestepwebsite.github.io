@@ -1,0 +1,788 @@
+{
+  "fetched_at": "2026-12-16T15:43:31+08:00",
+  "content_hash": "a59872e8eea4a7f3",
+  "generator": "onestepwebsite/scripts/fetch-news.py",
+  "criteria": "Direct public feeds/original pages; air-freight relevance; >=120 English words and >=3 valid paragraphs; no paywall bypass",
+  "window_days": 14,
+  "count": 11,
+  "stats": {
+    "raw_recent_entries": 170,
+    "candidates_checked": 27,
+    "kept": 11,
+    "skipped": {
+      "not_air_cargo_title": 66,
+      "not_relevant_or_noise": 12
+    },
+    "sources": {
+      "Air Cargo Week": {
+        "feed": "ok",
+        "recent_entries": 30,
+        "kept": 3
+      },
+      "FreightWaves": {
+        "feed": "ok",
+        "recent_entries": 50,
+        "kept": 1
+      },
+      "WorldACD": {
+        "feed": "ok",
+        "recent_entries": 0,
+        "kept": 0
+      },
+      "STAT Trade Times": {
+        "feed": "ok",
+        "recent_entries": 50,
+        "kept": 1
+      },
+      "The Loadstar": {
+        "feed": "ok",
+        "recent_entries": 10,
+        "kept": 0
+      },
+      "Payload Asia": {
+        "feed": "ok",
+        "recent_entries": 10,
+        "kept": 2
+      },
+      "Aviation24": {
+        "feed": "ok",
+        "recent_entries": 10,
+        "kept": 0
+      },
+      "Air Cargo News": {
+        "feed": "ok",
+        "recent_entries": 10,
+        "kept": 4
+      }
+    },
+    "local_real_covers": 9,
+    "fallback_covers": 2,
+    "image_download_failures": 3,
+    "target_note": "8-15 preferred; quality threshold takes precedence over count",
+    "manual_editorial_cleanup": "Removed 4 rejected articles and trimmed off-topic/promotional/decorative content on 2026-12-16; historical crawl counters retained"
+  },
+  "errors": [],
+  "articles": [
+    {
+      "slug": "atlas-vietnam-airlines-explore-cargo-tie-up-abc3d5e4",
+      "title_en": "Atlas, Vietnam Airlines explore cargo tie-up",
+      "summary_en": "Atlas Air Worldwide and Vietnam Airlines have signed a memorandum of understanding (MoU) to explore strategic cooperation across aircraft operations, fleet development and air cargo services. Vietnam’s General Secretary of the Communist Party and President, To Lam, witnessed the signing .",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Atlas Air Worldwide and Vietnam Airlines have signed a memorandum of understanding (MoU) to explore strategic cooperation across aircraft operations, fleet development and air cargo services. Vietnam’s General Secretary of the Communist Party and President, To Lam, witnessed the signing ."
+        },
+        {
+          "type": "p",
+          "text": "The agreement provides a framework for both companies to assess opportunities to support Vietnam Airlines’ global network expansion, leveraging Atlas Air’s expertise in aircraft operations, fleet solutions and aviation logistics."
+        },
+        {
+          "type": "p",
+          "text": "Potential areas of cooperation include aircraft leasing, Aircraft, Crew, Maintenance and Insurance (ACMI) services, freighter fleet development, network planning and commercial cargo capacity on Atlas Air-operated flights."
+        },
+        {
+          "type": "p",
+          "text": "The companies will also explore opportunities in sustainable aviation fuel (SAF) and the potential establishment of a joint venture to develop a cargo airline."
+        },
+        {
+          "type": "p",
+          "text": "Michael Steen, Chief Executive Officer, Atlas Air Worldwide , said, “ Vietnam plays an increasingly important role in global trade, creating new opportunities for air cargo. We value our relationship with Vietnam Airlines and look forward to exploring how we can build on our respective strengths to support the country’s growing connectivity to markets around the world.”"
+        },
+        {
+          "type": "p",
+          "text": "Last month, Steen met with senior government and aviation officials in Hanoi to discuss strengthening cooperation in aviation and logistics, supporting Vietnam’s ambition to become a leading regional logistics hub. Atlas considers Vietnam a key growth market and is among the country’s largest freight operators."
+        }
+      ],
+      "category": "capacity",
+      "published": "2026-12-16T13:05:18+08:00",
+      "source": "STAT Trade Times",
+      "source_url": "https://www.stattimes.com/air-cargo/atlas-vietnam-airlines-explore-cargo-tie-up-12913351",
+      "reading_minutes": 3,
+      "cover_image": "/assets/about/capacity_loading.webp",
+      "region": "asia-global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 221
+    },
+    {
+      "slug": "test-flights-begin-for-second-airbus-a350f-7d063c2b",
+      "title_en": "Test flights begin for second Airbus A350F",
+      "summary_en": "Data from FlightRadar 24 shows that the aircraft which has the test registration F-WCGO took off at 10 26am local time and conducted a flight lasting three hours heading up past Bordeaux and La Rochelle before completing a loop over the Bay of Biscay and heading…",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Airbus has started tests flights with its second A350 freighter as the airframer reaches “another milestone” in the development of the aircraft."
+        },
+        {
+          "type": "p",
+          "text": "Airbus confirmed on social media that the second test aircraft, MSN701, today took to the skies over Toulouse."
+        },
+        {
+          "type": "p",
+          "text": "Data from FlightRadar 24 shows that the aircraft, which has the test registration F-WCGO, took off at 10:26am local time and conducted a flight lasting three hours, heading up past Bordeaux and La Rochelle before completing a loop over the Bay of Biscay and heading back to Toulouse."
+        },
+        {
+          "type": "p",
+          "text": "Airbus said the flight was “another milestone” in the programme. It follows the first flight of sister aircraft, MSN700 , on 29 September."
+        },
+        {
+          "type": "p",
+          "text": "Airbus believes that the test and certification campaign will take around nine months from the first flight."
+        },
+        {
+          "type": "p",
+          "text": "Having two freighters gives Airbus the opportunity to run tests in parallel and save time."
+        },
+        {
+          "type": "p",
+          "text": "While MSN700 has been focused on aerodynamics, flight-control laws, performance and handling, MSN701 will concentrate on systems testing, reports Air Cargo News sister publication FlightGlobal ."
+        },
+        {
+          "type": "p",
+          "text": "This includes validation of air conditioning, smoke detection, and participation in the hot- and cold-weather campaigns."
+        },
+        {
+          "type": "p",
+          "text": "It will also be used to check loading and unloading procedures and take part in customer demonstrations."
+        },
+        {
+          "type": "p",
+          "text": "The company is targeting simultaneous certification from EASA and the FAA under the latest Amendment 27 safety regulations. It hopes to begin delivering aircraft to customers in the second half of next year."
+        },
+        {
+          "type": "p",
+          "text": "Airbus has so far secured 115 orders for the model from 14 confirmed customers."
+        },
+        {
+          "type": "p",
+          "text": "Most recently, the company secured eight orders from an unnamed customer back in September."
+        }
+      ],
+      "category": "capacity",
+      "published": "2026-12-16T03:47:33+08:00",
+      "source": "Air Cargo News",
+      "source_url": "https://www.aircargonews.net/freighter-operator/2026/12/test-flights-begin-for-second-airbus-a350f",
+      "reading_minutes": 3,
+      "cover_image": "/assets/news/test-flights-begin-for-second-airbus-a350f-7d063c2b-0.webp",
+      "region": "global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 262
+    },
+    {
+      "slug": "ai-driven-demand-to-sustain-airfreight-growth-as-fuel-costs-keep-3014136e",
+      "title_en": "AI-driven demand to sustain airfreight growth as fuel costs keep rates elevated in 2027",
+      "summary_en": "Data centre hardware has overtaken e-commerce as the main driver of air cargo growth, with demand expected to remain strong next year. Political resistance to US data centre construction and tighter chip export controls pose risks, while elevated jet fuel prices are likely to support rates.",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Data centre hardware has overtaken e-commerce as the main driver of air cargo growth, with demand expected to remain strong next year. Political resistance to US data centre construction and tighter chip export controls pose risks, while elevated jet fuel prices are likely to support rates."
+        },
+        {
+          "type": "p",
+          "text": "Data centre hardware has overtaken e-commerce as the principal driver of airfreight volume growth, with the expansion of artificial intelligence infrastructure expected to sustain demand across global cargo markets in 2027."
+        },
+        {
+          "type": "p",
+          "text": "The surge in AI investment is generating demand for hardware used in data centres, shifting the composition of air cargo growth at a time when changes to European Union de minimis rules have delivered another setback to e-commerce shipments."
+        },
+        {
+          "type": "p",
+          "text": "High-tech cargo is expected to remain a major contributor to global airfreight demand next year, although political and regulatory developments could temper growth on some of the industry’s busiest trade lanes."
+        },
+        {
+          "type": "p",
+          "text": "Opposition to data centre construction in the US could slow the pace of infrastructure investment, while tighter controls on chip exports could constrain shipments across transpacific and intra-Asia markets. The overall contribution from technology-related cargo is nevertheless expected to remain substantial."
+        },
+        {
+          "type": "p",
+          "text": "Fuel costs support airfreight rates Airfreight rates are forecast to remain broadly in line with 2026 levels in 2027, with seasonal price movements following a similar pattern."
+        },
+        {
+          "type": "p",
+          "text": "Airlines are shifting capacity to meet demand, while continued data centre hardware shipments are expected to support cargo volumes. Elevated jet fuel prices are providing an additional source of upward cost pressure, linked to the closure of the Strait of Hormuz and disruption to Gulf operations."
+        },
+        {
+          "type": "p",
+          "text": "The duration of the disruption is likely to be important for pricing. Fuel costs are expected to remain elevated until Hormuz reopens, and refined fuel markets may take time to normalise even after shipping movements through the strait resume."
+        },
+        {
+          "type": "p",
+          "text": "Higher fuel costs could therefore persist into a substantial part of 2027, limiting the scope for airfreight rates to decline despite adjustments to airline capacity."
+        }
+      ],
+      "category": "policy",
+      "published": "2026-12-16T00:16:57+08:00",
+      "source": "Air Cargo Week",
+      "source_url": "https://aircargoweek.com/ai-demand-sustain-airfreight-growth-fuel-costs",
+      "reading_minutes": 3,
+      "cover_image": "/assets/news/ai-driven-demand-to-sustain-airfreight-growth-as-fuel-costs-keep-3014136e-0.webp",
+      "region": "asia-global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 325
+    },
+    {
+      "slug": "brussels-airport-bucks-the-trend-with-cargo-volumes-on-the-rise-ba753162",
+      "title_en": "Brussels Airport bucks the trend with cargo volumes on the rise",
+      "summary_en": "Brussels Airport continued to see its air cargo volumes rise in November despite the impact of the European Union’s (EU) e-commerce charge earlier in the year.",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Brussels Airport continued to see its air cargo volumes rise in November despite the impact of the European Union’s (EU) e-commerce charge earlier in the year."
+        },
+        {
+          "type": "p",
+          "text": "The Belgian airport reported a 9.3% year-on-year increase in air cargo volumes in November to 75,477 tonnes despite European cargo volumes coming under pressure as a result of lower e-commerce demand."
+        },
+        {
+          "type": "p",
+          "text": "Brussels Airport said that growth of 9% was recorded in flown cargo while trucked cargo was up by 10%."
+        },
+        {
+          "type": "p",
+          "text": "The increase in flown cargo is mainly due to growth in integrator volumes which improved by 18% and full cargo which was up by 4%."
+        },
+        {
+          "type": "p",
+          "text": "On the other hand, belly cargo registered a slight year-on-year decrease of 0.3%."
+        },
+        {
+          "type": "p",
+          "text": "Looking at regional performance for the airport’s three main import locations, Asia registered a decline in demand in November, but North and South America recorded growth."
+        },
+        {
+          "type": "p",
+          "text": "On the export side, Asia also saw a slight decline but remains the leading export region, while South America and Africa recorded growth."
+        },
+        {
+          "type": "p",
+          "text": "The increase in demand comes despite the EU introducing a €3 per item low-value package charge in July."
+        },
+        {
+          "type": "p",
+          "text": "The charge has resulted in many of Europe’s airports seeing cargo volumes come under pressure."
+        },
+        {
+          "type": "p",
+          "text": "Figures from consultant Rotate show that compared with June, before the EU charge was added, e-commerce imports into Europe were down 48% in August, 44% in September and were still 39% behind in October."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, Frankfurt Airport felt the impact of the EU e-commerce charge in November as air cargo volumes fell for the first time since May."
+        },
+        {
+          "type": "p",
+          "text": "Belgian Airports also suffered from nationwide strike action in November."
+        }
+      ],
+      "category": "capacity",
+      "published": "2026-12-15T22:01:04+08:00",
+      "source": "Air Cargo News",
+      "source_url": "https://www.aircargonews.net/cargo-airport/2026/12/brussels-airport-bucks-the-trend-with-cargo-volumes-on-the-rise",
+      "reading_minutes": 3,
+      "cover_image": "/assets/news/brussels-airport-bucks-the-trend-with-cargo-volumes-on-the-rise-ba753162-0.webp",
+      "region": "asia-global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 267
+    },
+    {
+      "slug": "airfreight-rates-rise-as-jet-fuel-cost-continues-to-ease-6b19b0aa",
+      "title_en": "Airfreight rates rise as jet fuel cost continues to ease",
+      "summary_en": "Global airfreight rates continued to rise last week, extending their traditional peak season gains for a second full week after Black Friday according to the latest data from TAC Index, leading price reporting agency on air freight markets.",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Global airfreight rates continued to rise last week, extending their traditional peak season gains for a second full week after Black Friday according to the latest data from TAC Index, leading price reporting agency on air freight markets."
+        },
+        {
+          "type": "p",
+          "text": "The global Baltic Air Freight Index (BAI00) calculated by TAC went up by a further +3.3 percent in the seven days to December 14, taking its gain over 12 months to +19.7 percent."
+        },
+        {
+          "type": "p",
+          "text": "The continuing decline of jet fuel prices is offering some relief, these have fallen sharply since the US midterm elections in early November, and dropped by a further -9.5 percent over the week to 11th December, reducing their rise over 12 months to +45.4 percent according to the IATA Jet Fuel Price Monitor."
+        },
+        {
+          "type": "p",
+          "text": "Overall rates on the busiest lanes from China were slightly lower over the week both to Europe and the US. But BAI Spot rates out of both Hong Kong and Shanghai continued to rise, until finally starting to ease on 14th December."
+        },
+        {
+          "type": "p",
+          "text": "The full index of outbound routes from Hong Kong (BAI30), reflecting the whole spectrum of spot and forward business going through, was higher by +1.1 percent week on week (WoW), taking its gain to +19.6 percent year on year (YoY)."
+        },
+        {
+          "type": "p",
+          "text": "Outbound Shanghai (BAI80) gained +1.4 percent WoW, leaving its rise at a more modest +2.4 percent YoY. Rates from elsewhere in North Asia were mixed, with gains WoW from Seoul and Taiwan to the US, but declines to Europe. From South East Asia, trends were similar from Bangkok, but from Vietnam were firmer to Europe and weaker to the US. From India, BAI Spot rates were higher WoW, particularly to the US, while rates overall were up by more to Europe."
+        },
+        {
+          "type": "p",
+          "text": "From Europe rates were relatively firm, led by some strong gains WoW on Transatlantic routes to the US as well as on lanes to Australia, Brazil, the UAE and India. There were also some declines on lanes to China, Japan and South Africa."
+        },
+        {
+          "type": "p",
+          "text": "The index of outbound routes from Frankfurt (BAI20) surged by some +20.5 percent WoW, led by large increases on rates to North America, helping push it up to +51.9 percent YoY – and finally above the highs of both the previous two peak seasons. Outbound London Heathrow (BAI40) eased back a little after big recent gains, dropping by -3.8 percent WoW to leave it at +45.6 percent YoY."
+        },
+        {
+          "type": "p",
+          "text": "Out of North America rates were also pretty firm, with further gains WoW to Europe. This included lanes to Germany and the UK, as well as overall increases on lanes to South America."
+        },
+        {
+          "type": "p",
+          "text": "There were also falls on lanes to China. The index of outbound routes from Chicago (BAI50) posted a gain of +9.9 percent WoW, leaving its increase at +46.6 percent YoY. Rates from Mexico to Europe were also a little higher WoW, and remained substantially higher YoY."
+        }
+      ],
+      "category": "rates",
+      "published": "2026-12-15T21:42:57+08:00",
+      "source": "Air Cargo Week",
+      "source_url": "https://aircargoweek.com/airfreight-rates-rise-as-jet-fuel-cost-continues-to-ease",
+      "reading_minutes": 3,
+      "cover_image": "/assets/news/airfreight-rates-rise-as-jet-fuel-cost-continues-to-ease-6b19b0aa-0.webp",
+      "region": "china",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 490
+    },
+    {
+      "slug": "dhl-gf-adds-nairobi-liege-airfreight-service-supporting-perishab-76e5d25f",
+      "title_en": "DHL GF adds Nairobi-Liege airfreight service supporting perishables",
+      "summary_en": "The service, which offers approximately 100 tonnes of airfreight capacity per flight, commenced on 3 November and operates every Tuesday, said DHL in a press release issued today.",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "DHL Global Forwarding has introduced a weekly airfreight connection between Nairobi, Kenya, and Liège, Belgium that supports demand for perishables and engineering equipment."
+        },
+        {
+          "type": "p",
+          "text": "The service, which offers approximately 100 tonnes of airfreight capacity per flight, commenced on 3 November and operates every Tuesday, said DHL in a press release issued today."
+        },
+        {
+          "type": "p",
+          "text": "Operating as part of DHL’s existing airfreight network, the connection serves demand for cut flowers, fresh fruit, vegetables and engineering equipment."
+        },
+        {
+          "type": "p",
+          "text": "The service provides both lower-deck and main-deck cargo capacity, accommodating a range of shipment requirements."
+        },
+        {
+          "type": "p",
+          "text": "Confirmed for the winter operating season, there are also plans to extend the service into the summer schedule."
+        },
+        {
+          "type": "p",
+          "text": "Liège Airport was chosen for the service as it provides a gateway to key markets across Western and Southern Europe, with onward distribution through DHL Global Forwarding’s European network."
+        },
+        {
+          "type": "p",
+          "text": "This new service also responds to longstanding demand for additional airfreight capacity out of Kenya, said DHL."
+        },
+        {
+          "type": "p",
+          "text": "The company said it decided to add the service now as growth “in DHL Global Forwarding’s airfreight volumes across several trade corridors has created an opportunity to introduce additional capacity at a commercially sustainable cost”."
+        },
+        {
+          "type": "p",
+          "text": "“Africa has significant potential to grow its exports, particularly in the perishables sector, where reliable access to international markets is essential,” said Tobias Maier, chief executive of DHL Global Forwarding Middle East & Africa."
+        },
+        {
+          "type": "p",
+          "text": "“But that potential can only be realised if businesses have the logistics capacity to meet international demand. This new connection is an important step in addressing that challenge, strengthening trade links between Africa and Europe and supporting the growth of Kenyan exporters.”"
+        },
+        {
+          "type": "p",
+          "text": "“Demand for airfreight capacity out of Kenya has been growing, particularly from exporters looking to reach European markets,” added Ben Lambert, vice president, head of airfreight Middle East & Africa at DHL Global Forwarding."
+        },
+        {
+          "type": "p",
+          "text": "“This new connection allows us to respond to that demand with additional capacity, while combining the benefits of a dedicated airfreight service with the flexibility and expertise of a freight forwarder.”"
+        }
+      ],
+      "category": "capacity",
+      "published": "2026-12-15T18:34:45+08:00",
+      "source": "Air Cargo News",
+      "source_url": "https://www.aircargonews.net/editorial/2026/12/dhl-gf-adds-nairobi-liege-airfreight-service-supporting-perishables",
+      "reading_minutes": 3,
+      "cover_image": "/assets/news/dhl-gf-adds-nairobi-liege-airfreight-service-supporting-perishab-76e5d25f-0.webp",
+      "region": "global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 327
+    },
+    {
+      "slug": "cargo-iq-launches-new-smart-data-platform-to-benchmark-air-cargo-2e6aa72f",
+      "title_en": "Cargo iQ launches new Smart Data Platform to benchmark air cargo performance",
+      "summary_en": "Cargo iQ has launched its new Smart Data platform, enabling members to benchmark operational performance against community data and monitor data quality across the air cargo shipment lifecycle.",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Cargo iQ has launched its new Smart Data platform, enabling members to benchmark operational performance against community data and monitor data quality across the air cargo shipment lifecycle."
+        },
+        {
+          "type": "p",
+          "text": "The platform uses the Cargo iQ Shipment Route Map data to provide actionable insights through individual member dashboards and Scorecards, a Tiers matrix to monitor their improvement journey, and analytics for congruence advancement."
+        },
+        {
+          "type": "p",
+          "text": "“Data alone does not create transparency, but a common standard applied to every dataset does,” said Marie Seco-Köppen, Executive Director, Cargo iQ."
+        },
+        {
+          "type": "p",
+          "text": "“When everyone is measured the same way, data becomes insight, benchmarking becomes meaningful, and improvement becomes measurable.”"
+        },
+        {
+          "type": "p",
+          "text": "The data will be used to monitor membership performance and inform work on digitalisation, training, and standards, while supporting Cargo iQ’s four pillars for industry collaboration and quality management."
+        },
+        {
+          "type": "p",
+          "text": "“Smart Data allows members to move beyond reviewing milestone data in isolation and carry out deep-dive analysis in the context of the wider network,” said Franziska Merz, Head of Operational Excellence, Lufthansa Cargo."
+        },
+        {
+          "type": "p",
+          "text": "“It helps provide complete transparency of the members’ service commitments, providing the membership with a more informed basis for improvement initiatives shaped by what the operational data reveals.”"
+        },
+        {
+          "type": "p",
+          "text": "The platform serves airlines, freight forwarders, ground handling agents, and IT system providers, with further development planned to extend its coverage to airports and road feeder service providers."
+        },
+        {
+          "type": "p",
+          "text": "The platform also incorporates Cargo iQ’s Excellence Tower dashboards, providing community and tailored industry insights into shipment performance and data quality."
+        },
+        {
+          "type": "p",
+          "text": "The next phase of development will focus on enhancements to the trade lane analyses, service extensions through daily API feeds, and publishing industry insights for the wider community, with AI-enabled capabilities planned for the platform’s longer-term development."
+        }
+      ],
+      "category": "capacity",
+      "published": "2026-12-15T17:36:03+08:00",
+      "source": "Payload Asia",
+      "source_url": "https://payloadasia.com/2026/12/cargo-iq-launches-smart-data-platform-benchmark-air-cargo-performance",
+      "reading_minutes": 3,
+      "cover_image": "/assets/news/cargo-iq-launches-new-smart-data-platform-to-benchmark-air-cargo-2e6aa72f-0.webp",
+      "region": "global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 277
+    },
+    {
+      "slug": "oman-air-and-astral-aviation-sign-mou-to-strengthen-air-cargo-co-695be005",
+      "title_en": "Oman Air and Astral Aviation sign MOU to strengthen air cargo connectivity between Oman and Africa",
+      "summary_en": "Oman Air has signed a Memorandum of Understanding (MoU) with Astral Aviation, a leading Kenyan cargo airline, to strengthen air cargo connectivity between Oman and Africa and explore new opportunities for commercial cooperation.",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Oman Air has signed a Memorandum of Understanding (MoU) with Astral Aviation, a leading Kenyan cargo airline, to strengthen air cargo connectivity between Oman and Africa and explore new opportunities for commercial cooperation."
+        },
+        {
+          "type": "p",
+          "text": "The agreement follows the introduction of Astral Aviation’s Boeing 767 freighter service between Nairobi and Muscat on 1st December 2026, establishing a new cargo link between the two markets. Through an interline arrangement, the partnership will leverage Oman Air’s international network and Muscat hub alongside Astral Aviation’s extensive African network and dedicated freighter capacity, facilitating the movement of goods between Africa, the Middle East and international markets. The cooperation will also focus on joint commercial initiatives, competitive interline rates, efficient cargo transfers and potential charter opportunities, with scope to increase freighter frequencies in response to market demand."
+        },
+        {
+          "type": "p",
+          "text": "Nasser Al Sharji, Chief Executive Officer of Oman Air, said, “This partnership represents an important step in strengthening trade links between Oman and Africa. By bringing together Astral Aviation’s extensive African network and dedicated freighter capabilities with Oman Air’s international connectivity, we aim to create more efficient cargo flows in both directions, opening up new commercial opportunities for businesses across both markets. The agreement also supports our ambition to strengthen Muscat’s position as an international air cargo hub and contribute to the continued growth of Oman’s logistics sector.”"
+        },
+        {
+          "type": "image",
+          "src": "/assets/news/oman-air-and-astral-aviation-sign-mou-to-strengthen-air-cargo-co-695be005-1.webp",
+          "alt": "Image published with the original article",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "Sanjeev Gadhia, Chief Executive Officer of Astral Aviation, added, “We are delighted to partner with Oman Air in creating a strategic air cargo gateway between Africa, the Middle East and the rest of the world. Our new Nairobi–Muscat freighter service, complemented by Oman Air’s extensive international network, will unlock new trade opportunities for African exporters and provide businesses with greater access to global markets. This partnership reflects our shared commitment to enhancing air cargo connectivity, facilitating international trade and supporting the growth of Oman as a strategic logistics hub connecting Africa with the world.”"
+        },
+        {
+          "type": "p",
+          "text": "The collaboration aligns with Oman’s wider ambitions to develop its logistics sector and strengthen its position as a regional trade and transport hub. For Oman Air Cargo, it represents a further step in developing its cargo capabilities and international partnerships, supporting the continued growth and diversification of its operations."
+        }
+      ],
+      "category": "rates",
+      "published": "2026-12-15T17:19:33+08:00",
+      "source": "Payload Asia",
+      "source_url": "https://payloadasia.com/2026/12/oman-air-astral-aviation-mou-strengthen-air-cargo-connectivity-oman-africa",
+      "reading_minutes": 3,
+      "cover_image": "/assets/news/oman-air-and-astral-aviation-sign-mou-to-strengthen-air-cargo-co-695be005-0.webp",
+      "region": "asia-global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 362
+    },
+    {
+      "slug": "boeing-wins-tentative-777-8-order-from-uzbekistan-s-my-freighter-c1db59e5",
+      "title_en": "Boeing wins tentative 777-8 order from Uzbekistan’s My Freighter",
+      "summary_en": "My Freighter, a startup cargo airline based in Tashkent, Uzbekistan, said Monday it has signed a non-binding letter of intent to purchase five Boeing 777-8 next generation to expand its international route network and cargo capabilities.",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "My Freighter, a startup cargo airline based in Tashkent, Uzbekistan, said Monday it has signed a non-binding letter of intent to purchase five Boeing 777-8 next generation to expand its international route network and cargo capabilities."
+        },
+        {
+          "type": "p",
+          "text": "My Freighter currently operates a fleet of 10 Boeing 767-300 freighters, all leased from Ohio-based Air Transport Services Group , and one 757 freighter."
+        },
+        {
+          "type": "p",
+          "text": "The transaction is the latest move by Boeing ( NYSE: BA ) to close the gap with Airbus in orders for new-model large freighter aircraft. Two weeks ago, FedEx announced it would take eight 777-8 freighters , along with some current model planes, to modernize its fleet. Once finalized, the My Freighter order will grow Boeing’s orderbook for the 777-8 to 105 aircraft, compared to 115 orders at Airbus for the new A350 freighter."
+        },
+        {
+          "type": "p",
+          "text": "Boeing says the first delivery of a 777-8 will take place in late 2028, but the plane is already years behind schedule and ongoing certification delays could push production into 2029 or beyond. But a new durability problem with a seal in the aircraft’s dedicated GE9X engine could cause further development delays for the 777-8 and 777-9 passenger variants, as The Air Current reported ."
+        },
+        {
+          "type": "p",
+          "text": "Since commencing operations in 2019 with two chartered Boeing freighters, My Freighter has grown to connect key markets across Asia, Europe, Africa and the Middle East. It began flying under its own operating certificate in 2023."
+        },
+        {
+          "type": "p",
+          "text": "The 777-8 will give My Freighter long-haul capabilities and greater capacity than possible with the 767s, allowing it to enter new markets."
+        },
+        {
+          "type": "p",
+          "text": "“We see significant long-term opportunities in global air cargo, particularly given Central Asia’s strategic location at the crossroads of major international trade routes. The selection of Boeing’s next-generation freighter reflects our ambition to further expand our global reach, strengthen our competitive position and contribute to Uzbekistan’s development as a major international logistics hub,” said Abdulaziz Abdurakhmanov, founder and CEO of parent company Centrum Holding, in a news release announcing the order."
+        },
+        {
+          "type": "p",
+          "text": "Demand for widebody freighters is strong because air cargo volumes continue to increase annually at a time when the Ukraine and Iran wars are restraining capacity by forcing airlines to take longer routes and aircraft manufacturers face production backlogs due to engine and other issues. Slower passenger production impacts freight because passenger aircraft carry nearly 50% of total global cargo volumes and as airlines hold onto existing planes longer there are fewer units available for the cargo conversion market. Capacity is expected to tighten further because a large portion of the widebody freighter fleet is aging and likely to be retired, analysts say."
+        },
+        {
+          "type": "p",
+          "text": "The 777-8 has a maximum payload of 118 metric tons. It can carry nearly as much cargo as a 747-400 jumbo jet, but has 30% improved fuel efficiency, 25% better operating costs per ton and up to a 60% smaller area for noise impact on the ground, according to Boeing. It also has space for seven additional container positions compared to the 777F."
+        }
+      ],
+      "category": "capacity",
+      "published": "2026-12-15T05:10:18+08:00",
+      "source": "FreightWaves",
+      "source_url": "https://www.freightwaves.com/news/boeing-wins-tentative-777-8-order-from-uzbekistans-my-freighter",
+      "reading_minutes": 3,
+      "cover_image": "/assets/about/capacity_loading.webp",
+      "region": "asia-global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 489
+    },
+    {
+      "slug": "navi-mumbai-airport-cargo-backlog-cleared-after-changes-to-opera-e24fbd00",
+      "title_en": "Navi Mumbai airport cargo backlog cleared after changes to operations",
+      "summary_en": "NMIA says it has handled 42,868 tonnes of cargo since launching dedicated freighter operations in August, with the airport disputing reports that nine airlines suspended services and confirming that corrective measures have cleared outstanding cargo pendency.",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "NMIA says it has handled 42,868 tonnes of cargo since launching dedicated freighter operations in August, with the airport disputing reports that nine airlines suspended services and confirming that corrective measures have cleared outstanding cargo pendency."
+        },
+        {
+          "type": "p",
+          "text": "Navi Mumbai International Airport (NMIA) has stated that earlier handling backlogs have been cleared following changes to terminal processes, staffing and equipment."
+        },
+        {
+          "type": "p",
+          "text": "The airport has handled 42,868 tonnes of cargo across more than 900 freighter movements since launching dedicated cargo operations on 1 August 2026."
+        },
+        {
+          "type": "p",
+          "text": "The figures come as the airport responds to reports of operational disruption, cargo delays and the withdrawal of international freighter services. In a statement addressing the concerns, Navi Mumbai International Airport Limited (NMIAL) said its operational records did not support the reported number of airline suspensions and that cargo terminal operations had been streamlined."
+        },
+        {
+          "type": "p",
+          "text": "The airport recorded 33,452 tonnes of international cargo and 9,416 tonnes of domestic freight during the period under review. October and November accounted for more than 22,000 tonnes across approximately 650 freighter movements."
+        },
+        {
+          "type": "p",
+          "text": "On 9 October, NMIA handled eight dedicated cargo freighters in a single operating day, representing approximately 1,000 tonnes of daily cargo capacity."
+        },
+        {
+          "type": "p",
+          "text": "Disputed airline suspensions Air Cargo Week reported on 11 December that nine international cargo airlines had suspended or reduced freighter operations at NMIA amid complaints about cargo-handling delays, staff shortages, warehouse capacity and operational systems."
+        },
+        {
+          "type": "p",
+          "text": "The airlines identified in that report were Emirates SkyCargo, China Airlines Cargo, Singapore Airlines Cargo, MASkargo, Lufthansa Cargo, Air France KLM Martinair Cargo, Saudia Cargo, EgyptAir Cargo and Ethiopian Cargo & Logistics Services."
+        },
+        {
+          "type": "p",
+          "text": "NMIAL has challenged the characterisation of these developments, saying the nine airlines had not commenced scheduled operations at the airport."
+        },
+        {
+          "type": "p",
+          "text": "“Regarding reports of nine airlines discontinuing services, NMIAL wishes to clarify that these airlines had not commenced scheduled operations at NMIA,” the airport operator said."
+        },
+        {
+          "type": "p",
+          "text": "The operator acknowledged temporary interruptions involving Lufthansa, Challenge and Air Hong Kong during the initial operational ramp-up. Lufthansa and Challenge have since resumed scheduled freighter operations, while Air Hong Kong operates on a non-scheduled charter basis."
+        },
+        {
+          "type": "p",
+          "text": "“NMIAL’s available operational records do not indicate further scheduled cargo carrier suspensions during the period under review.”"
+        },
+        {
+          "type": "p",
+          "text": "The airport also named Emirates, Ethiopian Airlines, EgyptAir, China Airlines, Malaysia Airlines and Air France among the international carriers with which it is discussing potential future services."
+        },
+        {
+          "type": "p",
+          "text": "The airport’s clarification distinguishes between airlines that had expressed interest in operating at NMIA and those that had actually established scheduled services. Its account also identifies the temporary interruptions separately from the nine airlines named in the original report."
+        },
+        {
+          "type": "p",
+          "text": "Operational problems and corrective measures The disruption came during a period of considerable pressure on Mumbai’s air cargo network. Dedicated freighter operations at Chhatrapati Shivaji Maharaj International Airport (CSMIA) were suspended from August 2026 until 31 May 2027 to accommodate airside infrastructure works, including runway and cargo apron improvements. NMIA consequently became the principal alternative for dedicated freighter operations serving the Mumbai metropolitan region."
+        },
+        {
+          "type": "p",
+          "text": "The Brihanmumbai Custom Brokers Association (BCBA) had raised concerns about the handling difficulties, stating: “Based on our nearly 50 years of experience in the air cargo industry, we have rarely witnessed such a paralysed state of affairs in cargo operations.”"
+        },
+        {
+          "type": "p",
+          "text": "The association also said: “The EXIM trade cannot be expected to bear the financial and operational consequences of deficiencies in airport cargo handling and infrastructure management.”"
+        },
+        {
+          "type": "p",
+          "text": "NMIAL said it had adopted a programme of corrective measures covering cargo-handling processes, material handling equipment, manpower and supervisory resources, cargo tracking and inventory management."
+        },
+        {
+          "type": "p",
+          "text": "The airport operator reported that the earlier backlog had been cleared, with no outstanding cargo pendency reported. It added that airline partners had acknowledged the improvements and that proposals to increase operating frequencies had been received."
+        },
+        {
+          "type": "p",
+          "text": "“The airport remains committed to sustaining these improvements through continuous monitoring, proactive stakeholder engagement and a continued focus on service reliability and operational excellence,” NMIAL said."
+        },
+        {
+          "type": "p",
+          "text": "Warehouse systems and security approvals The airport has also addressed questions about its cargo inventory systems. Its terminal operates on the Kale Warehouse Management System (WMS), which NMIAL said was not responsible for the difficulties experienced during the initial operational period."
+        },
+        {
+          "type": "p",
+          "text": "“Transition-period challenges were not due to any WMS failure. They arose mainly from gaps in timely capture of manual updates while cargo was broken down on the floor, and from technical defects in communications from an external interfacing system.”"
+        },
+        {
+          "type": "p",
+          "text": "The operator said the problems had been addressed through stricter standard operating procedures requiring the prompt recording of manual handling activities and the resolution of interface issues with the relevant stakeholders. It described the system as fully functional and stable, with improvements to inventory accuracy, traceability, reconciliation and visibility."
+        },
+        {
+          "type": "p",
+          "text": "Cargo security operations are subject to approvals and oversight from India’s Bureau of Civil Aviation Security (BCAS), alongside Customs supervision and airline-specific requirements."
+        },
+        {
+          "type": "p",
+          "text": "NMIAL said the airport had received BCAS approval for Regulated Agent cargo-security operations and final security vetting covering both passenger and cargo terminals. The regulator’s oversight includes security inspections and audits."
+        },
+        {
+          "type": "p",
+          "text": "Sky High Airport Services holds site-specific European Union and UK aviation-security validation as a Third Country Regulated Agent (RA3). The approvals, EU-UAI IN/RA3/00034-04 and UK-UAI IN/RA3/00047-01, remain valid until 25 June 2029."
+        },
+        {
+          "type": "p",
+          "text": "The validation followed an on-site assessment covering security controls, screening, staff competence, cargo acceptance and the protection of secure cargo."
+        },
+        {
+          "type": "p",
+          "text": "Airlines retain their own due-diligence and readiness procedures, including rights to inspect screened consignments and audit terminal facilities, subject to the prescribed approvals. NMIA said it supports operators with documentation, facility audits and regulatory approvals before services begin."
+        },
+        {
+          "type": "p",
+          "text": "Capacity and network development NMIA currently has cargo-handling capacity of approximately 300,000 tonnes annually, of which only part is being utilised. Its master plan provides for capacity of approximately 3.25 million tonnes a year at full development, with expansion beyond three million tonnes targeted within five years."
+        },
+        {
+          "type": "p",
+          "text": "A dedicated FedEx Express terminal is planned within approximately two and a half years. The airport is also accommodating specialised heavy-lift operations involving Antonov An-124 aircraft."
+        },
+        {
+          "type": "p",
+          "text": "Its freighter network covers 24 international cargo destinations and includes 18 airlines. NMIAL said round-the-clock access for cargo vehicles is available, subject to operational and security requirements, offering freight operators an alternative gateway for shipments serving the Mumbai metropolitan region."
+        },
+        {
+          "type": "p",
+          "text": "The airport’s cargo infrastructure is being developed alongside the existing passenger operation. NMIA has established domestic passenger connectivity to more than 40 Indian destinations and received LEED Gold certification for its passenger terminal building."
+        },
+        {
+          "type": "p",
+          "text": "The cargo expansion comes as Mumbai’s established airport continues to handle substantial freight volumes through its passenger-flight belly capacity. CSMIA processed 862,029 tonnes of cargo during financial year 2025–26, representing year-on-year growth of 4.1 percent, according to figures cited by NMIAL. Dedicated freighter and passenger-flight cargo remain distinct components of that market."
+        },
+        {
+          "type": "p",
+          "text": "NMIAL said it continues to engage with the Bombay Customs Brokers’ Association, the Air Cargo Agents Association of India (ACCAI), freight forwarders, customs brokers, airlines and ground-handling agencies to address operational concerns."
+        },
+        {
+          "type": "p",
+          "text": "The airport’s reported cargo throughput of 42,868 tonnes since August and its account of the backlog clearance provide an update on operations following the difficulties reported earlier in December. Its planned expansion to 3.25 million tonnes of annual capacity will require further development of the terminal and supporting cargo infrastructure as airline activity grows."
+        }
+      ],
+      "category": "capacity",
+      "published": "2026-12-15T01:57:08+08:00",
+      "source": "Air Cargo Week",
+      "source_url": "https://aircargoweek.com/navi-mumbai-airport-claims-backlog-cleared",
+      "reading_minutes": 6,
+      "cover_image": "/assets/news/navi-mumbai-airport-cargo-backlog-cleared-after-changes-to-opera-e24fbd00-0.webp",
+      "region": "asia-global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 1213
+    },
+    {
+      "slug": "global-air-cargo-volume-growth-slows-as-asia-europe-trade-slumps-f05102d0",
+      "title_en": "Global air cargo volume growth slows as Asia-Europe trade slumps",
+      "summary_en": "Analysis of data for 30 November to 6 December by the air cargo market data provider found that year-on-year worldwide air cargo tonnage growth that has been up an average of 5 in 2026 has softened in recent weeks to 2 growth in November and just…",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Global air cargo volumes have continued to ease year on year, with Asia Pacific-Europe tonnages hit the hardest, WorldACD has reported."
+        },
+        {
+          "type": "p",
+          "text": "Analysis of data for 30 November to 6 December by the air cargo market data provider found that year-on-year worldwide air cargo tonnage growth that has been up an average of 5% in 2026 has softened in recent weeks to 2% growth in November and just 1% last week."
+        },
+        {
+          "type": "p",
+          "text": "“Some are forecasting that a lower level of growth will lead to a drop in rates next year. But we remain in volatile geopolitical times, and it may be premature for air cargo buyers and stakeholders to confidently build in lower rates within their budget forecasts for 2027,” said WorldACD."
+        },
+        {
+          "type": "p",
+          "text": "The analyst found year-on-year declines were concentrated on Asia-Europe trade lanes."
+        },
+        {
+          "type": "p",
+          "text": "Overall, Asia Pacific-Europe tonnages were down 19%. Tonnages have slumped since 1 July when the EU ended the de minimis exemption for low-value parcels, pointed out WorldACD."
+        },
+        {
+          "type": "p",
+          "text": "Chargeable weight between Hong Kong and Europe dropped 33%, while China-Europe was down 18%. Thailand-Europe did not fare much better with a drop of 17%."
+        },
+        {
+          "type": "p",
+          "text": "However, Malaysia to Europe and Singapore to Europe were both up by 15% year on year. Japan to Europe was also up 3% and Taiwan to Europe was up 1%."
+        },
+        {
+          "type": "p",
+          "text": "This is in contrast to sustained year-on-year growth on the transpacific as strong demand for AI-related cargo has continued."
+        },
+        {
+          "type": "p",
+          "text": "Compared with last year, chargeable weight from Asia Pacific origins to the US was up 13% year on year."
+        },
+        {
+          "type": "p",
+          "text": "There was a 28% increase in traffic from South Korea, a 19% increase from Taiwan, and an 18% increase from Thailand."
+        },
+        {
+          "type": "p",
+          "text": "Additionally, there were increases of 13% from both mainland China and Japan to the US."
+        },
+        {
+          "type": "p",
+          "text": "Worldwide, global spot rates were up 37% year on year to an average of $4.22 per kg. Average global contract rates remain 27% higher year on year."
+        }
+      ],
+      "category": "policy",
+      "published": "2026-12-14T20:34:19+08:00",
+      "source": "Air Cargo News",
+      "source_url": "https://www.aircargonews.net/data/2026/12/global-air-cargo-volume-growth-slows-as-asia-europe-trade-slumps",
+      "reading_minutes": 3,
+      "cover_image": "/assets/news/global-air-cargo-volume-growth-slows-as-asia-europe-trade-slumps-f05102d0-0.webp",
+      "region": "asia-global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 315
+    }
+  ]
+}

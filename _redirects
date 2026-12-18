@@ -1,0 +1,13 @@
+# 旧云指 SaaS 站点 URL 301 权重无损映射
+/Content/303251.html /about/ 301
+/Content/303252.html /air-freight/ 301
+/Content/303253.html /contact/ 301
+/Content/1448643.html /rates/ 301
+/News /news/ 301
+/NewsDetail/* /news/ 301
+/about /about/ 301
+/lab/* / 301
+/preview-b / 301
+/preview-b/* / 301
+/zh/preview-b /zh/ 301
+/zh/preview-b/* /zh/ 301

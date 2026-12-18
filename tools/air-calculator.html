@@ -1,0 +1,1251 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>空运计算器 Air Freight Calculator — 计费重 · 泡比 · 分泡方案 | ONESTEP GLOBAL</title>
+<meta name="description" content="Air freight calculator for chargeable weight, volumetric ratio and theoretical split-weight comparisons. Reference rates only; verify final charges with the carrier or forwarder.">
+<link rel="canonical" href="https://www.onestepgsc.com/tools/air-calculator.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://www.onestepgsc.com/tools/air-calculator.html">
+<link rel="alternate" hreflang="x-default" href="https://www.onestepgsc.com/tools/air-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ONESTEP GLOBAL">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="空运计算器 Air Freight Calculator — 计费重 · 泡比 · 分泡方案 | ONESTEP GLOBAL">
+<meta property="og:description" content="计费重、体积重、泡比与理论分泡方案测算；可选择性引用参考挂价。所有结果仅供参考。">
+<meta property="og:url" content="https://www.onestepgsc.com/tools/air-calculator.html">
+<meta property="og:image" content="https://www.onestepgsc.com/assets/og-image.png">
+<meta property="og:image:alt" content="ONESTEP GLOBAL air freight tools">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="空运计算器 Air Freight Calculator | ONESTEP GLOBAL">
+<meta name="twitter:description" content="计费重、体积重、泡比与理论分泡方案测算，结果仅供参考。">
+<meta name="twitter:image" content="https://www.onestepgsc.com/assets/og-image.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"空运计算器 Air Freight Calculator","url":"https://www.onestepgsc.com/tools/air-calculator.html","description":"计费重、体积重、泡比与理论分泡方案测算工具，并可选择性引用公共参考挂价。","inLanguage":"zh-Hans","applicationCategory":"BusinessApplication","operatingSystem":"Any modern web browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<link rel="icon" type="image/png" href="/assets/favicon.png?v=202611301002">
+  <link rel="stylesheet" href="/assets/css/site-shell.css">
+  <link rel="stylesheet" href="/assets/css/tools.css">
+<script src="/js/fuzzy-search.js?v=202612011615" defer></script>
+<script src="/assets/js/api.js"></script>
+<style>
+  [hidden]{display:none!important}
+  .tool-wrap{max-width:1200px;width:100%;box-sizing:border-box;margin:0 auto;padding:26px 20px 64px}
+
+  /* ---------- Hero ---------- */
+  .tool-hero{background:linear-gradient(100deg,var(--navy-900),var(--navy-600));color:#fff;border-radius:16px;padding:26px 32px;margin-bottom:18px;box-shadow:0 10px 30px -18px rgba(10,36,71,.6)}
+  .tool-hero h1{font-size:30px;margin:0 0 8px;letter-spacing:-.6px;color:#fff;line-height:1.2}
+  .hero-sub{margin:0;color:#d7e6f8;font-size:15.5px;line-height:1.6;max-width:840px}
+  .tool-hero .stat{display:inline-block;margin-top:14px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 15px;font-size:13.5px;font-weight:500}
+
+  /* ---------- 卡片基底 ---------- */
+  .cc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:0 2px 10px rgba(10,36,71,.06);margin-bottom:14px}
+  .sec-title{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--navy-800);margin:0 0 12px}
+  .sec-title::before{content:'';width:4px;height:15px;border-radius:2px;background:linear-gradient(180deg,var(--sky-500),var(--navy-600))}
+  .sec-title .tip{font-weight:500;letter-spacing:0;text-transform:none;color:var(--ink-500);font-size:12px}
+
+  /* ---------- 汇率行 ---------- */
+  .fx-row{display:flex;gap:10px;flex-wrap:wrap}
+  .fx-card{flex:1;min-width:130px;background:var(--sky-50);border:1px solid var(--sky-200);border-radius:10px;padding:8px 14px}
+  .fx-card label{font-size:11px;font-weight:700;color:var(--ink-600);text-transform:uppercase;letter-spacing:.05em;display:block;margin-bottom:2px}
+  .fx-card input,.fx-card select{width:100%;border:0;background:transparent;outline:none;font-size:18px;font-weight:800;color:var(--navy-700);font-variant-numeric:tabular-nums;font-family:inherit;padding:2px 0}
+  .fx-card select{appearance:none;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%231d5aa8' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M6 8l4 4 4-4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 4px center;background-size:14px}
+
+  /* ---------- 输入规范 ---------- */
+  .fld label{font-size:11.5px;font-weight:700;color:var(--ink-600);margin-bottom:6px;display:block;text-transform:uppercase;letter-spacing:.05em}
+  .fld label.amber{color:#b45309}
+  .input-std{border:2px solid var(--line);border-radius:10px;padding:9px 14px;width:100%;transition:border-color .16s,box-shadow .16s;font-weight:700;font-size:1.15rem;color:var(--ink-900);background:#fff;font-family:inherit;font-variant-numeric:tabular-nums;box-sizing:border-box}
+  .input-std:hover:not(:disabled){border-color:var(--sky-300)}
+  .input-std:focus{border-color:var(--navy-600);outline:none;box-shadow:0 0 0 3px rgba(29,90,168,.12)}
+  .input-std:disabled{background:var(--bg-alt);color:var(--ink-400);border-color:var(--line-soft);cursor:not-allowed;opacity:.7}
+  .input-std.quoted{border-color:var(--sky-500);background:var(--sky-50);color:var(--navy-700)}
+  .input-std.invalid,.detail-row input.invalid,.fx-card input.invalid{border-color:#dc2626!important;background:#fff7f7;box-shadow:0 0 0 3px rgba(220,38,38,.10)}
+  .calc-error{display:none;margin:0 0 12px;padding:9px 13px;border:1px solid #fecaca;border-radius:9px;background:#fef2f2;color:#b91c1c;font-size:13px;font-weight:600;line-height:1.5}
+  .calc-error.show{display:block}
+  .fld-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+  .fld{min-width:0}
+  .destination-field{display:grid;grid-template-columns:minmax(240px,.72fr) minmax(0,1.28fr);gap:16px;align-items:start}
+  .destination-field>label{margin:0;padding-top:10px;line-height:1.5}
+  .destination-field .input-wrap{min-width:0}
+  #q-dest{min-width:0;text-overflow:ellipsis}
+
+  /* ---------- 引用站内报价 ---------- */
+  .quote-panel{position:relative}
+  .input-wrap{position:relative}
+  .input-wrap>svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--ink-400);pointer-events:none}
+  .input-wrap input{padding-left:40px;font-size:16px}
+  .ac{position:absolute;left:0;right:0;top:calc(100% + 8px);z-index:70;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 16px 44px -16px rgba(10,36,71,.42);overflow:hidden;max-height:min(46vh,300px);overflow-y:auto}
+  .ac-head{padding:8px 16px;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-500);background:#f8fbff;border-bottom:1px solid var(--line-soft);font-weight:800}
+  .ac-item{display:flex;align-items:center;gap:12px;width:100%;border:0;background:transparent;text-align:left;cursor:pointer;padding:10px 16px;border-bottom:1px solid var(--line-soft);transition:background .12s;font-family:inherit}
+  .ac-item:last-child{border-bottom:0}
+  .ac-item:hover,.ac-item.active{background:#f1f7ff}
+  .ac-code{font-weight:800;color:var(--navy-800);font-size:15px;letter-spacing:.5px;flex:0 0 52px}
+  .ac-main{min-width:0;flex:1}
+  .ac-name{font-size:14px;color:var(--ink-900);font-weight:600;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ac-sub{font-size:12.5px;color:var(--ink-500);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ac-empty{padding:16px;color:var(--ink-500);font-size:14px;text-align:center}
+  .lane-list{margin-top:12px;display:flex;flex-direction:column;gap:8px}
+  .lane-opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:10px 14px;cursor:pointer;transition:border-color .15s,background .15s,box-shadow .15s;font-family:inherit}
+  .lane-opt:hover{border-color:var(--sky-300);box-shadow:0 4px 12px -6px rgba(14,165,233,.25)}
+  .lane-opt.sel{border-color:var(--navy-600);background:var(--sky-50);box-shadow:0 0 0 1px rgba(29,90,168,.25) inset}
+  .lane-opt .lo-rt{font-weight:800;color:var(--navy-800);font-size:15px;letter-spacing:.3px;white-space:nowrap}
+  .lane-opt .lo-meta{color:var(--ink-500);font-size:12.5px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .lane-opt .lo-pr{font-weight:800;color:var(--navy-600);font-size:16px;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .lane-opt .lo-pr small{font-size:11px;color:var(--ink-500);font-weight:600}
+  .quote-note{margin-top:10px;font-size:13px;color:var(--navy-700);background:var(--sky-50);border:1px solid var(--sky-200);border-radius:9px;padding:8px 12px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .quote-note b{font-weight:800}
+  .quote-note .qn-clear{margin-left:auto;border:0;background:transparent;color:var(--ink-500);font-size:12.5px;cursor:pointer;text-decoration:underline;font-family:inherit;padding:0}
+  .quote-empty{margin-top:12px;font-size:13.5px;color:var(--ink-600);background:var(--bg-alt);border:1px dashed var(--line);border-radius:9px;padding:10px 14px;line-height:1.6}
+
+  /* ---------- 核心看板 ---------- */
+  .dash-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .dash-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:0 2px 10px rgba(10,36,71,.06);position:relative;display:flex;flex-direction:column;justify-content:center;min-height:118px}
+  .dash-card.dc-weight{border-left:6px solid var(--sky-500)}
+  .dash-card.dc-unit{border-left:6px solid var(--navy-600)}
+  .dc-label{font-size:11.5px;font-weight:700;color:var(--ink-600);text-transform:uppercase;letter-spacing:.05em}
+  .dash-main{font-size:2.1rem;font-weight:900;line-height:1.15;color:var(--navy-800);font-variant-numeric:tabular-nums;margin-top:2px}
+  .dash-main .unit{font-size:15px;font-weight:600;color:var(--ink-400);margin-left:4px}
+  .vol-bar{height:6px;border-radius:3px;background:var(--line-soft);overflow:hidden;margin-top:8px}
+  .vol-bar-fill{height:100%;border-radius:3px;background:linear-gradient(90deg,var(--sky-400),var(--navy-600));transition:width .5s cubic-bezier(.4,0,.2,1)}
+  .gw-vw-row{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-500);margin-top:6px;font-weight:600}
+  .cargo-tag{display:inline-flex;align-items:center;gap:4px;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:700;margin-top:8px;width:fit-content}
+  .tag-bubble{background:var(--sky-100);color:var(--navy-700)}
+  .tag-heavy{background:var(--accent-soft);color:#b45309}
+  .tag-normal{background:#dcfce7;color:#15803d}
+  .price-cols{display:flex;margin-top:6px}
+  .price-col{text-align:center;flex:1}
+  .price-col + .price-col{border-left:1px solid var(--line-soft)}
+  .price-col .pl{font-size:11px;color:var(--ink-500);font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+  .price-col .pv{font-size:16px;font-weight:800;color:var(--navy-600);font-variant-numeric:tabular-nums}
+  .density{font-size:12.5px;color:var(--ink-500);margin-top:8px;font-weight:600}
+  .density b{color:var(--navy-600)}
+  .dc-total{background:linear-gradient(100deg,var(--navy-900) 0%,var(--navy-700) 55%,var(--navy-600) 100%);border:0}
+  .dc-total .dc-label{color:rgba(255,255,255,.75)}
+  .dc-total .dash-main{color:#ffdf90}
+  .dc-total .gw-vw-row{color:rgba(255,255,255,.65);justify-content:center;gap:18px}
+  .action-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .btn-sm{padding:7px 14px;border-radius:8px;font-size:12.5px;font-weight:700;border:none;cursor:pointer;transition:transform .15s,box-shadow .15s;font-family:inherit}
+  .btn-sm-primary{background:linear-gradient(96deg,var(--sky-500),var(--navy-600));color:#fff}
+  .btn-sm-primary:hover{transform:translateY(-1px);box-shadow:0 6px 16px -4px rgba(14,165,233,.5)}
+  .btn-sm-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+  .btn-sm-ghost:hover{background:rgba(255,255,255,.22)}
+
+  /* ---------- 明细表 ---------- */
+  .detail-toggle-row{display:flex;justify-content:center;margin-bottom:14px}
+  .detail-toggle{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--navy-600);padding:9px 22px;border-radius:999px;background:#fff;border:1px solid var(--line);cursor:pointer;box-shadow:0 1px 4px rgba(10,36,71,.06);transition:background .15s,border-color .15s;font-family:inherit}
+  .detail-toggle:hover{background:var(--sky-50);border-color:var(--sky-300)}
+  .detail-toggle .di{display:inline-block;transition:transform .3s;font-size:15px}
+  .detail-toggle.on .di{transform:rotate(45deg)}  #detail-section{max-height:0;opacity:0;overflow:hidden;transition:max-height .45s cubic-bezier(.4,0,.2,1),opacity .35s ease;margin-bottom:0}
+  #detail-section.open{max-height:2200px;opacity:1;margin-bottom:14px}
+  .detail-toolbar{display:flex;gap:6px;flex-wrap:wrap}
+  .detail-toolbar .btn-sm{background:var(--sky-50);color:var(--navy-600)}
+  .detail-toolbar .btn-sm:hover{background:var(--sky-100)}
+  .tbl-wrap{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;min-width:560px}
+  thead th{font-size:11.5px;font-weight:800;color:var(--navy-700);text-transform:uppercase;letter-spacing:.05em;padding:10px 8px;text-align:left;background:var(--bg-alt);border-bottom:2px solid var(--sky-200)}
+  /* 明细表不是运价滚动区；取消继承的表头吸顶偏移，避免盖住首行。 */
+  #detail-section table thead tr:first-child th{position:static;top:auto;z-index:auto}
+  .detail-row{transition:background-color .15s;border-bottom:1px solid var(--line-soft)}
+  .detail-row:hover{background-color:var(--sky-50)}
+  .detail-row td{padding:7px 6px;height:44px;vertical-align:middle}
+  .detail-row input,.detail-row select{width:100%;padding:7px 10px;border:1px solid var(--line);border-radius:7px;font-size:13px;font-weight:600;color:var(--ink-900);background:#fff;transition:border-color .15s;font-family:inherit;box-sizing:border-box}
+  .detail-row.selected{background:rgba(56,182,255,.10)}
+  .detail-row input:focus,.detail-row select:focus{outline:none;border-color:var(--sky-500);box-shadow:0 0 0 3px rgba(56,182,255,.14)}
+  .row-del-btn:focus-visible{outline:2px solid var(--navy-600);outline-offset:2px;border-radius:4px}
+  .row-del-btn{transition:all .15s;color:var(--ink-300);font-size:17px;font-weight:bold;background:none;border:none;cursor:pointer;padding:2px 6px}
+  .detail-row:hover .row-del-btn{color:#dc2626;transform:scale(1.15)}
+  .total-row td{background:linear-gradient(96deg,var(--navy-700),var(--navy-600));color:#fff;font-weight:800;font-size:13px;padding:11px 8px}
+
+  /* ---------- 分泡方案 ---------- */
+  .scheme-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(144px,1fr));gap:9px}
+  .scheme-box{width:100%;border-radius:12px;padding:13px 14px;border:2px solid var(--line);background:#fff;transition:all .2s cubic-bezier(.4,0,.2,1);position:relative;cursor:pointer;display:flex;flex-direction:column;gap:7px;min-height:212px;font-family:inherit;text-align:left;color:inherit}
+  .scheme-box:focus-visible{outline:3px solid rgba(14,165,233,.55);outline-offset:3px}
+  .scheme-box::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--sky-400);opacity:.55;transition:all .2s}
+  .scheme-box:hover{transform:translateY(-2px);border-color:var(--sky-300);box-shadow:0 10px 26px -10px rgba(14,165,233,.3)}
+  .scheme-box.active{border-color:var(--navy-600);background:linear-gradient(135deg,var(--sky-50),var(--sky-100));box-shadow:0 0 0 1px rgba(29,90,168,.3) inset,0 10px 28px -10px rgba(29,90,168,.35);transform:translateY(-2px)}
+  .scheme-box.active::before{width:5px;background:linear-gradient(180deg,var(--navy-600),var(--sky-500));opacity:1}
+  .scheme-hd{display:flex;justify-content:space-between;align-items:flex-start;gap:6px}
+  .scheme-name{display:block;font-size:13.5px;font-weight:900;color:var(--navy-800)}
+  .scheme-desc{display:block;font-size:11.5px;color:var(--ink-500);font-weight:500;margin-top:1px;line-height:1.35}
+  .scheme-check{width:19px;height:19px;border-radius:50%;background:var(--navy-600);color:#fff;font-size:11px;font-weight:900;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .2s;flex-shrink:0}
+  .scheme-box.active .scheme-check{opacity:1}
+  .scheme-cw{display:block;font-size:1.7rem;font-weight:900;color:var(--navy-800);line-height:1;font-variant-numeric:tabular-nums}
+  .scheme-cw .u{font-size:12px;font-weight:600;color:var(--ink-400);margin-left:2px}
+  .save-bar{display:block;height:5px;border-radius:3px;background:var(--line-soft);overflow:hidden}
+  .save-bar-fill{display:block;height:100%;border-radius:3px;transition:width .5s,background .3s}
+  .save-label{font-size:10.5px;color:var(--ink-500);font-weight:600;display:flex;justify-content:space-between}
+  .scheme-price-list{border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);padding:7px 0;display:flex;flex-direction:column;gap:4px;flex:1}
+  .scheme-price-row{display:flex;justify-content:space-between;align-items:center;font-size:11.5px}
+  .scheme-price-label{color:var(--ink-500);font-weight:600}
+  .scheme-price-value{color:var(--navy-600);font-weight:800;font-variant-numeric:tabular-nums}
+  .scheme-total{display:block;font-size:1rem;font-weight:900;color:var(--navy-600);text-align:right;font-variant-numeric:tabular-nums}
+  .scheme-save{display:block;font-size:11.5px;color:var(--success);font-weight:700;text-align:right;min-height:17px;line-height:1.45;opacity:0;transition:opacity .2s;font-variant-numeric:tabular-nums}
+  .scheme-box.active .scheme-save{opacity:1}
+  .scheme-disclaimer{margin:11px 2px 0;color:var(--ink-500);font-size:12px;line-height:1.6}
+
+  /* ---------- Toast ---------- */
+  .copy-toast{position:fixed;top:24px;left:50%;transform:translateX(-50%) translateY(-20px);background:rgba(15,23,42,.92);color:#fff;padding:10px 22px;border-radius:10px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:all .3s;z-index:9999;box-shadow:0 10px 30px -10px rgba(0,0,0,.3)}
+  .copy-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+  /* ---------- 站内确认 / 手动复制 ---------- */
+  .tool-modal{position:fixed;inset:0;z-index:10000;display:flex;align-items:center;justify-content:center;padding:20px}
+  .tool-modal[hidden]{display:none!important}
+  .tool-modal-backdrop{position:absolute;inset:0;background:rgba(10,36,71,.58)}
+  .tool-modal-card{position:relative;width:min(480px,100%);max-height:calc(100vh - 40px);overflow:auto;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 24px 70px -20px rgba(10,36,71,.55);box-sizing:border-box}
+  .tool-modal-card h2{margin:0 0 10px;color:var(--navy-900);font-size:19px}
+  .tool-modal-card p{margin:0 0 18px;color:var(--ink-600);font-size:14px;line-height:1.65}
+  .tool-modal-actions{display:flex;justify-content:flex-end;gap:9px;flex-wrap:wrap}
+  .tool-modal-btn{border:1px solid var(--line);background:var(--bg-alt);color:var(--navy-800);border-radius:9px;padding:10px 18px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+  .tool-modal-btn:hover{background:var(--sky-50);border-color:var(--navy-600)}
+  .tool-modal-btn.primary{background:var(--navy-800);border-color:var(--navy-800);color:#fff}
+  .tool-modal-btn.primary:hover{background:var(--navy-900)}
+  #manual-copy-text{width:100%;min-height:190px;box-sizing:border-box;border:2px solid var(--line);border-radius:9px;padding:11px 13px;font:inherit;font-size:13px;line-height:1.55;color:var(--ink-900);resize:vertical;margin-bottom:16px}
+  #manual-copy-text:focus{outline:none;border-color:var(--navy-600);box-shadow:0 0 0 3px rgba(29,90,168,.12)}
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  @media (max-width:900px){
+    .fld-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .dash-grid{grid-template-columns:1fr}
+    .tool-hero{padding:22px 20px}
+    .tool-hero h1{font-size:24px}
+    .destination-field{grid-template-columns:1fr;gap:7px}
+    .destination-field>label{padding-top:0}
+  }
+  @media (max-width:560px){
+    .fld-grid{grid-template-columns:1fr 1fr;gap:10px}
+    .fx-card{min-width:110px}
+    .lane-opt{flex-wrap:wrap}
+    .lane-opt .lo-meta{flex-basis:100%;order:3;white-space:normal}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .scheme-box,.scheme-box:hover,.scheme-box.active{transform:none;transition:none}
+  }
+</style>
+</head>
+<body>
+<nav class="os-nav" aria-label="Main navigation">
+  <div class="os-nav-inner">
+    <a class="os-logo" href="/" aria-label="ONESTEP home">
+      <img src="/assets/brand/onestep-mark.webp" width="36" height="36" alt="" />
+      <span class="os-logo-copy"><strong>ONESTEP GLOBAL</strong></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </button>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/air-freight/">Air Freight</a>
+      <a href="/rates/" class="os-live-rates"><span class="os-live-dot" aria-hidden="true"></span><span>Live Rates</span><span class="os-live-badge">LIVE</span></a>
+      <a href="/videos/">Videos</a>
+      <a href="/news/">News</a>
+      <a href="/about/">About</a>
+      <div class="nav-drop active">
+        <button class="nav-drop-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-current="page">
+          Tools
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="nav-drop-menu">
+          <a href="/tools/air-calculator.html" class="active" aria-current="page"><span class="nd-t">Air Cargo Calculator</span><span class="nd-d">Volumetric weight &amp; CBM estimator</span></a>
+          <a href="/tools/airport-codes.html"><span class="nd-t">Airport Codes</span><span class="nd-d">IATA airport directory &amp; lane lookup</span></a>
+          <a href="/tools/airline-codes.html"><span class="nd-t">Airline Codes</span><span class="nd-d">Airline code &amp; carrier directory</span></a>
+        </div>
+      </div>
+      <a href="/contact/" class="nav-cta">Contact Us</a>
+    </div>
+  </div>
+</nav>
+
+<main class="tool-wrap">
+  <section class="tool-hero">
+    <h1>空运计算器 <span style="font-weight:600;font-size:20px;opacity:.85">Air Freight Calculator</span></h1>
+    <p class="hero-sub">计费重自动核算（实重 vs 体积重）· 1:6000/5000/4000/3000 泡比 · 七种分泡方案并排对比 · 三币种报价一键复制。可选引用本站 China → Worldwide 实时挂价，自动折算人民币单价。</p>
+    <span class="stat" id="stat-line">Calculations run locally in your browser · no data leaves your device</span>
+  </section>
+
+  <!-- ========== 汇率与泡比 ========== -->
+  <div class="cc">
+    <h2 class="sec-title">汇率与核算标准 <span class="tip">Exchange rates &amp; density standard</span></h2>
+    <div class="calc-error" id="calc-error" role="alert" aria-live="assertive"></div>
+    <div class="fx-row">
+      <div class="fx-card"><label for="rate-usd">USD 汇率（须大于 0）</label><input type="number" id="rate-usd" value="7.25" min="0" step="0.01" inputmode="decimal" aria-describedby="calc-error" oninput="onRateChange()"></div>
+      <div class="fx-card"><label for="rate-eur">EUR 汇率（须大于 0）</label><input type="number" id="rate-eur" value="7.85" min="0" step="0.01" inputmode="decimal" aria-describedby="calc-error" oninput="onCalculationInput()"></div>
+      <div class="fx-card"><label for="vol-ratio" title="体积重核算标准：1CBM=?KG">泡比标准</label>
+        <select id="vol-ratio" onchange="onCalculationInput()">
+          <option value="6000">1:6000</option>
+          <option value="5000">1:5000</option>
+          <option value="4000">1:4000</option>
+          <option value="3000">1:3000</option>
+          <option value="120">1:120</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== 引用站内实时报价 ========== -->
+  <div class="cc quote-panel">
+    <h2 class="sec-title">引用站内参考挂价 <span class="tip">Optional rate reference — final charge subject to confirmation</span></h2>
+    <div class="fld destination-field">
+      <label for="q-dest">目的地机场（Destination）— 支持三字码 / 城市 / 中文名 / 拼音</label>
+      <div class="input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <input type="search" id="q-dest" placeholder="例：LAX、洛杉矶、纽约、chicago…" autocomplete="off" aria-label="目的地机场搜索" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="ac-dest">
+        <div class="ac" id="ac-dest" hidden role="listbox" aria-label="机场候选"></div>
+      </div>
+    </div>
+    <div class="lane-list" id="lane-list" hidden></div>
+    <div class="quote-empty" id="quote-empty" hidden></div>
+    <div class="quote-note" id="quote-note" hidden></div>
+  </div>
+
+  <!-- ========== 基础数据 ========== -->
+  <div class="cc">
+    <h2 class="sec-title">基础数据录入 <span class="tip">Shipment basics</span></h2>
+    <div class="fld-grid">
+      <div class="fld"><label for="total-pcs" title="货物总件数">合计件数 (PCS)</label><input type="number" id="total-pcs" class="input-std" placeholder="0" min="0" step="1" inputmode="decimal" aria-describedby="calc-error" oninput="calculate()"></div>
+      <div class="fld"><label for="total-gw" title="实际称重总毛重">合计实重 (KG)</label><input type="number" id="total-gw" class="input-std" placeholder="0.00" min="0" step="0.01" inputmode="decimal" aria-describedby="calc-error" oninput="onCalculationInput()"></div>
+      <div class="fld"><label for="total-cbm" title="货物体积，单位立方米">合计体积 (CBM)</label><input type="number" id="total-cbm" class="input-std" placeholder="0.000" min="0" step="0.001" inputmode="decimal" aria-describedby="calc-error" oninput="onCalculationInput()"></div>
+      <div class="fld"><label for="unit-price" class="amber" title="不分泡时的每公斤报价（可由上方参考挂价自动填入）">基准单价 (CNY/KG)</label><input type="number" id="unit-price" class="input-std" value="35.00" min="0" step="0.01" inputmode="decimal" aria-describedby="calc-error" oninput="onUnitPriceManual(); onCalculationInput()"></div>
+    </div>
+  </div>
+
+  <!-- ========== 核心指标 ========== -->
+  <div class="cc">
+    <h2 class="sec-title">核心计费指标 <span class="tip">Chargeable weight &amp; totals</span></h2>
+    <div class="dash-grid">
+      <div class="dash-card dc-weight">
+        <div class="dc-label" title="取实重与体积重的较大值，四舍五入取整">完全计费重 (不分泡)</div>
+        <div class="dash-main"><span id="res-cw">0</span><span class="unit">KG</span></div>
+        <div class="vol-bar"><div class="vol-bar-fill" id="vol-bar-fill" style="width:0%"></div></div>
+        <div class="gw-vw-row"><span>实重 <span id="res-gw-label" style="font-variant-numeric:tabular-nums">0</span></span><span>体积重 <span id="res-vw-label" style="font-variant-numeric:tabular-nums">0</span></span></div>
+        <div class="cargo-tag tag-bubble" id="cargo-tag"><span>●</span><span id="cargo-tag-text">泡货</span></div>
+      </div>
+      <div class="dash-card dc-unit">
+        <div class="dc-label" title="基于不分泡计费重核算的单价">基准单价对比</div>
+        <div class="price-cols" style="margin-top:8px">
+          <div class="price-col"><div class="pl">CNY</div><div class="pv" id="res-u-cny">0.00</div></div>
+          <div class="price-col"><div class="pl">USD</div><div class="pv" id="res-u-usd">0.00</div></div>
+          <div class="price-col"><div class="pl">EUR</div><div class="pv" id="res-u-eur">0.00</div></div>
+        </div>
+        <div class="density" title="每立方对应公斤数">比重: <b id="res-density">1:0</b></div>
+      </div>
+      <div class="dash-card dc-total">
+        <div class="dc-label" title="不分泡基准总价 = 计费重 × 单价">基准总费用 (不分泡)</div>
+        <div class="dash-main">¥ <span id="res-t-cny">0.00</span></div>
+        <div class="gw-vw-row"><span>$ <span id="res-t-usd" style="font-variant-numeric:tabular-nums">0.00</span></span><span>€ <span id="res-t-eur" style="font-variant-numeric:tabular-nums">0.00</span></span></div>
+        <div class="action-bar">
+          <button type="button" class="btn-sm btn-sm-primary" onclick="copyQuote()">复制当前报价</button>
+          <button type="button" class="btn-sm btn-sm-ghost" onclick="exportFullQuote()">导出全方案</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== 明细表 ========== -->
+  <div class="detail-toggle-row">
+    <button type="button" onclick="toggleDetail()" class="detail-toggle" id="detail-toggle-btn" aria-expanded="false" aria-controls="detail-section">
+      <span class="di" id="detail-icon">⊕</span><span id="detail-text">按尺寸明细核算</span>
+    </button>
+  </div>
+  <div id="detail-section" class="cc" role="region" aria-labelledby="detail-section-title" aria-hidden="true" inert>
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px">
+      <h3 id="detail-section-title" style="font-size:12px;font-weight:800;color:var(--navy-800);text-transform:uppercase;letter-spacing:.08em;margin:0">货物尺寸明细</h3>
+      <div class="detail-toolbar">
+        <button type="button" onclick="addDetailRow()" class="btn-sm btn-sm-primary">+ 新增一行</button>
+        <button type="button" onclick="duplicateRow()" class="btn-sm btn-sm-primary">复制选中行</button>
+        <button type="button" onclick="clearDetail()" class="btn-sm btn-sm-primary">清空全部</button>
+      </div>
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr>
+          <th style="width:70px">单位</th><th>长 (cm)</th><th>宽 (cm)</th><th>高 (cm)</th>
+          <th style="width:90px">件数</th><th style="width:100px">单重 (kg)</th><th style="width:50px;text-align:right">操作</th>
+        </tr></thead>
+        <tbody id="detail-body"></tbody>
+        <tfoot>
+          <tr class="total-row">
+            <td colspan="4">合计</td>
+            <td id="sum-pcs" style="font-variant-numeric:tabular-nums">0</td>
+            <td id="sum-gw" style="font-variant-numeric:tabular-nums">0.00 kg</td>
+            <td style="text-align:right;font-variant-numeric:tabular-nums" id="sum-cbm">0.000 cbm</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </div>
+
+  <!-- ========== 分泡方案 ========== -->
+  <div class="cc" style="margin-bottom:0">
+    <h2 class="sec-title">分泡方案对比 <span class="tip">折算单价 = 方案总价 ÷ 完全计费重 · 选择方案查看理论差额</span></h2>
+    <div class="scheme-grid" id="scheme-container" role="group" aria-label="分泡方案"></div>
+    <p class="scheme-disclaimer">以上“分泡比例”和差额仅为按当前输入计算的理论值，不代表本票实际可节省金额；实际计费泡重、分泡条件与费用以承运人及报价确认为准。</p>
+  </div>
+</main>
+
+<div class="copy-toast" id="copyToast" role="status" aria-live="polite"></div>
+
+<div class="tool-modal" id="confirm-modal" hidden>
+  <div class="tool-modal-backdrop" data-confirm-cancel></div>
+  <section class="tool-modal-card" role="dialog" aria-modal="true" aria-labelledby="confirm-title" aria-describedby="confirm-message">
+    <h2 id="confirm-title">清空全部明细？</h2>
+    <p id="confirm-message">此操作会删除所有货物尺寸明细行，且无法撤销。基础数据与计算结果会保留。</p>
+    <div class="tool-modal-actions">
+      <button class="tool-modal-btn" id="confirm-cancel" type="button">取消</button>
+      <button class="tool-modal-btn primary" id="confirm-ok" type="button">确认清空</button>
+    </div>
+  </section>
+</div>
+
+<div class="tool-modal" id="manual-copy-modal" hidden>
+  <div class="tool-modal-backdrop" data-manual-copy-close></div>
+  <section class="tool-modal-card" role="dialog" aria-modal="true" aria-labelledby="manual-copy-title" aria-describedby="manual-copy-message">
+    <h2 id="manual-copy-title">手动复制报价</h2>
+    <p id="manual-copy-message">浏览器未允许自动复制。请在下方文本框中全选，然后按 Ctrl+C（Mac 为 ⌘C）复制。</p>
+    <textarea id="manual-copy-text" readonly aria-label="待复制的报价文本"></textarea>
+    <div class="tool-modal-actions">
+      <button class="tool-modal-btn primary" id="manual-copy-close" type="button">关闭</button>
+    </div>
+  </section>
+</div>
+
+<script>
+// ========== 分泡方案配置（r = 客户承担的泡重比例） ==========
+const schemes = [
+  { id: '0',    name: '不分泡',    r: 0,   desc: '全额计费',                 saveRate: 0 },
+  { id: '28',   name: '2/8分泡',   r: 0.2, desc: '理论分泡比例 20%',         saveRate: 20 },
+  { id: '37',   name: '3/7分泡',   r: 0.3, desc: '理论分泡比例 30%',         saveRate: 30 },
+  { id: '55',   name: '分半(5/5)', r: 0.5, desc: '理论分泡比例 50%',         saveRate: 50 },
+  { id: '64',   name: '分六(6/4)', r: 0.4, desc: '理论分泡比例 40%',         saveRate: 40 },
+  { id: '23',   name: '2/3分泡',   r: 1/3, desc: '理论分泡比例约 33.3%',     saveRate: 33.3 },
+  { id: '120',  name: '1:120分半', r: 0.5, desc: 'CBM×120 后按理论比例 50% 测算', saveRate: 50, special: 'vol120' }
+];
+
+let activeSchemeId = '0';
+let selectedRowIndex = -1;
+
+const $ = s => document.querySelector(s);
+const $$ = s => Array.from(document.querySelectorAll(s));
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+// 数字输入统一校验：空的货物测量字段按 0 处理，汇率必须大于 0。
+function readNumberInput(input, options = {}) {
+  const { positive = false, allowEmpty = true } = options;
+  if (!input) return { ok: false, value: 0, message: '缺少数字输入项' };
+  const raw = String(input.value == null ? '' : input.value).trim();
+  const badInput = input.validity && input.validity.badInput;
+  let value = 0;
+  let message = '';
+  if (badInput || (!raw && !allowEmpty)) {
+    message = '请输入有效的非负数字';
+  } else if (raw) {
+    value = Number(raw);
+    if (!Number.isFinite(value) || value < 0) message = '请输入大于或等于 0 的有限数字';
+    else if (positive && value <= 0) message = '汇率必须是大于 0 的有限数字';
+  } else if (positive) {
+    message = '汇率必须是大于 0 的有限数字';
+  }
+  return { ok: !message, value, message, raw };
+}
+
+function markInputValidity(input, valid, message) {
+  if (!input) return;
+  input.classList.toggle('invalid', !valid);
+  if (valid) input.removeAttribute('aria-invalid');
+  else input.setAttribute('aria-invalid', 'true');
+  if (!input.getAttribute('aria-describedby')) input.setAttribute('aria-describedby', 'calc-error');
+  input.title = valid ? '' : message;
+}
+
+function showCalcError(message, focusInput) {
+  const box = $('#calc-error');
+  box.textContent = message || '';
+  box.classList.toggle('show', !!message);
+  if (focusInput && typeof focusInput.focus === 'function') focusInput.focus();
+}
+
+function clearCalcError() {
+  showCalcError('');
+}
+
+function validateMainNumbers() {
+  const fields = [
+    ['#rate-usd', true], ['#rate-eur', true], ['#total-pcs', false],
+    ['#total-gw', false], ['#total-cbm', false], ['#unit-price', false]
+  ];
+  const values = {};
+  let firstInvalid = null;
+  for (const [selector, positive] of fields) {
+    const input = $(selector);
+    const result = readNumberInput(input, { positive, allowEmpty: true });
+    markInputValidity(input, result.ok, result.message);
+    if (!result.ok) {
+      if (!firstInvalid) firstInvalid = { input, message: (input.labels && input.labels[0] ? input.labels[0].textContent.trim() + '：' : '') + result.message };
+    } else {
+      const key = selector.slice(1).replace(/-([a-z])/g, (_, c) => c.toUpperCase());
+      values[key] = result.value;
+    }
+  }
+  const ratioInput = $('#vol-ratio');
+  const ratio = Number(ratioInput.value);
+  const ratioOk = Number.isFinite(ratio) && ratio > 0;
+  if (!ratioOk && !firstInvalid) firstInvalid = { input: ratioInput, message: '请选择有效的泡比标准' };
+  values.ratio = ratio;
+  return { ok: !firstInvalid, values, firstInvalid };
+}
+
+function validateDetailRows() {
+  const rows = $$('#detail-body .detail-row');
+  const fields = [
+    ['.d-l', '长'], ['.d-w', '宽'], ['.d-h', '高'], ['.d-p', '件数'], ['.d-g', '单重']
+  ];
+  let p = 0, g = 0, c = 0;
+  let firstInvalid = null;
+  rows.forEach((row, rowIndex) => {
+    const unit = row.querySelector('.d-unit').value;
+    const vals = {};
+    fields.forEach(([selector, label]) => {
+      const input = row.querySelector(selector);
+      const result = readNumberInput(input, { positive: false, allowEmpty: true });
+      markInputValidity(input, result.ok, result.message);
+      if (!result.ok && !firstInvalid) {
+        firstInvalid = { input, message: '明细第 ' + (rowIndex + 1) + ' 行“' + label + '”：' + result.message };
+      }
+      vals[selector] = result.value;
+    });
+    if (firstInvalid && row.contains(firstInvalid.input)) return;
+    const length = vals['.d-l'] * (unit === 'inch' ? 2.54 : 1);
+    const width = vals['.d-w'] * (unit === 'inch' ? 2.54 : 1);
+    const height = vals['.d-h'] * (unit === 'inch' ? 2.54 : 1);
+    p += vals['.d-p'];
+    g += vals['.d-g'] * vals['.d-p'];
+    c += length * width * height * vals['.d-p'] / 1000000;
+  });
+  const finite = [p, g, c].every(Number.isFinite) && p >= 0 && g >= 0 && c >= 0;
+  if (!finite && !firstInvalid) firstInvalid = { input: rows[0] && rows[0].querySelector('input'), message: '明细合计超出可计算范围，请检查数值' };
+  return { ok: !firstInvalid, p, g, c, firstInvalid };
+}
+
+function resetDetailValidity() {
+  $$('#detail-body input').forEach(input => markInputValidity(input, true, ''));
+}
+
+// ========== 渲染分泡卡片（使用原生 button，天然支持 Enter/Space） ==========
+(function renderSchemes() {
+  const container = $('#scheme-container');
+  schemes.forEach(s => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'scheme-box';
+    btn.id = 'scheme-' + s.id;
+    btn.setAttribute('aria-pressed', 'false');
+    btn.setAttribute('aria-label', s.name + '，' + s.desc);
+    const barColor = s.saveRate >= 50 ? 'linear-gradient(90deg,#38b6ff,#0ea5e9)' :
+                     s.saveRate > 0 ? 'linear-gradient(90deg,#94a3b8,#64748b)' :
+                     'linear-gradient(90deg,#cbd5e1,#94a3b8)';
+    btn.innerHTML =
+      '<span class="scheme-hd"><span><span class="scheme-name">' + s.name + '</span><span class="scheme-desc">' + s.desc + '</span></span><span class="scheme-check" aria-hidden="true">✓</span></span>' +
+      '<span class="scheme-cw" title="四舍五入取整"><span id="cw-' + s.id + '">0</span><span class="u">KG</span></span>' +
+      '<span class="save-bar" aria-hidden="true"><span class="save-bar-fill" id="save-bar-' + s.id + '" style="width:' + s.saveRate + '%;background:' + barColor + '"></span></span>' +
+      '<span class="save-label"><span>理论分泡比例</span><span>' + s.saveRate + '%</span></span>' +
+      '<span class="scheme-price-list">' +
+        '<span class="scheme-price-row"><span class="scheme-price-label">CNY/KG</span><span class="scheme-price-value" id="u-' + s.id + '-cny">0.00</span></span>' +
+        '<span class="scheme-price-row"><span class="scheme-price-label">USD/KG</span><span class="scheme-price-value" id="u-' + s.id + '-usd">0.00</span></span>' +
+        '<span class="scheme-price-row"><span class="scheme-price-label">EUR/KG</span><span class="scheme-price-value" id="u-' + s.id + '-eur">0.00</span></span>' +
+      '</span>' +
+      '<span class="scheme-total" id="t-' + s.id + '-cny">¥0.00</span>' +
+      '<span class="scheme-save">仅作理论差额对比</span>';
+    btn.addEventListener('click', () => selectScheme(s.id));
+    container.appendChild(btn);
+  });
+  selectScheme('0', false);
+})();
+
+function selectScheme(id, recalculate = true) {
+  if (!schemes.some(s => s.id === id)) return;
+  activeSchemeId = id;
+  document.querySelectorAll('.scheme-box').forEach(el => {
+    const active = el.id === 'scheme-' + id;
+    el.classList.toggle('active', active);
+    el.setAttribute('aria-pressed', active ? 'true' : 'false');
+  });
+  if (recalculate) calculate();
+}
+
+// ========== 本地参数记忆（非法值不写入、不恢复） ==========
+function saveParams() {
+  // 保存与计算使用同一套完整校验，明细或派生结果无效时不写入本地存储。
+  if (!getCalculationData(false)) return false;
+  try {
+    localStorage.setItem('airCalcParams', JSON.stringify({
+      rateUsd: $('#rate-usd').value,
+      rateEur: $('#rate-eur').value,
+      volRatio: $('#vol-ratio').value,
+      unitPrice: $('#unit-price').value
+    }));
+  } catch (e) {}
+  return true;
+}
+function loadParams() {
+  try {
+    const saved = localStorage.getItem('airCalcParams');
+    if (!saved) return;
+    const p = JSON.parse(saved);
+    if (readNumberInput({ value: p.rateUsd, validity: null }, { positive: true, allowEmpty: false }).ok) $('#rate-usd').value = p.rateUsd;
+    if (readNumberInput({ value: p.rateEur, validity: null }, { positive: true, allowEmpty: false }).ok) $('#rate-eur').value = p.rateEur;
+    if (['6000', '5000', '4000', '3000', '120'].includes(p.volRatio)) $('#vol-ratio').value = p.volRatio;
+    if (readNumberInput({ value: p.unitPrice, validity: null }, { positive: false, allowEmpty: true }).ok) $('#unit-price').value = p.unitPrice;
+  } catch (e) {}
+}
+
+function onCalculationInput() {
+  if (calculate()) saveParams();
+}
+
+// ========== 明细表展开/收起 ==========
+let detailVisible = false;
+function toggleDetail() {
+  detailVisible = !detailVisible;
+  const panel = $('#detail-section');
+  const toggle = $('#detail-toggle-btn');
+  panel.classList.toggle('open', detailVisible);
+  panel.setAttribute('aria-hidden', detailVisible ? 'false' : 'true');
+  if (detailVisible) panel.removeAttribute('inert');
+  else panel.setAttribute('inert', '');
+  toggle.setAttribute('aria-expanded', detailVisible ? 'true' : 'false');
+  toggle.classList.toggle('on', detailVisible);
+  $('#detail-text').innerText = detailVisible ? '收起明细核算' : '按尺寸明细核算';
+  ['total-pcs', 'total-gw', 'total-cbm'].forEach(id => { $('#' + id).disabled = detailVisible; });
+  if (detailVisible && document.querySelectorAll('.detail-row').length === 0) addDetailRow();
+  if (detailVisible) sync(); else calculate();
+}
+
+// ========== 明细表操作 ==========
+function selectDetailRow(index) {
+  const rows = $$('#detail-body .detail-row');
+  selectedRowIndex = Number.isInteger(index) && index >= 0 && index < rows.length ? index : -1;
+  rows.forEach((row, i) => {
+    row.classList.toggle('selected', i === selectedRowIndex);
+    row.setAttribute('aria-selected', i === selectedRowIndex ? 'true' : 'false');
+  });
+  return selectedRowIndex;
+}
+
+function addDetailRow() {
+  const tbody = $('#detail-body');
+  const tr = document.createElement('tr');
+  tr.className = 'detail-row';
+  tr.setAttribute('aria-selected', 'false');
+  tr.onclick = function(e) {
+    if (e.target.tagName !== 'BUTTON') selectDetailRow($$('#detail-body .detail-row').indexOf(this));
+  };
+  tr.onfocusin = function() {
+    selectDetailRow($$('#detail-body .detail-row').indexOf(this));
+  };
+  tr.innerHTML =
+    '<td><select class="d-unit" aria-label="尺寸单位" onchange="sync()"><option value="cm">CM</option><option value="inch">INCH</option></select></td>' +
+    '<td><input type="number" class="d-l" min="0" step="0.1" inputmode="decimal" aria-label="长" oninput="sync()"></td>' +
+    '<td><input type="number" class="d-w" min="0" step="0.1" inputmode="decimal" aria-label="宽" oninput="sync()"></td>' +
+    '<td><input type="number" class="d-h" min="0" step="0.1" inputmode="decimal" aria-label="高" oninput="sync()"></td>' +
+    '<td><input type="number" class="d-p" min="0" step="1" inputmode="decimal" aria-label="件数" oninput="sync()"></td>' +
+    '<td><input type="number" class="d-g" min="0" step="0.01" inputmode="decimal" aria-label="单件重量" oninput="sync()"></td>' +
+    '<td style="text-align:right"><button type="button" class="row-del-btn" onclick="removeDetailRow(this)" aria-label="删除本行">✕</button></td>';
+  tbody.appendChild(tr);
+  selectDetailRow($$('#detail-body .detail-row').length - 1);
+}
+
+function removeDetailRow(button) {
+  const row = button.closest('tr');
+  const rows = $$('#detail-body .detail-row');
+  const removedIndex = rows.indexOf(row);
+  if (removedIndex < 0) return;
+  row.remove();
+  const remaining = $$('#detail-body .detail-row');
+  let nextIndex = selectedRowIndex;
+  if (selectedRowIndex < 0 || removedIndex === selectedRowIndex) {
+    nextIndex = Math.min(removedIndex, remaining.length - 1);
+  } else if (removedIndex < selectedRowIndex) {
+    nextIndex = selectedRowIndex - 1;
+  }
+  selectDetailRow(nextIndex);
+  // 删除后把焦点落到相邻行的删除按钮，避免键盘焦点丢失。
+  if (nextIndex >= 0 && remaining[nextIndex]) remaining[nextIndex].querySelector('.row-del-btn').focus();
+  sync();
+}
+
+function duplicateRow() {
+  const rows = $$('#detail-body .detail-row');
+  if (selectedRowIndex < 0 || selectedRowIndex >= rows.length) { showToast('请先点击选中一行再复制'); return; }
+  const src = rows[selectedRowIndex];
+  const newRow = src.cloneNode(true);
+  newRow.onclick = src.onclick;
+  newRow.onfocusin = src.onfocusin;
+  newRow.querySelector('.d-unit').onchange = sync;
+  newRow.querySelectorAll('input').forEach(inp => {
+    inp.oninput = sync;
+    markInputValidity(inp, true, '');
+  });
+  newRow.querySelector('.row-del-btn').onclick = function() { removeDetailRow(this); };
+  src.parentNode.insertBefore(newRow, src.nextSibling);
+  selectDetailRow(selectedRowIndex + 1);
+  sync();
+}
+
+async function clearDetail() {
+  const confirmed = await askClearConfirmation();
+  if (confirmed) {
+    $('#detail-body').innerHTML = '';
+    selectDetailRow(-1);
+    sync();
+  }
+}
+
+// 站内确认框：返回用户选择，并在关闭后恢复焦点。
+let clearConfirmResolver = null;
+let clearConfirmReturnFocus = null;
+function askClearConfirmation() {
+  const modal = $('#confirm-modal');
+  clearConfirmReturnFocus = document.activeElement;
+  modal.hidden = false;
+  $('#confirm-cancel').focus();
+  return new Promise(resolve => { clearConfirmResolver = resolve; });
+}
+function finishClearConfirmation(confirmed) {
+  const modal = $('#confirm-modal');
+  if (modal.hidden) return;
+  modal.hidden = true;
+  const resolve = clearConfirmResolver;
+  clearConfirmResolver = null;
+  if (resolve) resolve(confirmed);
+  const target = clearConfirmReturnFocus;
+  clearConfirmReturnFocus = null;
+  if (target && target.isConnected && typeof target.focus === 'function') target.focus();
+}
+$('#confirm-cancel').addEventListener('click', () => finishClearConfirmation(false));
+$('#confirm-ok').addEventListener('click', () => finishClearConfirmation(true));
+$('#confirm-modal [data-confirm-cancel]').addEventListener('click', () => finishClearConfirmation(false));
+
+function sync() {
+  if (!detailVisible) return calculate();
+  const checked = validateDetailRows();
+  if (!checked.ok) {
+    showCalcError(checked.firstInvalid ? checked.firstInvalid.message : '请检查货物明细中的数字');
+    return false;
+  }
+  resetDetailValidity();
+  const p = checked.p, g = checked.g, c = checked.c;
+  $('#total-pcs').value = p || '';
+  $('#total-gw').value = g ? g.toFixed(2) : '';
+  $('#total-cbm').value = c ? c.toFixed(4) : '';
+  $('#sum-pcs').innerText = Math.round(p).toLocaleString();
+  $('#sum-gw').innerText = g.toFixed(2) + ' kg';
+  $('#sum-cbm').innerText = c.toFixed(3) + ' cbm';
+  return calculate();
+}
+
+// ========== 平滑数字滚动 ==========
+function animateNumber(el, target, decimals = 0) {
+  const start = parseFloat(el.innerText.replace(/,/g, '')) || 0;
+  const duration = 250;
+  const startTime = performance.now();
+  function step(now) {
+    const progress = Math.min((now - startTime) / duration, 1);
+    const ease = 1 - Math.pow(1 - progress, 3);
+    const current = start + (target - start) * ease;
+    el.innerText = decimals > 0 ? current.toFixed(decimals) : Math.round(current);
+    if (progress < 1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+
+// ========== 核心计算 ==========
+function schemeScw(s, gw, cbm, vw) {
+  if (s.special === 'vol120') {
+    const calcGw = cbm * 120;
+    return vw > calcGw ? Math.round(calcGw + (vw - calcGw) * s.r) : Math.round(vw);
+  }
+  return vw > gw ? Math.round(gw + (vw - gw) * s.r) : Math.round(gw);
+}
+
+// 读取并校验所有参与计算的数据；返回 null 时禁止保存、报价和复制。
+function getCalculationData(focusError = true) {
+  const main = validateMainNumbers();
+  let firstInvalid = main.firstInvalid;
+  if (main.ok && $$('#detail-body .detail-row').length) {
+    const detail = validateDetailRows();
+    if (!detail.ok) firstInvalid = detail.firstInvalid;
+  }
+  if (firstInvalid) {
+    showCalcError(firstInvalid.message, focusError ? firstInvalid.input : null);
+    return null;
+  }
+  clearCalcError();
+  const v = main.values;
+  const gw = v.totalGw, cbm = v.totalCbm, uPriceCny = v.unitPrice;
+  const rateUsd = v.rateUsd, rateEur = v.rateEur, ratio = v.ratio;
+  const vw = cbm * (1000000 / ratio);
+  const fullCw = Math.round(Math.max(gw, vw));
+  const fullTotalCny = fullCw * uPriceCny;
+  const density = cbm > 0 ? Math.round(gw / cbm) : 0;
+  const result = { gw, cbm, uPriceCny, rateUsd, rateEur, ratio, vw, fullCw, fullTotalCny, density, schemes: [] };
+  const finiteNumbers = [vw, fullCw, fullTotalCny, density, fullTotalCny / rateUsd, fullTotalCny / rateEur, uPriceCny / rateUsd, uPriceCny / rateEur];
+  for (const s of schemes) {
+    const scw = schemeScw(s, gw, cbm, vw);
+    const totalCny = scw * uPriceCny;
+    const unitCny = fullCw > 0 ? totalCny / fullCw : 0;
+    const item = { scheme: s, scw, totalCny, unitCny, unitUsd: unitCny / rateUsd, unitEur: unitCny / rateEur };
+    result.schemes.push(item);
+    finiteNumbers.push(scw, totalCny, unitCny, item.unitUsd, item.unitEur);
+  }
+  if (!finiteNumbers.every(Number.isFinite)) {
+    showCalcError('计算结果超出可显示范围，请减小数值后重试', focusError ? $('#total-cbm') : null);
+    return null;
+  }
+  return result;
+}
+
+function calculate() {
+  const data = getCalculationData(false);
+  if (!data) return false;
+  const { gw, cbm, uPriceCny, rateUsd, rateEur, vw, fullCw, fullTotalCny, density } = data;
+
+  animateNumber($('#res-cw'), fullCw);
+  animateNumber($('#res-gw-label'), Math.round(gw));
+  animateNumber($('#res-vw-label'), Math.round(vw));
+
+  const barPercent = fullCw > 0 ? Math.min(100, (vw / fullCw) * 100) : 0;
+  $('#vol-bar-fill').style.width = barPercent + '%';
+
+  const tagEl = $('#cargo-tag'), tagText = $('#cargo-tag-text');
+  tagEl.className = 'cargo-tag';
+  if (vw > gw) { tagEl.classList.add('tag-bubble'); tagText.innerText = '泡货 · 按体积重计费'; }
+  else if (gw > vw) { tagEl.classList.add('tag-heavy'); tagText.innerText = '重货 · 按实重计费'; }
+  else { tagEl.classList.add('tag-normal'); tagText.innerText = '平货 · 实重体积重相当'; }
+
+  $('#res-u-cny').innerText = uPriceCny.toFixed(2);
+  $('#res-u-usd').innerText = (uPriceCny / rateUsd).toFixed(2);
+  $('#res-u-eur').innerText = (uPriceCny / rateEur).toFixed(2);
+
+  $('#res-t-cny').innerText = fullTotalCny.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  $('#res-t-usd').innerText = (fullTotalCny / rateUsd).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  $('#res-t-eur').innerText = (fullTotalCny / rateEur).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  $('#res-density').innerText = '1:' + density;
+
+  data.schemes.forEach(item => {
+    const s = item.scheme;
+    $('#cw-' + s.id).innerText = item.scw;
+    $('#u-' + s.id + '-cny').innerText = item.unitCny.toFixed(2);
+    $('#u-' + s.id + '-usd').innerText = item.unitUsd.toFixed(2);
+    $('#u-' + s.id + '-eur').innerText = item.unitEur.toFixed(2);
+    $('#t-' + s.id + '-cny').innerText = '¥' + item.totalCny.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    if (s.id === activeSchemeId) {
+      const difference = fullTotalCny - item.totalCny;
+      const saveEl = document.querySelector('#scheme-' + s.id + ' .scheme-save');
+      if (saveEl) saveEl.innerText = difference > 0 ? '与不分泡理论差额 ¥' + Math.round(difference).toLocaleString() + '（非实际节省承诺）' : '仅作理论差额对比';
+    }
+  });
+  return true;
+}
+
+// ========== 引用站内实时报价 ==========
+const Q = { apLoaded: false, dest: null, lanes: null, lanesError: false, updated: '', pick: null, sorted: [] };
+let airportsPromise = null;
+let destinationRequest = 0;
+let APDATA = [], APBY = {}, APC = {};
+
+function fetchJSON(url, timeout) {
+  return new Promise((resolve, reject) => {
+    const ctl = new AbortController();
+    const t = setTimeout(() => ctl.abort(), timeout || 15000);
+    fetch(url, { signal: ctl.signal })
+      .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(j => { clearTimeout(t); resolve(j); })
+      .catch(e => { clearTimeout(t); reject(e); });
+  });
+}
+
+function loadAirports() {
+  if (Q.apLoaded) return Promise.resolve(true);
+  // 所有调用共享同一个进行中的请求；失败后清空，允许刷新或再次聚焦重试。
+  if (airportsPromise) return airportsPromise;
+  airportsPromise = (async () => {
+    try {
+    const [core, countries, aliases] = await Promise.all([
+      fetchJSON('/data/airports_core.json', 20000),
+      fetchJSON('/data/countries.json', 10000).catch(() => ({})),
+      fetchJSON('/data/search_alias.json', 10000).catch(() => ({}))
+    ]);
+    APC = (countries && countries.v) || countries || {};
+    const AL = aliases || {};
+    APDATA = (core.d || []).map(r => {
+      const a = { code: r[0] || '', name: r[1] || '', city: r[2] || '', country: r[3] || '', city_code: r[4] || '', customs: r[5] };
+      const al = AL[a.code] || [];
+      const cnAll = al.filter(x => /[\u4e00-\u9fff]/.test(x));
+      a.cn_name = cnAll[0] || '';
+      a.city_cn = cnAll[1] || cnAll[0] || '';
+      const cn = APC[a.country] || [];
+      a.hay = [a.code, a.name, a.city, a.country, cn[0] || '', cn[1] || '', a.city_code || '', a.cn_name, a.city_cn, al.join(' ')].join(' ').toLowerCase();
+      return a;
+    });
+    APBY = {}; APDATA.forEach(a => { APBY[a.code] = a; });
+    if (window.FuzzySearch) window.FuzzySearch.buildIndex(APDATA, APC);
+    Q.apLoaded = true;
+    $('#stat-line').textContent = APDATA.length.toLocaleString() + ' airports indexed · ' + 'calculations run locally in your browser';
+    return true;
+    } catch (e) {
+      // 机场库加载失败：仍可手动输入单价，引用功能提示不可用
+      const qe = $('#quote-empty');
+      qe.hidden = false;
+      qe.textContent = '机场数据库暂时加载失败，引用报价功能不可用（刷新可重试）。你仍可手动输入基准单价使用计算器。';
+      return false;
+    } finally {
+      airportsPromise = null;
+    }
+  })();
+  return airportsPromise;
+}
+
+// ---- 目的地自动补全 ----
+let acItems = [], acActive = -1, acOpen = false, acTimer = null;
+const qEl = $('#q-dest'), acEl = $('#ac-dest');
+
+function hl(text, q) {
+  if (!q) return esc(text);
+  const t = text || '', lt = t.toLowerCase(), lq = q.toLowerCase();
+  let i = lt.indexOf(lq);
+  if (i < 0) return esc(t);
+  return esc(t.slice(0, i)) + '<em style="font-style:normal;color:var(--navy-700);background:#fff3d6;padding:0 1px;border-radius:2px">' + esc(t.slice(i, i + q.length)) + '</em>' + esc(t.slice(i + q.length));
+}
+function buildAC() {
+  if (!Q.apLoaded) {
+    loadAirports().then((loaded) => {
+      if (loaded && document.activeElement === qEl) buildAC();
+    });
+    return;
+  }
+  const q = qEl.value.trim();
+  const popular = ['LAX','JFK','ORD','DXB','FRA','LHR','SIN','NRT'];
+  let out, head;
+  if (!q) {
+    out = APDATA.filter(a => popular.indexOf(a.code) >= 0).slice(0, 8);
+    head = '<div class="ac-head">热门目的地 · popular destinations</div>';
+  } else {
+    if (window.FuzzySearch) out = window.FuzzySearch.search(APDATA, q.toLowerCase(), 10);
+    else out = APDATA.filter(a => a.hay.indexOf(q.toLowerCase()) >= 0).slice(0, 10);
+    head = '<div class="ac-head">机场候选 · ' + esc(q) + '</div>';
+  }
+  acItems = out || [];
+  if (!acItems.length) {
+    acEl.innerHTML = head + '<div class="ac-empty">没有匹配“' + esc(q) + '”的机场</div>';
+    acEl.hidden = false; acOpen = true; setARIA(); return;
+  }
+  acEl.innerHTML = head + acItems.map((a, i) => {
+    const cityTxt = a.city + ((a.city_cn && a.city_cn !== a.city) ? ' ' + a.city_cn : '');
+    const cn = APC[a.country] || [a.country];
+    const ctryTxt = (cn[0] || a.country) + ((cn[1] && cn[1] !== cn[0]) ? ' ' + cn[1] : '');
+    return '<button class="ac-item" type="button" data-i="' + i + '" data-code="' + esc(a.code) + '">' +
+      '<span class="ac-code">' + esc(a.code) + '</span>' +
+      '<span class="ac-main"><span class="ac-name">' + hl(a.name, q) + (a.cn_name ? ' <span style="color:var(--ink-500);font-weight:400">' + esc(a.cn_name) + '</span>' : '') + '</span>' +
+      '<span class="ac-sub">' + hl(cityTxt, q) + ' · ' + hl(ctryTxt, q) + '</span></span></button>';
+  }).join('');
+  acEl.hidden = false; acOpen = true; acActive = -1; setARIA();
+}
+function setARIA() { qEl.setAttribute('aria-expanded', acOpen ? 'true' : 'false'); }
+function closeAC() { acEl.hidden = true; acOpen = false; acActive = -1; setARIA(); }
+
+acEl.addEventListener('mousedown', e => {
+  const it = e.target.closest('.ac-item');
+  if (it) { e.preventDefault(); pickDest(acItems[+it.dataset.i]); }
+});
+qEl.addEventListener('input', () => {
+  // 手动改词即作废已选目的地及进行中的报价请求，防止旧航线写入新目的地。
+  if (Q.dest || destinationRequest) invalidateDestinationQuote();
+  clearTimeout(acTimer); acTimer = setTimeout(buildAC, 80);
+});
+qEl.addEventListener('compositionend', () => { clearTimeout(acTimer); acTimer = setTimeout(buildAC, 80); });
+qEl.addEventListener('focus', () => { loadAirports(); buildAC(); });
+qEl.addEventListener('keydown', e => {
+  if (!acOpen) { if (e.key === 'Enter') { e.preventDefault(); if (acItems.length) pickDest(acItems[0]); } return; }
+  if (e.key === 'ArrowDown') { e.preventDefault(); acActive = Math.min(acItems.length - 1, acActive + 1); syncAC(); }
+  else if (e.key === 'ArrowUp') { e.preventDefault(); acActive = Math.max(0, acActive - 1); syncAC(); }
+  else if (e.key === 'Enter') { e.preventDefault(); pickDest(acItems[acActive >= 0 ? acActive : 0]); }
+  else if (e.key === 'Escape') { closeAC(); }
+});
+function syncAC() {
+  acEl.querySelectorAll('.ac-item').forEach((el, i) => el.classList.toggle('active', i === acActive));
+  const el = acEl.querySelector('.ac-item.active');
+  if (el) el.scrollIntoView({ block: 'nearest' });
+}
+document.addEventListener('click', e => { if (!e.target.closest('.input-wrap')) closeAC(); });
+
+function invalidateDestinationQuote() {
+  destinationRequest++;
+  Q.dest = null;
+  Q.lanes = null;
+  Q.lanesError = false;
+  Q.pick = null;
+  Q.sorted = [];
+  $('#unit-price').classList.remove('quoted');
+  $('#lane-list').hidden = true;
+  $('#lane-list').innerHTML = '';
+  $('#quote-note').hidden = true;
+  $('#quote-empty').hidden = true;
+  try { localStorage.removeItem('airCalcQuote'); } catch (e) {}
+}
+
+async function pickDest(a) {
+  if (!a) return;
+  const requestId = ++destinationRequest;
+  closeAC();
+  qEl.value = a.code + ' — ' + a.city + ((a.city_cn && a.city_cn !== a.city) ? ' ' + a.city_cn : '');
+  Q.dest = a;
+  Q.lanes = null;
+  Q.lanesError = false;
+  Q.pick = null;
+  Q.sorted = [];
+  $('#unit-price').classList.remove('quoted');
+  $('#lane-list').hidden = true;
+  $('#lane-list').innerHTML = '';
+  $('#quote-note').hidden = true;
+  const qe = $('#quote-empty');
+  qe.hidden = false;
+  qe.innerHTML = '<span class="spin" style="display:inline-block;width:14px;height:14px;border:2px solid var(--line);border-top-color:var(--navy-600);border-radius:50%;animation:spin .8s linear infinite;vertical-align:-3px;margin-right:8px"></span>正在查询 ' + esc(a.code) + ' 的实时挂价…';
+  try {
+    const j = await window.OnestepApi.getRateData('lane-prices', { timeoutMs: 15000, staticUrl: '/data/lane_prices.json' });
+    if (requestId !== destinationRequest || Q.dest.code !== a.code) return;
+    Q.lanes = (j && j.pod && j.pod[a.code]) || [];
+    Q.updated = (j && j.updated) || '';
+  } catch (e) {
+    if (requestId !== destinationRequest || Q.dest.code !== a.code) return;
+    Q.lanes = null;
+    Q.lanesError = true;
+  }
+  if (requestId === destinationRequest) renderLanes();
+}
+
+function renderLanes() {
+  const list = $('#lane-list'), qe = $('#quote-empty');
+  Q.pick = null; Q.sorted = [];
+  if (Q.lanesError) {
+    list.hidden = true;
+    qe.hidden = false;
+    qe.textContent = '参考挂价暂时加载失败，并不代表该机场没有报价。你仍可手动输入基准单价，或稍后重试；最终价格以承运人及报价确认为准。';
+    return;
+  }
+  if (!Q.lanes || !Q.lanes.length) {
+    list.hidden = true;
+    qe.hidden = false;
+    const ratesHref = Q.dest && Q.dest.code ? '/rates/?pod=' + encodeURIComponent(Q.dest.code) : '/rates/';
+    qe.innerHTML = '<b>' + esc(Q.dest ? Q.dest.code : '') + '</b> 暂无已挂价航线（询价制航线不展示参考价）。可直接在下方手动输入基准单价，或 <a href="' + ratesHref + '" style="color:var(--navy-600);font-weight:700">查看实时运价 →</a>';
+    return;
+  }
+  qe.hidden = true;
+  Q.sorted = Q.lanes.slice().sort((x, y) => x.p - y.p).slice(0, 8);
+  list.innerHTML = Q.sorted.map((l, i) => {
+    const parts = l.r.split('-');
+    const label = parts[0] + ' → ' + parts[parts.length - 1];
+    const via = parts.length > 2 ? ' · via ' + parts.slice(1, -1).join(', ') : '';
+    const cn = APC[Q.dest.country] || [];
+    const cityCn = Q.dest.city_cn ? ' ' + Q.dest.city_cn : '';
+    return '<button class="lane-opt" type="button" data-i="' + i + '">' +
+      '<span class="lo-rt">' + esc(label) + '</span>' +
+      '<span class="lo-meta">' + esc(l.c || '') + ' · ' + (l.s === 'direct' ? '直飞' : '中转') + esc(via) + ' · ' + esc(l.tt || '') + ' · 目的地 ' + esc(Q.dest.city) + cityCn + '</span>' +
+      '<span class="lo-pr">$' + l.p.toFixed(2) + '<small>/kg</small></span></button>';
+  }).join('');
+  list.hidden = false;
+  list.querySelectorAll('.lane-opt').forEach(b => b.addEventListener('click', () => applyQuote(+b.dataset.i)));
+}
+
+function applyQuote(i) {
+  const l = Q.sorted[i];
+  if (!l || !Number.isFinite(l.p) || l.p < 0) return;
+  const rateResult = readNumberInput($('#rate-usd'), { positive: true, allowEmpty: false });
+  markInputValidity($('#rate-usd'), rateResult.ok, rateResult.message);
+  if (!rateResult.ok) {
+    showCalcError('USD 汇率无效，无法折算参考挂价；请输入大于 0 的有限数字。', $('#rate-usd'));
+    return;
+  }
+  const cny = l.p * rateResult.value;
+  if (!Number.isFinite(cny) || cny < 0) {
+    showToast('该参考价无法折算，请手动输入基准单价');
+    return;
+  }
+  // 报价会写入基准单价，写入前同样拦截其他无效输入。
+  if (!getCalculationData(true)) return;
+  Q.pick = { i: i, lane: l, dest: Q.dest.code };
+  const up = $('#unit-price');
+  up.value = cny.toFixed(2);
+  up.classList.add('quoted');
+  $('#lane-list').querySelectorAll('.lane-opt').forEach((b, bi) => b.classList.toggle('sel', bi === i));
+  const parts = l.r.split('-');
+  const label = parts[0] + ' → ' + parts[parts.length - 1];
+  const note = $('#quote-note');
+  note.hidden = false;
+  note.innerHTML = '<span>✓ 已引用 <b>' + esc(label) + '</b> · ' + esc(l.c || '') + ' · <b>$' + l.p.toFixed(2) + '/kg</b>' +
+    (Q.updated ? ' · 报价更新 ' + esc(Q.updated) : '') + '，按 1 USD = ' + esc($('#rate-usd').value) + ' 折算为 ¥' + cny.toFixed(2) + '/kg。仅供参考，基准单价手动修改后即脱离引用。</span>' +
+    '<button class="qn-clear" type="button" onclick="clearQuote()">清除引用</button>';
+  if (calculate()) {
+    saveParams();
+    try { localStorage.setItem('airCalcQuote', JSON.stringify({ dest: Q.dest.code, i: i })); } catch (e) {}
+  }
+}
+
+function clearQuote() {
+  Q.pick = null;
+  $('#unit-price').classList.remove('quoted');
+  $('#quote-note').hidden = true;
+  $('#lane-list').querySelectorAll('.lane-opt').forEach(b => b.classList.remove('sel'));
+  try { localStorage.removeItem('airCalcQuote'); } catch (e) {}
+}
+
+function onRateChange() {
+  if (!calculate()) return;
+  saveParams();
+  // 已引用的美元价随有效汇率重新折算；无效汇率不会保存或覆盖报价。
+  if (Q.pick && Q.pick.dest === (Q.dest && Q.dest.code)) applyQuote(Q.pick.i);
+}
+function onUnitPriceManual() {
+  // 用户手改单价 → 脱离引用态
+  if (Q.pick) { Q.pick = null; $('#unit-price').classList.remove('quoted'); $('#quote-note').hidden = true;
+    $('#lane-list').querySelectorAll('.lane-opt').forEach(b => b.classList.remove('sel'));
+    try { localStorage.removeItem('airCalcQuote'); } catch (e) {} }
+}
+
+// 恢复上次引用（dest + 最便宜档位重选，价格随最新数据走）
+async function restoreQuote() {
+  try {
+    const s = localStorage.getItem('airCalcQuote');
+    if (!s) return;
+    const p = JSON.parse(s);
+    if (!p.dest) return;
+    const loaded = await loadAirports();
+    // 机场库加载期间用户已开始搜索或选择时，不再用旧存储覆盖当前操作。
+    if (!loaded || Q.dest || qEl.value.trim()) return;
+    const a = APBY[p.dest];
+    if (!a) return;
+    await pickDest(a);
+    if (Q.dest?.code !== a.code || qEl.value.indexOf(a.code + ' — ') !== 0 || !Q.sorted || !Q.sorted.length) return;
+    if (localStorage.getItem('airCalcQuote')) applyQuote(Math.min(p.i || 0, Q.sorted.length - 1));
+  } catch (e) {}
+}
+
+// ========== 复制报价（Clipboard API + 旧浏览器降级 + 手动复制提示） ==========
+async function copyText(text) {
+  let copied = false;
+  if (navigator.clipboard && window.isSecureContext) {
+    try {
+      await navigator.clipboard.writeText(text);
+      copied = true;
+    } catch (e) { /* 权限被拒绝时继续尝试降级方案 */ }
+  }
+  if (!copied) {
+    const area = document.createElement('textarea');
+    area.value = text;
+    area.setAttribute('readonly', '');
+    area.style.cssText = 'position:fixed;left:-9999px;top:0;opacity:0';
+    document.body.appendChild(area);
+    try {
+      area.select();
+      area.setSelectionRange(0, area.value.length);
+      copied = document.execCommand('copy');
+    } catch (e) { copied = false; }
+    area.remove();
+  }
+  if (copied) {
+    showToast('✓ 报价已复制到剪贴板');
+    return true;
+  }
+  showToast('自动复制失败，请在手动复制窗口中复制', 4200);
+  openManualCopy(text);
+  return false;
+}
+
+let manualCopyReturnFocus = null;
+function openManualCopy(text) {
+  const modal = $('#manual-copy-modal');
+  const area = $('#manual-copy-text');
+  manualCopyReturnFocus = document.activeElement;
+  area.value = text;
+  modal.hidden = false;
+  area.focus();
+  area.select();
+  area.setSelectionRange(0, area.value.length);
+}
+function closeManualCopy() {
+  const modal = $('#manual-copy-modal');
+  if (modal.hidden) return;
+  modal.hidden = true;
+  $('#manual-copy-text').value = '';
+  const target = manualCopyReturnFocus;
+  manualCopyReturnFocus = null;
+  if (target && target.isConnected && typeof target.focus === 'function') target.focus();
+}
+$('#manual-copy-close').addEventListener('click', closeManualCopy);
+$('#manual-copy-modal [data-manual-copy-close]').addEventListener('click', closeManualCopy);
+document.addEventListener('keydown', event => {
+  if (event.key !== 'Escape') return;
+  if (!$('#manual-copy-modal').hidden) {
+    event.preventDefault();
+    closeManualCopy();
+  } else if (!$('#confirm-modal').hidden) {
+    event.preventDefault();
+    finishClearConfirmation(false);
+  }
+});
+
+function buildQuoteText(data) {
+  const scheme = data.schemes.find(item => item.scheme.id === activeSchemeId) || data.schemes[0];
+  const s = scheme.scheme;
+  const qTag = Q.pick && Q.pick.lane ? '\n挂价参考：' + Q.pick.lane.r.split('-')[0] + '→' + Q.pick.dest + ' $' + Q.pick.lane.p.toFixed(2) + '/kg（仅供参考）' : '';
+  return '【空运测算报价】\n方案：' + s.name +
+    (Q.dest ? '\n目的地：' + Q.dest.code + ' ' + (Q.dest.city || '') : '') + qTag +
+    '\n实重：' + data.gw.toFixed(2) + ' KG\n体积：' + data.cbm.toFixed(3) + ' CBM\n体积重：' + Math.round(data.vw) + ' KG (1:' + data.ratio + ')' +
+    '\n计费重：' + scheme.scw + ' KG\n理论折算单价：¥' + scheme.unitCny.toFixed(2) + ' / KG ($' + scheme.unitUsd.toFixed(2) + ')\n理论总价：¥' + scheme.totalCny.toFixed(2) +
+    '\n按当前输入测算，仅供参考；实际计费与费用以承运人及报价确认为准。' +
+    '\n—— ONESTEP GLOBAL SUPPLY CHAIN CO.,LTD';
+}
+
+function copyQuote() {
+  const data = getCalculationData(true);
+  if (!data) { showToast('存在无效数字，修正后才能复制报价', 3200); return; }
+  copyText(buildQuoteText(data));
+}
+
+function exportFullQuote() {
+  const data = getCalculationData(true);
+  if (!data) { showToast('存在无效数字，修正后才能导出报价', 3200); return; }
+  let text = '【空运全方案测算】\n' +
+    (Q.dest ? '目的地：' + Q.dest.code + ' ' + (Q.dest.city || '') + '\n' : '') +
+    '实重：' + data.gw.toFixed(2) + ' KG | 体积：' + data.cbm.toFixed(3) + ' CBM | 体积重：' + Math.round(data.vw) + ' KG (1:' + data.ratio + ')\n' +
+    '基准单价：¥' + data.uPriceCny.toFixed(2) + '/KG\n——————————————————\n';
+  data.schemes.forEach(item => {
+    const s = item.scheme;
+    text += s.name + '：计费重' + item.scw + 'KG | 理论折算单价¥' + item.unitCny.toFixed(2) + ' | 理论总价¥' + item.totalCny.toFixed(2) + '\n';
+  });
+  text += '\n以上分泡比例、折算单价与差额均为理论测算，不代表本票实际节省；实际计费与费用以承运人及报价确认为准。';
+  text += '\n—— ONESTEP GLOBAL SUPPLY CHAIN CO.,LTD';
+  copyText(text);
+}
+
+// ========== Toast ==========
+let toastTimer = null;
+function showToast(msg, duration = 1800) {
+  const toast = $('#copyToast');
+  toast.innerText = msg;
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('show'), duration);
+}
+
+// ========== 初始化 ==========
+loadParams();
+calculate();
+loadAirports();
+restoreQuote();
+</script>
+<script src="/assets/js/site-config.js"></script>
+<script src="/assets/js/nav.js"></script>
+</body>
+</html>
