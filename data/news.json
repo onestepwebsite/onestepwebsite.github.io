@@ -1,20 +1,20 @@
 {
-  "fetched_at": "2026-12-18T17:12:17+08:00",
-  "content_hash": "c4f4d7693ca272ca",
+  "fetched_at": "2026-12-18T21:07:57+08:00",
+  "content_hash": "438f6ff8799ce702",
   "generator": "onestepwebsite/scripts/fetch-news.py",
   "criteria": "Direct public feeds/original pages; air-freight relevance; >=120 English words and >=3 valid paragraphs; no paywall bypass",
   "window_days": 14,
   "count": 15,
   "stats": {
     "raw_recent_entries": 160,
-    "candidates_checked": 34,
+    "candidates_checked": 35,
     "kept": 15,
     "skipped": {
-      "not_air_cargo_title": 66,
+      "not_air_cargo_title": 75,
+      "not_relevant_or_noise": 12,
       "too_short_words": 1,
-      "not_relevant_or_noise": 10,
       "promotional_title": 1,
-      "near_duplicate_event": 4
+      "near_duplicate_event": 6
     },
     "sources": {
       "Air Cargo Week": {
@@ -40,12 +40,12 @@
       "The Loadstar": {
         "feed": "ok",
         "recent_entries": 10,
-        "kept": 1
+        "kept": 0
       },
       "Payload Asia": {
         "feed": "ok",
         "recent_entries": 10,
-        "kept": 1
+        "kept": 2
       },
       "Aviation24": {
         "feed": "ok",
@@ -60,163 +60,13 @@
     },
     "local_real_covers": 7,
     "fallback_covers": 8,
-    "image_download_failures": 11,
+    "image_download_failures": 14,
     "target_note": "8-15 preferred; quality threshold takes precedence over count"
   },
   "errors": [
     "Air Cargo News: HTTPError: HTTP Error 403: Forbidden"
   ],
   "articles": [
-    {
-      "slug": "triple-holiday-overlap-may-spark-new-year-air-cargo-capacity-squ-175188dc",
-      "title_en": "Triple holiday overlap may spark new year air cargo capacity squeeze",
-      "summary_en": "Air cargo operators could face competition for capacity early next year as the build-ups to Chinese New Year (CNY), Ramadan, and Valentine’s Day overlap for the first time since the mid-1990s.",
-      "blocks_en": [
-        {
-          "type": "h3",
-          "text": "Return to ocean services, post Suez, a threat to air cargo"
-        },
-        {
-          "type": "p",
-          "text": "Air cargo demand could come under renewed pressure in Q2 27 as container shipping’s return ..."
-        },
-        {
-          "type": "p",
-          "text": "Air cargo operators could face competition for capacity early next year as the build-ups to Chinese New Year (CNY), Ramadan, and Valentine’s Day overlap for the first time since the mid-1990s."
-        },
-        {
-          "type": "p",
-          "text": "With CNY beginning on 6 February and Ramadan expected to begin two days later, the window for Middle East importers to replenish stock from Asia is already compressed, and demand for flower shipments ahead of Valentine’s Day on 14 February could further stretch airfreight capacity."
-        },
-        {
-          "type": "p",
-          "text": "Analysis prepared for The Loadstar by aviation consultancy Aevean suggests the last week of January and first week of February could see the greatest pressure."
-        },
-        {
-          "type": "p",
-          "text": "While CNY and Ramadan did overlap this year, the Valentine’s Day air cargo peak largely preceded the build-up in demand associated with the other two holidays."
-        },
-        {
-          "type": "p",
-          "text": "Aevean’s head of consulting, Maarten Wormer, told The Loadstar: “In 2027, all three holidays will have their pre-peak demand overlap; a situation we haven’t seen since the mid-1990s.”"
-        },
-        {
-          "type": "p",
-          "text": "However, each holiday has a different air cargo profile: CNY typically sees moderate front-loading in the preceding fortnight, followed by a sharp reduction in capacity, and subsequent rebound as manufacturing resumes; Ramadan typically generates a modest pre-holiday build-up and increased demand during its first half; while Valentine’s Day sees significant front-loading in the four weeks preceding it."
-        },
-        {
-          "type": "p",
-          "text": "“With much of the demand being perishables, smart shippers will plan their inventory builds of non-perishables, especially those needing to go between China and the Middle East, earlier in order to minimise rate spikes,” said Mr Wormer."
-        },
-        {
-          "type": "p",
-          "text": "He added that the overlap should, “all else being equal”, put upward pressure on global airfreight rates, although developments in the Gulf, ocean freight volumes, and fuel prices remained key uncertainties."
-        },
-        {
-          "type": "p",
-          "text": "However, Xeneta chief analyst Peter Sand was less concerned about the CNY and Ramadan overlap. He told The Loadstar: “We don’t expect the overlap in Ramadan and CNY to have a compounded effect on the overall air cargo market.”"
-        },
-        {
-          "type": "p",
-          "text": "Using Rotate data, Xeneta notes that freighter capacity out of China and Hong Kong typically falls around 40% in the week following CNY, and remains down 20% the following week. Including passenger belly capacity, the respective reductions are around 25% and 15%."
-        },
-        {
-          "type": "p",
-          "text": "On ocean freight, Mr Sand said: “CNY is the dominant effect to watch out for. The Ramadan overlap has little impact on the greater scheme of things.”"
-        },
-        {
-          "type": "p",
-          "text": "Nevertheless, he added, poor ocean schedule reliability could prompt some shippers to switch time-sensitive cargo to airfreight."
-        },
-        {
-          "type": "p",
-          "text": "Meanwhile, Ceva Logistics warned, in its December market update, that Chinese factory closures would exacerbate pre-Ramadan capacity constraints on Middle Eastern tradelanes, with temperature-controlled capacity for food and perishables particularly exposed."
-        },
-        {
-          "type": "p",
-          "text": "The forwarder advised shippers to move Ramadan stock out of Asia in late January, before CNY factory closures, secure cold chain capacity, and pre-position inventory in regional hubs."
-        },
-        {
-          "type": "p",
-          "text": "Reduced working hours, slower customs clearance, and lower trucking and warehouse throughput during Ramadan could further complicate replenishment, with Ceva anticipating a demand rebound following Eid al-Fitr in March."
-        },
-        {
-          "type": "p",
-          "text": "Have an account? Enter your existing login details below."
-        },
-        {
-          "type": "p",
-          "text": "New to The Loadstar? Enter your email and choose a password. Not sure? Use the \"Forgotten your password?\" link below. Next, choose a subscription - or return to the article if you already subscribe."
-        },
-        {
-          "type": "h3",
-          "text": "Comment on this article"
-        }
-      ],
-      "category": "capacity",
-      "published": "2026-12-17T20:21:37+08:00",
-      "source": "The Loadstar",
-      "source_url": "https://theloadstar.com/triple-holiday-overlap-may-spark-new-year-air-cargo-capacity-squeeze",
-      "reading_minutes": 3,
-      "cover_image": "/assets/news/triple-holiday-overlap-may-spark-new-year-air-cargo-capacity-squ-175188dc-0.webp",
-      "region": "china",
-      "translation": "untranslated",
-      "zh_translated": false,
-      "word_count": 550
-    },
-    {
-      "slug": "hawaiian-air-cargo-flies-200-animals-to-safety-after-hurricane-3861c646",
-      "title_en": "Hawaiian Air Cargo flies 200 animals to safety after hurricane",
-      "summary_en": "Hawaiian Air Cargo has transported more than 200 animals from Kauaʻi to mainland US cities over the past 40 days, supporting efforts to ease overcrowding at the Kauaʻi Humane Society (KHS) following Hurricane Lowell in September.",
-      "blocks_en": [
-        {
-          "type": "p",
-          "text": "Hawaiian Air Cargo has transported more than 200 animals from Kauaʻi to mainland US cities over the past 40 days, supporting efforts to ease overcrowding at the Kauaʻi Humane Society (KHS) following Hurricane Lowell in September."
-        },
-        {
-          "type": "p",
-          "text": "The animals were flown from Līhu‘e to destinations including Seattle, Portland and San Diego, where they were placed in temporary homes."
-        },
-        {
-          "type": "p",
-          "text": "The initiative comes as KHS faces longstanding capacity constraints, with limited shelter space and few mainland partners able to accommodate animals. The hurricane further intensified pressure on the shelter, leaving many animals without homes."
-        },
-        {
-          "type": "p",
-          "text": "Working with KHS, Hawaiian Air Cargo has helped relocate animals to partner organisations on the US West Coast and elsewhere, freeing up shelter capacity for pets displaced by the storm."
-        },
-        {
-          "type": "p",
-          "text": "Tanya Ramseth, Director of Development at Kaua‘i Humane Society , said, “ The Alaska Airlines team was nothing short of incredible in the aftermath of Hurricane Lowell. From the people coordinating behind the scenes to the teams making each flight possible, everyone went above and beyond to make a difference. Not only in the lives of the animals who traveled, but for our entire organization and the community we serve. We are deeply grateful for their generosity, commitment, and the care they showed our animals when we needed it most.”"
-        },
-        {
-          "type": "p",
-          "text": "Despite operational disruptions following the hurricane, Hawaiian Air Cargo's Lihu'e team maintained close communication with KHS throughout the animal transfers. The Cargo Call Center and facility teams coordinated complex routing and bookings, handled kennels with care and worked late to secure overnight flights while minimising layovers wherever possible."
-        },
-        {
-          "type": "p",
-          "text": "The operation involved close coordination between KHS, the Lihu‘e station, Cargo Call Center and onward stations. Hawaiian Air Cargo said the initiative reflected its teams' commitment to ensuring the animals reached temporary homes and, ultimately, their permanent families."
-        },
-        {
-          "type": "p",
-          "text": "Relocation efforts are continuing, with half of the animals transported off-island having already been placed in permanent homes."
-        },
-        {
-          "type": "p",
-          "text": "Beyond its work with KHS, Alaska and Hawaiian's air cargo operations provide an essential link to communities across their network, transporting time-sensitive goods such as medicines, household supplies and groceries. In 2025, the combined carrier moved more than 157,000 tonnes of cargo to, from and within Hawai‘i and Alaska."
-        }
-      ],
-      "category": "capacity",
-      "published": "2026-12-16T18:30:37+08:00",
-      "source": "STAT Trade Times",
-      "source_url": "https://www.stattimes.com/air-cargo/hawaiian-air-cargo-flies-200-animals-to-safety-after-hurricane-12915002",
-      "reading_minutes": 3,
-      "cover_image": "/assets/news/hawaiian-air-cargo-flies-200-animals-to-safety-after-hurricane-3861c646-0.webp",
-      "region": "china",
-      "translation": "untranslated",
-      "zh_translated": false,
-      "word_count": 370
-    },
     {
       "slug": "pactl-security-management-uplift-with-iata-sems-certification-f37bdf65",
       "title_en": "PACTL security management uplift with IATA SeMS certification",
@@ -370,6 +220,59 @@
       "translation": "untranslated",
       "zh_translated": false,
       "word_count": 847
+    },
+    {
+      "slug": "hawaiian-air-cargo-flies-200-animals-to-safety-after-hurricane-3861c646",
+      "title_en": "Hawaiian Air Cargo flies 200 animals to safety after hurricane",
+      "summary_en": "Hawaiian Air Cargo has transported more than 200 animals from Kauaʻi to mainland US cities over the past 40 days, supporting efforts to ease overcrowding at the Kauaʻi Humane Society (KHS) following Hurricane Lowell in September.",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Hawaiian Air Cargo has transported more than 200 animals from Kauaʻi to mainland US cities over the past 40 days, supporting efforts to ease overcrowding at the Kauaʻi Humane Society (KHS) following Hurricane Lowell in September."
+        },
+        {
+          "type": "p",
+          "text": "The animals were flown from Līhu‘e to destinations including Seattle, Portland and San Diego, where they were placed in temporary homes."
+        },
+        {
+          "type": "p",
+          "text": "The initiative comes as KHS faces longstanding capacity constraints, with limited shelter space and few mainland partners able to accommodate animals. The hurricane further intensified pressure on the shelter, leaving many animals without homes."
+        },
+        {
+          "type": "p",
+          "text": "Working with KHS, Hawaiian Air Cargo has helped relocate animals to partner organisations on the US West Coast and elsewhere, freeing up shelter capacity for pets displaced by the storm."
+        },
+        {
+          "type": "p",
+          "text": "Tanya Ramseth, Director of Development at Kaua‘i Humane Society , said, “ The Alaska Airlines team was nothing short of incredible in the aftermath of Hurricane Lowell. From the people coordinating behind the scenes to the teams making each flight possible, everyone went above and beyond to make a difference. Not only in the lives of the animals who traveled, but for our entire organization and the community we serve. We are deeply grateful for their generosity, commitment, and the care they showed our animals when we needed it most.”"
+        },
+        {
+          "type": "p",
+          "text": "Despite operational disruptions following the hurricane, Hawaiian Air Cargo's Lihu'e team maintained close communication with KHS throughout the animal transfers. The Cargo Call Center and facility teams coordinated complex routing and bookings, handled kennels with care and worked late to secure overnight flights while minimising layovers wherever possible."
+        },
+        {
+          "type": "p",
+          "text": "The operation involved close coordination between KHS, the Lihu‘e station, Cargo Call Center and onward stations. Hawaiian Air Cargo said the initiative reflected its teams' commitment to ensuring the animals reached temporary homes and, ultimately, their permanent families."
+        },
+        {
+          "type": "p",
+          "text": "Relocation efforts are continuing, with half of the animals transported off-island having already been placed in permanent homes."
+        },
+        {
+          "type": "p",
+          "text": "Beyond its work with KHS, Alaska and Hawaiian's air cargo operations provide an essential link to communities across their network, transporting time-sensitive goods such as medicines, household supplies and groceries. In 2025, the combined carrier moved more than 157,000 tonnes of cargo to, from and within Hawai‘i and Alaska."
+        }
+      ],
+      "category": "capacity",
+      "published": "2026-12-16T18:30:37+08:00",
+      "source": "STAT Trade Times",
+      "source_url": "https://www.stattimes.com/air-cargo/hawaiian-air-cargo-flies-200-animals-to-safety-after-hurricane-12915002",
+      "reading_minutes": 3,
+      "cover_image": "/assets/news/hawaiian-air-cargo-flies-200-animals-to-safety-after-hurricane-3861c646-0.webp",
+      "region": "china",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 370
     },
     {
       "slug": "airfreight-growth-faces-a-tougher-economic-environment-871035b4",
@@ -627,49 +530,6 @@
       "translation": "untranslated",
       "zh_translated": false,
       "word_count": 2664
-    },
-    {
-      "slug": "oman-air-and-astral-aviation-sign-mou-to-strengthen-air-cargo-co-695be005",
-      "title_en": "Oman Air and Astral Aviation sign MOU to strengthen air cargo connectivity between Oman and Africa",
-      "summary_en": "Oman Air has signed a Memorandum of Understanding (MoU) with Astral Aviation, a leading Kenyan cargo airline, to strengthen air cargo connectivity between Oman and Africa and explore new opportunities for commercial cooperation.",
-      "blocks_en": [
-        {
-          "type": "p",
-          "text": "Oman Air has signed a Memorandum of Understanding (MoU) with Astral Aviation, a leading Kenyan cargo airline, to strengthen air cargo connectivity between Oman and Africa and explore new opportunities for commercial cooperation."
-        },
-        {
-          "type": "p",
-          "text": "The agreement follows the introduction of Astral Aviation’s Boeing 767 freighter service between Nairobi and Muscat on 1st December 2026, establishing a new cargo link between the two markets. Through an interline arrangement, the partnership will leverage Oman Air’s international network and Muscat hub alongside Astral Aviation’s extensive African network and dedicated freighter capacity, facilitating the movement of goods between Africa, the Middle East and international markets. The cooperation will also focus on joint commercial initiatives, competitive interline rates, efficient cargo transfers and potential charter opportunities, with scope to increase freighter frequencies in response to market demand."
-        },
-        {
-          "type": "p",
-          "text": "Nasser Al Sharji, Chief Executive Officer of Oman Air, said, “This partnership represents an important step in strengthening trade links between Oman and Africa. By bringing together Astral Aviation’s extensive African network and dedicated freighter capabilities with Oman Air’s international connectivity, we aim to create more efficient cargo flows in both directions, opening up new commercial opportunities for businesses across both markets. The agreement also supports our ambition to strengthen Muscat’s position as an international air cargo hub and contribute to the continued growth of Oman’s logistics sector.”"
-        },
-        {
-          "type": "image",
-          "src": "/assets/news/oman-air-and-astral-aviation-sign-mou-to-strengthen-air-cargo-co-695be005-1.webp",
-          "alt": "Image published with the original article",
-          "caption": ""
-        },
-        {
-          "type": "p",
-          "text": "Sanjeev Gadhia, Chief Executive Officer of Astral Aviation, added, “We are delighted to partner with Oman Air in creating a strategic air cargo gateway between Africa, the Middle East and the rest of the world. Our new Nairobi–Muscat freighter service, complemented by Oman Air’s extensive international network, will unlock new trade opportunities for African exporters and provide businesses with greater access to global markets. This partnership reflects our shared commitment to enhancing air cargo connectivity, facilitating international trade and supporting the growth of Oman as a strategic logistics hub connecting Africa with the world.”"
-        },
-        {
-          "type": "p",
-          "text": "The collaboration aligns with Oman’s wider ambitions to develop its logistics sector and strengthen its position as a regional trade and transport hub. For Oman Air Cargo, it represents a further step in developing its cargo capabilities and international partnerships, supporting the continued growth and diversification of its operations."
-        }
-      ],
-      "category": "rates",
-      "published": "2026-12-15T17:19:33+08:00",
-      "source": "Payload Asia",
-      "source_url": "https://payloadasia.com/2026/12/oman-air-astral-aviation-mou-strengthen-air-cargo-connectivity-oman-africa",
-      "reading_minutes": 3,
-      "cover_image": "/assets/news/oman-air-and-astral-aviation-sign-mou-to-strengthen-air-cargo-co-695be005-0.webp",
-      "region": "asia-global",
-      "translation": "untranslated",
-      "zh_translated": false,
-      "word_count": 362
     },
     {
       "slug": "emirates-skycargo-expands-freighter-network-to-68-destinations-d52c8615",
@@ -1198,6 +1058,47 @@
       "word_count": 653
     },
     {
+      "slug": "titan-aviation-leasing-names-eamonn-forbes-president-2f09d969",
+      "title_en": "Titan Aviation Leasing names Eamonn Forbes President",
+      "summary_en": "Titan Aviation Leasing (Titan), an Atlas Air Worldwide company, announced that Eamonn Forbes has been promoted to President, Titan Aviation Leasing, effective January 1, 2027. Mr. Forbes most recently served as Senior Vice President and Chief Commercial Officer of Titan.",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Titan Aviation Leasing (Titan), an Atlas Air Worldwide company, announced that Eamonn Forbes has been promoted to President, Titan Aviation Leasing, effective January 1, 2027. Mr. Forbes most recently served as Senior Vice President and Chief Commercial Officer of Titan."
+        },
+        {
+          "type": "p",
+          "text": "As President, Mr. Forbes will lead Titan’s overall business and its continued growth. He will build on the strength of the business and advance the company’s strategic and commercial priorities as it delivers flexible aircraft leasing solutions to customers worldwide."
+        },
+        {
+          "type": "p",
+          "text": "Since joining Titan in August 2021, Mr. Forbes has been central to Titan’s growth strategy. He has expanded its global customer relationships and strengthened its position in the aircraft leasing market. Under his commercial leadership, Titan has grown and diversified its portfolio and advanced its strategic partnership with Bain Capital. Since 2019, that partnership has secured more than $800 million in capital commitments across two freighter aircraft investment funds."
+        },
+        {
+          "type": "p",
+          "text": "“Eamonn has been instrumental in shaping Titan’s growth and deepening the relationships with customers and partners that make Titan so successful,” said Michael Steen, Chief Executive Officer, Atlas Air Worldwide. “His commercial vision and deep leasing expertise make him the right leader to guide Titan into its next chapter.”"
+        },
+        {
+          "type": "p",
+          "text": "“I am honored to lead Titan at such an exciting time for the business,” said Eamonn Forbes, President, Titan Aviation Leasing. “Together with our team, our partners at Bain Capital and Atlas, we will keep expanding our portfolio and delivering innovative, flexible leasing solutions that help our customers grow with confidence.”"
+        },
+        {
+          "type": "p",
+          "text": "Mr. Forbes brings more than 20 years of aviation leasing, legal and finance experience to his new role. Before joining Titan, he served as Chief Commercial Officer of FPG Amentum and held senior positions at SMBC Aviation Capital and Goshawk. He began his career as a lawyer. Mr. Forbes holds a Bachelor of Civil Law from University College Cork and an MBA from University College Dublin."
+        }
+      ],
+      "category": "capacity",
+      "published": "2026-12-18T18:24:20+08:00",
+      "source": "Payload Asia",
+      "source_url": "https://payloadasia.com/2026/12/titan-aviation-leasing-names-eamonn-forbes-president",
+      "reading_minutes": 3,
+      "cover_image": "/assets/news/titan-aviation-leasing-names-eamonn-forbes-president-2f09d969-0.webp",
+      "region": "global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 315
+    },
+    {
       "slug": "all-nippon-airways-bringing-freighter-operations-under-one-roof-603db949",
       "title_en": "All Nippon Airways bringing freighter operations under one roof",
       "summary_en": "Nippon Cargo Airlines is transferring the flying of two Boeing 747-400s under its control from ASL Airlines in Europe to New York-based Atlas Air bringing the total number of aircraft operated on its behalf by Atlas to seven according to an executive at one of the…",
@@ -1259,61 +1160,45 @@
       "word_count": 521
     },
     {
-      "slug": "titan-aviation-leasing-appoints-eamonn-forbes-as-president-e2f05cdb",
-      "title_en": "Titan Aviation Leasing appoints Eamonn Forbes as President",
-      "summary_en": "Titan Aviation Leasing, an Atlas Air Worldwide company, has promoted Eamonn Forbes to President, effective January 1, 2027. He previously served as Senior Vice President and Chief Commercial Officer of Titan.",
+      "slug": "efw-secures-easa-approval-for-additional-a321-freighter-fuel-tan-8899317f",
+      "title_en": "EFW secures EASA approval for additional A321 freighter fuel tanks",
+      "summary_en": "EFW (Elbe Flugzeugwerke) has received approval from the European Union Aviation Safety Agency (EASA) to install up to two additional fuel tanks on Airbus A321 freighter aircraft, increasing the range of its A321 passenger-to-freighter (P2F) aircraft by more than 25%.",
       "blocks_en": [
         {
           "type": "p",
-          "text": "Titan Aviation Leasing, an Atlas Air Worldwide company, has promoted Eamonn Forbes to President, effective January 1, 2027. He previously served as Senior Vice President and Chief Commercial Officer of Titan."
+          "text": "EFW (Elbe Flugzeugwerke) has received approval from the European Union Aviation Safety Agency (EASA) to install up to two additional fuel tanks on Airbus A321 freighter aircraft, increasing the range of its A321 passenger-to-freighter (P2F) aircraft by more than 25%."
         },
         {
           "type": "p",
-          "text": "In his new role, Forbes will lead Titan's overall business and oversee its continued growth. He will focus on advancing the company's strategic and commercial priorities while providing aircraft leasing solutions to customers worldwide."
+          "text": "The Additional Centre Tanks (ACTs) provide extra fuel capacity, allowing operators to extend the aircraft's range by more than 1,000 kilometres, or approximately 600 nautical miles, depending on the operational profile."
         },
         {
           "type": "p",
-          "text": "Since joining Titan in August 2021, Forbes has played a key role in the company's growth strategy. He has expanded its global customer relationships and strengthened its position in the aircraft leasing market."
+          "text": "Jan Zoeppel, Head of Freighter Conversion Programmes and Services at EFW, said the approval followed two years of analysis, verification and certification work. He added that the solution addresses a specific customer requirement and makes the A321P2F more suitable for different operational needs."
         },
         {
           "type": "p",
-          "text": "Under his commercial leadership, Titan has grown and diversified its portfolio and advanced its strategic partnership with Bain Capital. Since 2019, the partnership has secured more than $800 million in capital commitments across two freighter aircraft investment funds."
+          "text": "The ACT approval is part of a series of developments through which EFW aims to improve the A321 freighter and increase its attractiveness to customers."
         },
         {
           "type": "p",
-          "text": "Atlas Air Worldwide Chief Executive Officer Michael Steen said Forbes had played an important role in Titan's growth and in strengthening relationships with customers and partners. He added that Forbes' commercial experience and knowledge of aircraft leasing made him the right person to lead the company."
+          "text": "For operators, the additional tanks offer greater operational flexibility and allow longer flights. However, the extra fuel capacity also reduces the payload available for cargo. Flight planning therefore involves balancing fuel, payload and range."
         },
         {
           "type": "p",
-          "text": "Forbes said he would continue to expand Titan's portfolio with the support of its team, Bain Capital and Atlas Air Worldwide, while providing flexible leasing solutions to customers."
-        },
-        {
-          "type": "p",
-          "text": "Forbes brings more than 20 years of experience in aviation leasing, legal and finance to the role. Before joining Titan, he served as Chief Commercial Officer of FPG Amentum and held senior positions at SMBC Aviation Capital and Goshawk. He began his career as a lawyer."
-        },
-        {
-          "type": "p",
-          "text": "He holds a Bachelor of Civil Law from University College Cork and an MBA from University College Dublin."
-        },
-        {
-          "type": "p",
-          "text": "Titan Aviation Leasing is a freighter-focused leasing company that provides dry leasing solutions to airlines worldwide. Its fleet supports international flag carriers, express operators, e-commerce providers and regional and domestic carriers."
-        },
-        {
-          "type": "p",
-          "text": "The company also provides management services to Titan Aircraft Investments I and II, its joint ventures with Bain Capital. These services include aircraft acquisitions, lease management, passenger-to-freighter conversion oversight, technical expertise and aircraft disposal."
+          "text": "EFW has included these considerations in the aircraft's Weight & Balance Manual (WBM). The modification has been approved under EASA Supplemental Type Certificate (STC) 10071994."
         }
       ],
       "category": "capacity",
-      "published": "2026-12-17T13:59:31+08:00",
+      "published": "2026-12-16T22:00:27+08:00",
       "source": "STAT Trade Times",
-      "source_url": "https://www.stattimes.com/air-cargo/titan-aviation-leasing-appoints-eamonn-forbes-as-president-12917353",
+      "source_url": "https://www.stattimes.com/air-cargo/efw-secures-easa-approval-for-additional-a321-freighter-fuel-tanks-12915988",
       "reading_minutes": 3,
-      "cover_image": "/assets/news/titan-aviation-leasing-appoints-eamonn-forbes-as-president-e2f05cdb-0.webp",
+      "cover_image": "/assets/news/efw-secures-easa-approval-for-additional-a321-freighter-fuel-tan-8899317f-0.webp",
       "region": "global",
       "translation": "untranslated",
       "zh_translated": false,
-      "word_count": 339
+      "word_count": 198
     },
     {
       "slug": "airbus-adds-second-a350f-to-flight-test-campaign-44953a24",
@@ -1375,6 +1260,63 @@
       "translation": "untranslated",
       "zh_translated": false,
       "word_count": 546
+    },
+    {
+      "slug": "cargo-iq-launches-new-smart-data-platform-to-benchmark-air-cargo-2e6aa72f",
+      "title_en": "Cargo iQ launches new Smart Data Platform to benchmark air cargo performance",
+      "summary_en": "Cargo iQ has launched its new Smart Data platform, enabling members to benchmark operational performance against community data and monitor data quality across the air cargo shipment lifecycle.",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Cargo iQ has launched its new Smart Data platform, enabling members to benchmark operational performance against community data and monitor data quality across the air cargo shipment lifecycle."
+        },
+        {
+          "type": "p",
+          "text": "The platform uses the Cargo iQ Shipment Route Map data to provide actionable insights through individual member dashboards and Scorecards, a Tiers matrix to monitor their improvement journey, and analytics for congruence advancement."
+        },
+        {
+          "type": "p",
+          "text": "“Data alone does not create transparency, but a common standard applied to every dataset does,” said Marie Seco-Köppen, Executive Director, Cargo iQ."
+        },
+        {
+          "type": "p",
+          "text": "“When everyone is measured the same way, data becomes insight, benchmarking becomes meaningful, and improvement becomes measurable.”"
+        },
+        {
+          "type": "p",
+          "text": "The data will be used to monitor membership performance and inform work on digitalisation, training, and standards, while supporting Cargo iQ’s four pillars for industry collaboration and quality management."
+        },
+        {
+          "type": "p",
+          "text": "“Smart Data allows members to move beyond reviewing milestone data in isolation and carry out deep-dive analysis in the context of the wider network,” said Franziska Merz, Head of Operational Excellence, Lufthansa Cargo."
+        },
+        {
+          "type": "p",
+          "text": "“It helps provide complete transparency of the members’ service commitments, providing the membership with a more informed basis for improvement initiatives shaped by what the operational data reveals.”"
+        },
+        {
+          "type": "p",
+          "text": "The platform serves airlines, freight forwarders, ground handling agents, and IT system providers, with further development planned to extend its coverage to airports and road feeder service providers."
+        },
+        {
+          "type": "p",
+          "text": "The platform also incorporates Cargo iQ’s Excellence Tower dashboards, providing community and tailored industry insights into shipment performance and data quality."
+        },
+        {
+          "type": "p",
+          "text": "The next phase of development will focus on enhancements to the trade lane analyses, service extensions through daily API feeds, and publishing industry insights for the wider community, with AI-enabled capabilities planned for the platform’s longer-term development."
+        }
+      ],
+      "category": "capacity",
+      "published": "2026-12-15T17:36:03+08:00",
+      "source": "Payload Asia",
+      "source_url": "https://payloadasia.com/2026/12/cargo-iq-launches-smart-data-platform-benchmark-air-cargo-performance",
+      "reading_minutes": 3,
+      "cover_image": "/assets/news/cargo-iq-launches-new-smart-data-platform-to-benchmark-air-cargo-2e6aa72f-0.webp",
+      "region": "global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 277
     }
   ]
 }
