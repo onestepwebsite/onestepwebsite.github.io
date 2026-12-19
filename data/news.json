@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-19T09:14:32+08:00",
-  "content_hash": "cb0e8e3e05afb1b7",
+  "fetched_at": "2026-12-19T20:58:13+08:00",
+  "content_hash": "f71cfa5630dfd7ac",
   "generator": "onestepwebsite/scripts/fetch-news.py",
   "criteria": "Direct public feeds/original pages; air-freight relevance; >=120 English words and >=3 valid paragraphs; no paywall bypass",
   "window_days": 14,
@@ -13,7 +13,7 @@
       "not_air_cargo_title": 82,
       "not_relevant_or_noise": 11,
       "promotional_title": 1,
-      "near_duplicate_event": 5
+      "near_duplicate_event": 4
     },
     "sources": {
       "Air Cargo Week": {
@@ -59,13 +59,66 @@
     },
     "local_real_covers": 7,
     "fallback_covers": 7,
-    "image_download_failures": 14,
+    "image_download_failures": 13,
     "target_note": "8-15 preferred; quality threshold takes precedence over count"
   },
   "errors": [
     "Air Cargo News: HTTPError: HTTP Error 403: Forbidden"
   ],
   "articles": [
+    {
+      "slug": "hawaiian-air-cargo-flies-200-animals-to-safety-after-hurricane-3861c646",
+      "title_en": "Hawaiian Air Cargo flies 200 animals to safety after hurricane",
+      "summary_en": "Hawaiian Air Cargo has transported more than 200 animals from Kauaʻi to mainland US cities over the past 40 days, supporting efforts to ease overcrowding at the Kauaʻi Humane Society (KHS) following Hurricane Lowell in September.",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Hawaiian Air Cargo has transported more than 200 animals from Kauaʻi to mainland US cities over the past 40 days, supporting efforts to ease overcrowding at the Kauaʻi Humane Society (KHS) following Hurricane Lowell in September."
+        },
+        {
+          "type": "p",
+          "text": "The animals were flown from Līhu‘e to destinations including Seattle, Portland and San Diego, where they were placed in temporary homes."
+        },
+        {
+          "type": "p",
+          "text": "The initiative comes as KHS faces longstanding capacity constraints, with limited shelter space and few mainland partners able to accommodate animals. The hurricane further intensified pressure on the shelter, leaving many animals without homes."
+        },
+        {
+          "type": "p",
+          "text": "Working with KHS, Hawaiian Air Cargo has helped relocate animals to partner organisations on the US West Coast and elsewhere, freeing up shelter capacity for pets displaced by the storm."
+        },
+        {
+          "type": "p",
+          "text": "Tanya Ramseth, Director of Development at Kaua‘i Humane Society , said, “ The Alaska Airlines team was nothing short of incredible in the aftermath of Hurricane Lowell. From the people coordinating behind the scenes to the teams making each flight possible, everyone went above and beyond to make a difference. Not only in the lives of the animals who traveled, but for our entire organization and the community we serve. We are deeply grateful for their generosity, commitment, and the care they showed our animals when we needed it most.”"
+        },
+        {
+          "type": "p",
+          "text": "Despite operational disruptions following the hurricane, Hawaiian Air Cargo's Lihu'e team maintained close communication with KHS throughout the animal transfers. The Cargo Call Center and facility teams coordinated complex routing and bookings, handled kennels with care and worked late to secure overnight flights while minimising layovers wherever possible."
+        },
+        {
+          "type": "p",
+          "text": "The operation involved close coordination between KHS, the Lihu‘e station, Cargo Call Center and onward stations. Hawaiian Air Cargo said the initiative reflected its teams' commitment to ensuring the animals reached temporary homes and, ultimately, their permanent families."
+        },
+        {
+          "type": "p",
+          "text": "Relocation efforts are continuing, with half of the animals transported off-island having already been placed in permanent homes."
+        },
+        {
+          "type": "p",
+          "text": "Beyond its work with KHS, Alaska and Hawaiian's air cargo operations provide an essential link to communities across their network, transporting time-sensitive goods such as medicines, household supplies and groceries. In 2025, the combined carrier moved more than 157,000 tonnes of cargo to, from and within Hawai‘i and Alaska."
+        }
+      ],
+      "category": "capacity",
+      "published": "2026-12-16T18:30:37+08:00",
+      "source": "STAT Trade Times",
+      "source_url": "https://www.stattimes.com/air-cargo/hawaiian-air-cargo-flies-200-animals-to-safety-after-hurricane-12915002",
+      "reading_minutes": 3,
+      "cover_image": "/assets/news/hawaiian-air-cargo-flies-200-animals-to-safety-after-hurricane-3861c646-0.webp",
+      "region": "china",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 370
+    },
     {
       "slug": "pactl-security-management-uplift-with-iata-sems-certification-f37bdf65",
       "title_en": "PACTL security management uplift with IATA SeMS certification",
@@ -124,57 +177,89 @@
       "word_count": 487
     },
     {
-      "slug": "hawaiian-air-cargo-flies-200-animals-to-safety-after-hurricane-3861c646",
-      "title_en": "Hawaiian Air Cargo flies 200 animals to safety after hurricane",
-      "summary_en": "Hawaiian Air Cargo has transported more than 200 animals from Kauaʻi to mainland US cities over the past 40 days, supporting efforts to ease overcrowding at the Kauaʻi Humane Society (KHS) following Hurricane Lowell in September.",
+      "slug": "airfreight-technology-becomes-a-strategic-lever-0cd69812",
+      "title_en": "Airfreight technology becomes a strategic lever",
+      "summary_en": "Technology in airfreight has become a strategic lever, enabling companies to unlock new revenue streams, expand service offerings, and redefine the relationships between shippers, carriers, and consumers. Organisations are increasingly treating platforms as ecosystems, where every interaction can be tracked, analysed, and optimised in real time.",
       "blocks_en": [
         {
           "type": "p",
-          "text": "Hawaiian Air Cargo has transported more than 200 animals from Kauaʻi to mainland US cities over the past 40 days, supporting efforts to ease overcrowding at the Kauaʻi Humane Society (KHS) following Hurricane Lowell in September."
+          "text": "Technology in airfreight has become a strategic lever, enabling companies to unlock new revenue streams, expand service offerings, and redefine the relationships between shippers, carriers, and consumers. Organisations are increasingly treating platforms as ecosystems, where every interaction can be tracked, analysed, and optimised in real time."
         },
         {
           "type": "p",
-          "text": "The animals were flown from Līhu‘e to destinations including Seattle, Portland and San Diego, where they were placed in temporary homes."
+          "text": "“We don’t define ourselves as a simple technology provider to the air cargo industry to automate existing process or accelerate digitization. We define ourselves much beyond that, as a global trade enabler, as a facilitator. So we work closely with our clients to help them grow their revenue, find new sources of revenue, expand the value chain,” Olivier Houri, EVP & CRO, SmartKargo, said."
         },
         {
           "type": "p",
-          "text": "The initiative comes as KHS faces longstanding capacity constraints, with limited shelter space and few mainland partners able to accommodate animals. The hurricane further intensified pressure on the shelter, leaving many animals without homes."
+          "text": "This strategic approach contrasts with companies that focus narrowly on operational automation. By embedding technology into core decision-making, firms can anticipate market trends, reallocate capacity dynamically, and integrate third-party logistics without owning the underlying assets."
         },
         {
           "type": "p",
-          "text": "Working with KHS, Hawaiian Air Cargo has helped relocate animals to partner organisations on the US West Coast and elsewhere, freeing up shelter capacity for pets displaced by the storm."
+          "text": "“Our goal has been to ensure that technology underpins every decision, from pricing to capacity allocation. The integration of real-time data and analytics into every stage allows carriers to operate smarter, not just faster. This approach ensures that technology acts as a facilitator, not just a tool,” he explained."
         },
         {
           "type": "p",
-          "text": "Tanya Ramseth, Director of Development at Kaua‘i Humane Society , said, “ The Alaska Airlines team was nothing short of incredible in the aftermath of Hurricane Lowell. From the people coordinating behind the scenes to the teams making each flight possible, everyone went above and beyond to make a difference. Not only in the lives of the animals who traveled, but for our entire organization and the community we serve. We are deeply grateful for their generosity, commitment, and the care they showed our animals when we needed it most.”"
+          "text": "Capitalising on e-commerce as a growth engine The explosive growth of e-commerce has transformed airfreight volumes, requiring platforms that track and manage shipments at a granular level. This focus on piece-level visibility enables faster fulfilment, better customer experience, and more accurate demand forecasting. Airfreight providers investing early in e-commerce capabilities can capture high-growth segments that outpace traditional cargo."
         },
         {
           "type": "p",
-          "text": "Despite operational disruptions following the hurricane, Hawaiian Air Cargo's Lihu'e team maintained close communication with KHS throughout the animal transfers. The Cargo Call Center and facility teams coordinated complex routing and bookings, handled kennels with care and worked late to secure overnight flights while minimising layovers wherever possible."
+          "text": "“Rightfully when General or the traditional air cargo business is growing at four or five percent every year, e-commerce, part of it, is growing at 20 to 30 percent of a year. So if we want our business because we’re a SaaS driven technology business and we live out of transactions, if we want our business to grow faster, we have to align ourselves and tap with what fast growing in the market. Smart cargo became the platform of reference for carriers who want to really serve on this high growth whether it’s domestic e commerce distribution or increasingly cross border e commerce distribution,” Houri explained."
         },
         {
           "type": "p",
-          "text": "The operation involved close coordination between KHS, the Lihu‘e station, Cargo Call Center and onward stations. Hawaiian Air Cargo said the initiative reflected its teams' commitment to ensuring the animals reached temporary homes and, ultimately, their permanent families."
+          "text": "Platforms that successfully integrate e-commerce into their logistics operations can also support B2C, C2C, and factory-to-consumer flows, leveraging predictive analytics and last-mile partnerships to scale efficiently. This requires technology that is flexible, responsive, and able to integrate with multiple stakeholders across geographies."
         },
         {
           "type": "p",
-          "text": "Relocation efforts are continuing, with half of the animals transported off-island having already been placed in permanent homes."
+          "text": "“The e-commerce boom has pushed carriers to rethink their networks. Those who integrate automated sorting, real-time tracking, and predictive analytics can respond to spikes in demand without massive capital expenditure. Technology must be at the heart of planning, operations, and customer experience to keep pace with the market,” he highlighted."
         },
         {
           "type": "p",
-          "text": "Beyond its work with KHS, Alaska and Hawaiian's air cargo operations provide an essential link to communities across their network, transporting time-sensitive goods such as medicines, household supplies and groceries. In 2025, the combined carrier moved more than 157,000 tonnes of cargo to, from and within Hawai‘i and Alaska."
+          "text": "AI and operational optimisation Artificial intelligence is no longer an experimental tool; it is central to optimising capacity, pricing, and operational workflows in airfreight. Advanced algorithms can forecast demand, dynamically adjust routes, and manage congestion across hubs, enabling operators to do more with the same physical infrastructure. The strategic deployment of AI allows companies to scale rapidly while mitigating risk."
+        },
+        {
+          "type": "p",
+          "text": "“AI allow us to get to a second level of capacity optimization, generating more revenue of existing capacity, doing dynamic pricing, you know, doing a lot of revenue optimization, but also in the same time addressing some of the operations enhancement that you need, because when you are able to multiply by five the size of your operation from a shipment standpoint, your existing infrastructure cannot handle it unless you are acting in a smart way to decongest the hubs to exploit the whole network, and not the traditional busy lanes. And all of this was for us. I mean, in the last two years, AI gave us all the tools in order to tap into all the operational enhancement and revenue optimization capability at a large scale, and that is very exciting,” Houri laid out."
+        },
+        {
+          "type": "p",
+          "text": "When AI is embedded seamlessly into platforms, it enables decision-making without changing the user experience. Operational teams can maintain familiar workflows while benefiting from AI-driven recommendations, improved throughput, and predictive insights, turning technology into an invisible productivity multiplier."
+        },
+        {
+          "type": "p",
+          "text": "“The challenge is not building AI, but embedding it into daily operations. When staff interact with interfaces that remain familiar, but the system continuously optimises behind the scenes, adoption is smooth and outcomes are maximised. AI then becomes a tool that supports decisions rather than a feature that requires constant attention,” he outlined."
+        },
+        {
+          "type": "p",
+          "text": "Emerging markets and global strategies High-growth regions such as India, Africa, and Southeast Asia are becoming strategic centres for airfreight expansion. Young populations, digital literacy, and growing consumer markets create opportunities for technology-driven logistics to scale efficiently. Companies investing in these regions can combine talent, infrastructure, and analytics to leapfrog traditional operational limitations in mature markets."
+        },
+        {
+          "type": "p",
+          "text": "“Between India and indigo… the growth of this market is being kind of contained, put on a rail. But when you look at high potential, India is becoming really a center of gravity, not only for the Indian continent, but for India and Southeast Asia. This is where people are seeing the future hubs of transportation between India and the Middle East,” Houri stated."
+        },
+        {
+          "type": "p",
+          "text": "Emerging markets also offer a testing ground for new operational models, allowing firms to refine AI, automation, and logistics strategies that can later scale globally. Success in these regions depends on adapting technology to local ecosystems while maintaining global operational standards."
+        },
+        {
+          "type": "p",
+          "text": "“Emerging markets are not just about volume; they are opportunities to test new logistics models, apply AI-driven efficiencies, and create scalable systems that can eventually inform global operations."
+        },
+        {
+          "type": "p",
+          "text": "Companies that invest in infrastructure, talent, and analytics in these regions can position themselves for both local growth and global advantage. The key is combining innovation with execution to capture new revenue streams while supporting rapid market evolution,” he concluded."
         }
       ],
-      "category": "capacity",
-      "published": "2026-12-16T18:30:37+08:00",
-      "source": "STAT Trade Times",
-      "source_url": "https://www.stattimes.com/air-cargo/hawaiian-air-cargo-flies-200-animals-to-safety-after-hurricane-12915002",
-      "reading_minutes": 3,
-      "cover_image": "/assets/news/hawaiian-air-cargo-flies-200-animals-to-safety-after-hurricane-3861c646-0.webp",
-      "region": "china",
+      "category": "rates",
+      "published": "2026-12-17T23:00:27+08:00",
+      "source": "Air Cargo Week",
+      "source_url": "https://aircargoweek.com/airfreight-technology-strategic-lever-automation",
+      "reading_minutes": 4,
+      "cover_image": "/assets/about/route_deck.webp",
+      "region": "global",
       "translation": "untranslated",
       "zh_translated": false,
-      "word_count": 370
+      "word_count": 965
     },
     {
       "slug": "airfreight-growth-faces-a-tougher-economic-environment-871035b4",
@@ -640,6 +725,43 @@
       "word_count": 915
     },
     {
+      "slug": "atlas-air-to-operate-two-more-747-400-freighters-for-nippon-carg-2f1fa991",
+      "title_en": "Atlas Air to operate two more 747-400 freighters for Nippon Cargo",
+      "summary_en": "Atlas Air Worldwide and Nippon Cargo Airlines NCA have extended their crew maintenance and insurance CMI services agreement with the addition of two Boeing 747-400 freighters The agreement will increase the number of aircraft Atlas operates for NCA to seven supporting the Japanese airline's planned international…",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Atlas Air Worldwide and Nippon Cargo Airlines (NCA) have extended their crew, maintenance and insurance (CMI) services agreement with the addition of two Boeing 747-400 freighters. The agreement will increase the number of aircraft Atlas operates for NCA to seven, supporting the Japanese airline's planned international cargo network expansion from 2027."
+        },
+        {
+          "type": "p",
+          "text": "The agreement builds on a decade-long partnership between the two companies, combining Atlas Air's global operating capabilities and widebody freighter expertise with NCA's international cargo network. Both companies said the expansion reflects their continued focus on providing safe, reliable and flexible air cargo services."
+        },
+        {
+          "type": "p",
+          "text": "Michael Steen, Chief Executive Officer of Atlas Air Worldwide, said the company was pleased to support NCA's planned network expansion with the two additional freighters. He said the partnership had developed into a close working relationship over the past decade and would help meet growing customer demand on the trade lanes served by NCA."
+        },
+        {
+          "type": "p",
+          "text": "Hiroyuki Homma, President and Chief Executive Officer of Nippon Cargo Airlines, said the continued partnership with Atlas was an important part of the airline's strategy to strengthen its international cargo network. He added that the two additional freighters and planned increase in weekly flights would improve its ability to respond to customer demand and provide reliable air cargo services."
+        },
+        {
+          "type": "p",
+          "text": "The partnership began in 2016 with one Boeing 747-400 freighter and has expanded over the past decade. The two companies operate on key trade lanes between Asia and North America, including services through NCA's hub at Narita International Airport."
+        }
+      ],
+      "category": "capacity",
+      "published": "2026-12-17T22:40:27+08:00",
+      "source": "STAT Trade Times",
+      "source_url": "https://www.stattimes.com/air-cargo/atlas-air-to-operate-two-more-747-400-freighters-for-nippon-cargo-12919273",
+      "reading_minutes": 3,
+      "cover_image": "/assets/news/atlas-air-to-operate-two-more-747-400-freighters-for-nippon-carg-2f1fa991-0.webp",
+      "region": "asia-global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 247
+    },
+    {
       "slug": "air-cargo-s-resilience-and-fragility-tiaca-chair-roos-bakker-s-2-6774a8ae",
       "title_en": "Air cargo’s resilience and fragility: TIACA Chair Roos Bakker’s 2026 reflection",
       "summary_en": "The air cargo sector’s success is defined by its ability to demonstrate market agility, resilience and operational collaboration. 2026 has been a year of challenges but from this perspective a year of success in navigating these and keeping global trade flowing.",
@@ -727,160 +849,6 @@
       "translation": "untranslated",
       "zh_translated": false,
       "word_count": 780
-    },
-    {
-      "slug": "advanced-therapies-raise-the-stakes-for-pharmaceutical-airfreigh-8327acdd",
-      "title_en": "Advanced therapies raise the stakes for pharmaceutical airfreight",
-      "summary_en": "Tariff changes, geopolitical developments and extreme weather can alter pharmaceutical shipment volumes at short notice, leaving logistics providers with limited time to position equipment and secure capacity.",
-      "blocks_en": [
-        {
-          "type": "p",
-          "text": "Shorter treatment windows, specialised temperature requirements and growing demand for shipment visibility are changing the services expected of pharmaceutical logistics providers."
-        },
-        {
-          "type": "p",
-          "text": "Tariff changes, geopolitical developments and extreme weather can alter pharmaceutical shipment volumes at short notice, leaving logistics providers with limited time to position equipment and secure capacity."
-        },
-        {
-          "type": "p",
-          "text": "Forecasting, scenario planning and early warnings from shipment data are among the more immediate applications for artificial intelligence. Temperature, location and thermal-capacity trends could identify developing problems before they become excursions, while lane analysis can help determine the appropriate level of protection."
-        },
-        {
-          "type": "p",
-          "text": "The company monitors equipment availability across its network, including units undergoing repair, inspection or returning from lease. Customer volumes are compared with forecasts to identify where assets need repositioning, supported by contingency plans for different operating scenarios."
-        },
-        {
-          "type": "p",
-          "text": "“Resilience has moved from a planning exercise to an operating requirement. Customers rarely come to us with weeks of runway. By the time a shipment reaches transportation, every upstream delay has already used up the buffer,” Marie Weissmann-Nolting, Vice President of Service Operations at CSafe, outlined. “The most practical gains are in decision speed and foresight, not full automation,” Weissmann-Nolting stated"
-        },
-        {
-          "type": "p",
-          "text": "The accuracy of these applications depends on information being available across organisational boundaries. Manufacturers, forwarders, airlines, handlers and packaging providers often operate separate systems, with visibility deteriorating at handovers."
-        },
-        {
-          "type": "p",
-          "text": "“Shipment events need common definitions and timestamps, especially at the handover points. Platforms need to be open, with APIs and logger-agnostic data ingestion, so no one is locked into a single device or portal,” she added, citing CSafe Connect, which supports data integration through real-time APIs, ERP integration and compatibility with third-party loggers."
-        },
-        {
-          "type": "p",
-          "text": "Transport solutions follow the therapy Refrigerated and controlled room temperature medicines now sit alongside frozen and ultra-low-temperature products in pharmaceutical airfreight. Advanced therapies also introduce more specialised handling and safety requirements, making it necessary to assess the product and transportation route together."
-        },
-        {
-          "type": "p",
-          "text": "“The practical answer is to design the shipping solution around the therapy and the routes together,” Matt Tomkinson, Director of Technical Solutions at CSafe, explained, identifying Failure Mode, Effects and Criticality Analysis (FMECA) as one element of the technical assessment, alongside operational process definition, lane risk analysis, testing, tracking and data logging."
-        },
-        {
-          "type": "p",
-          "text": "Starting this work before commercial launch allows manufacturers to establish procedures and test equipment before regular shipments begin."
-        },
-        {
-          "type": "p",
-          "text": "“The earlier that work starts, and the more information understood before commercial launch, the easier it is to move from one-off shipments to a repeatable, compliant process,” he continued."
-        },
-        {
-          "type": "p",
-          "text": "The economics of protecting shipments For patient-specific therapies, a failed delivery can have consequences extending beyond the replacement value of the medicine. Treatment may need to be rescheduled, additional clinical resources deployed and manufacturing repeated."
-        },
-        {
-          "type": "p",
-          "text": "“When a single patient’s therapy carries enormous clinical and financial value, manufacturers will invest in qualified equipment, real-time visibility, and a control tower team that can intervene,” Tomkinson said."
-        },
-        {
-          "type": "p",
-          "text": "The calculation increasingly includes the cost of investigations, replacement product and the clinical consequences of missing a treatment window. Reusable shipping systems can also improve the economics of recurring movements through predictable performance and lower costs per shipment over time."
-        },
-        {
-          "type": "p",
-          "text": "Additionally, tarmac operations, warehouses, trucks and storage facilities used by forwarders, airlines and customs all present potential temperature risks. Even established corridors can include transfers where cargo waits outside a controlled environment."
-        },
-        {
-          "type": "p",
-          "text": "“Execution matters as much as hardware. Packing, conditioning, logger setup, and staff training can undo even a well-qualified system,” Tomkinson laid out, adding how the protection selected must therefore reflect actual lane conditions, including delays and temperature extremes."
-        },
-        {
-          "type": "p",
-          "text": "Corridors depend on equipment and partnerships More corridor programmes and closer airline partnerships are expected in the industry as manufacturers seek predictable capacity and carriers look to develop pharmaceutical volumes. However, reliability depends on contingency arrangements as much as routine performance."
-        },
-        {
-          "type": "p",
-          "text": "“Corridors work well when conditions hold. The test is what happens when they don’t,” Weissmann-Nolting cautioned."
-        },
-        {
-          "type": "p",
-          "text": "Equipment with independent temperature control can reduce reliance on the conditions of a particular aircraft or handling environment. Its effectiveness still depends on availability at the right locations and airline partners willing to develop their pharmaceutical capabilities."
-        },
-        {
-          "type": "p",
-          "text": "“We choose carrier partners for fit and growth potential, not lowest cost, and we ask where they want to build capability, not just where they’re strong today,” she added."
-        },
-        {
-          "type": "p",
-          "text": "Regional networks and market access Limited flight frequency, inadequate cold storage, shortages of trained handlers and unpredictable customs procedures complicate deliveries into underserved markets. Planning must account for the entire journey, including the availability of local partners and onward distribution."
-        },
-        {
-          "type": "p",
-          "text": "“For us, that means active and passive solutions matched to the lane, real-time monitoring so help can be mobilised, and local partners who know the market,” Weissmann-Nolting stated, predicting investment in regional gateways and temperature-controlled facilities as pharmaceutical volumes grow."
-        },
-        {
-          "type": "p",
-          "text": "Qualification across markets GDP guidelines, IATA’s Temperature Control Regulations and national requirements provide the basis for pharmaceutical transport compliance, but their interpretation can differ between markets, products and transport modes. Advanced therapies and emerging technologies add further technical considerations."
-        },
-        {
-          "type": "p",
-          "text": "CSafe supports design, operational and performance qualification across its equipment portfolio. Its digital platform also provides shipment reporting, monitoring and alerts."
-        },
-        {
-          "type": "p",
-          "text": "“Practical consistency comes down to strong qualification evidence, documented procedures and trained people at every touchpoint, across every partner in the chain,” Weissmann-Nolting concluded."
-        }
-      ],
-      "category": "rates",
-      "published": "2026-12-17T18:32:53+08:00",
-      "source": "Air Cargo Week",
-      "source_url": "https://aircargoweek.com/advanced-therapies-stakes-pharmaceutical-airfreight",
-      "reading_minutes": 4,
-      "cover_image": "/assets/about/route_deck.webp",
-      "region": "global",
-      "translation": "untranslated",
-      "zh_translated": false,
-      "word_count": 872
-    },
-    {
-      "slug": "atlas-air-to-operate-two-more-747-400-freighters-for-nippon-carg-2f1fa991",
-      "title_en": "Atlas Air to operate two more 747-400 freighters for Nippon Cargo",
-      "summary_en": "Atlas Air Worldwide and Nippon Cargo Airlines NCA have extended their crew maintenance and insurance CMI services agreement with the addition of two Boeing 747-400 freighters The agreement will increase the number of aircraft Atlas operates for NCA to seven supporting the Japanese airline's planned international…",
-      "blocks_en": [
-        {
-          "type": "p",
-          "text": "Atlas Air Worldwide and Nippon Cargo Airlines (NCA) have extended their crew, maintenance and insurance (CMI) services agreement with the addition of two Boeing 747-400 freighters. The agreement will increase the number of aircraft Atlas operates for NCA to seven, supporting the Japanese airline's planned international cargo network expansion from 2027."
-        },
-        {
-          "type": "p",
-          "text": "The agreement builds on a decade-long partnership between the two companies, combining Atlas Air's global operating capabilities and widebody freighter expertise with NCA's international cargo network. Both companies said the expansion reflects their continued focus on providing safe, reliable and flexible air cargo services."
-        },
-        {
-          "type": "p",
-          "text": "Michael Steen, Chief Executive Officer of Atlas Air Worldwide, said the company was pleased to support NCA's planned network expansion with the two additional freighters. He said the partnership had developed into a close working relationship over the past decade and would help meet growing customer demand on the trade lanes served by NCA."
-        },
-        {
-          "type": "p",
-          "text": "Hiroyuki Homma, President and Chief Executive Officer of Nippon Cargo Airlines, said the continued partnership with Atlas was an important part of the airline's strategy to strengthen its international cargo network. He added that the two additional freighters and planned increase in weekly flights would improve its ability to respond to customer demand and provide reliable air cargo services."
-        },
-        {
-          "type": "p",
-          "text": "The partnership began in 2016 with one Boeing 747-400 freighter and has expanded over the past decade. The two companies operate on key trade lanes between Asia and North America, including services through NCA's hub at Narita International Airport."
-        }
-      ],
-      "category": "capacity",
-      "published": "2026-12-17T22:40:27+08:00",
-      "source": "STAT Trade Times",
-      "source_url": "https://www.stattimes.com/air-cargo/atlas-air-to-operate-two-more-747-400-freighters-for-nippon-cargo-12919273",
-      "reading_minutes": 3,
-      "cover_image": "/assets/news/atlas-air-to-operate-two-more-747-400-freighters-for-nippon-carg-2f1fa991-0.webp",
-      "region": "asia-global",
-      "translation": "untranslated",
-      "zh_translated": false,
-      "word_count": 247
     },
     {
       "slug": "ups-orders-boeing-777-freighter-aircraft-for-first-time-9b5c9e03",
