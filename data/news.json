@@ -1,20 +1,19 @@
 {
-  "fetched_at": "2026-12-18T21:07:57+08:00",
-  "content_hash": "438f6ff8799ce702",
+  "fetched_at": "2026-12-19T09:14:32+08:00",
+  "content_hash": "cb0e8e3e05afb1b7",
   "generator": "onestepwebsite/scripts/fetch-news.py",
   "criteria": "Direct public feeds/original pages; air-freight relevance; >=120 English words and >=3 valid paragraphs; no paywall bypass",
   "window_days": 14,
-  "count": 15,
+  "count": 14,
   "stats": {
     "raw_recent_entries": 160,
-    "candidates_checked": 35,
-    "kept": 15,
+    "candidates_checked": 31,
+    "kept": 14,
     "skipped": {
-      "not_air_cargo_title": 75,
-      "not_relevant_or_noise": 12,
-      "too_short_words": 1,
+      "not_air_cargo_title": 82,
+      "not_relevant_or_noise": 11,
       "promotional_title": 1,
-      "near_duplicate_event": 6
+      "near_duplicate_event": 5
     },
     "sources": {
       "Air Cargo Week": {
@@ -25,7 +24,7 @@
       "FreightWaves": {
         "feed": "ok",
         "recent_entries": 50,
-        "kept": 3
+        "kept": 2
       },
       "WorldACD": {
         "feed": "ok",
@@ -59,7 +58,7 @@
       }
     },
     "local_real_covers": 7,
-    "fallback_covers": 8,
+    "fallback_covers": 7,
     "image_download_failures": 14,
     "target_note": "8-15 preferred; quality threshold takes precedence over count"
   },
@@ -123,103 +122,6 @@
       "translation": "untranslated",
       "zh_translated": false,
       "word_count": 487
-    },
-    {
-      "slug": "fedex-atlas-air-to-help-vietnam-airlines-develop-air-cargo-busin-12d1c8f6",
-      "title_en": "FedEx, Atlas Air to help Vietnam Airlines develop air cargo business",
-      "summary_en": "FedEx and Atlas Air are actively seeking to expand air cargo business in Vietnam, a fast-growing economy and exporter in Southeast Asia, including through the establishment of framework discussion agreements with Vietnam Airlines that could lead to freighter contracts and other logistics collaboration.",
-      "blocks_en": [
-        {
-          "type": "p",
-          "text": "FedEx and Atlas Air are actively seeking to expand air cargo business in Vietnam, a fast-growing economy and exporter in Southeast Asia, including through the establishment of framework discussion agreements with Vietnam Airlines that could lead to freighter contracts and other logistics collaboration."
-        },
-        {
-          "type": "p",
-          "text": "Both companies this week signed memoranda of understanding with Vietnam Airlines in Miami in which they agreed to explore opportunities to collaborate on advancing air cargo logistics infrastructure and services in Vietnam."
-        },
-        {
-          "type": "p",
-          "text": "The announcements coincided with the signing of a trade agreement between the United States and Vietnam on Monday at the G20 Summit in Miami. The deal includes an end to nearly all tariffs on American goods and the previously announced purchase of 20 Boeing 777 passenger jets by another Vietnamese airline."
-        },
-        {
-          "type": "p",
-          "text": "Potential areas of collaboration between FedEx ( NYSE: FDX ) and Vietnam Airlines include the development of express cargo terminals in Vietnam. Atlas Air said discussions will focus on how it can support Vietnam Airline’s global growth, including through aircraft leasing and freighter-as-a-service agreements, expertise on how to develop a freighter fleet and network, and offering cargo capacity on Atlas Air-operated flights."
-        },
-        {
-          "type": "p",
-          "text": "Vietnam is an important market for FedEx and Atlas Air."
-        },
-        {
-          "type": "p",
-          "text": "In an application to the U.S. Department of Transportation last week seeking more flying rights between Hong Kong and the Philippines, FedEx also indicated that it intends to operate four freighter aircraft on that route with an intermediate stop in Ho Chi Minh City, the largest city in Vietnam to support growing freight volumes and improve network efficiency."
-        },
-        {
-          "type": "p",
-          "text": "FedEx is the largest all-cargo carrier in the world and Atlas Air is the largest operator of Boeing 747 cargo jets, with a total fleet in excess of 100 aircraft."
-        },
-        {
-          "type": "p",
-          "text": "Last month, Atlas Air CEO Michael Steen met in Hanoi with senior leaders from Vietnam’s government and aviation sector to discuss strengthening aviation and logistics cooperation to support Vietnam’s goal of becoming a leading regional logistics hub. New York-based Atlas Air is one of the largest freight operators in the country."
-        },
-        {
-          "type": "p",
-          "text": "Vietnam doesn’t have a domestic all-cargo airline. One possibility that could arise from future discussions is for Vietnam Airlines to use its domestic passenger fleet to feed shipments from around the country to FedEx and Atlas Air for onward transportation to export markets."
-        },
-        {
-          "type": "p",
-          "text": "Vietnam’s national flag carrier operates more than 100 passenger aircraft, including Boeing 787 Dreamliners and Airbus A350s, connecting 22 domestic and 43 international destinations across 23 countries."
-        },
-        {
-          "type": "h2",
-          "text": "Trade growth and logistics needs in Vietnam"
-        },
-        {
-          "type": "p",
-          "text": "Vietnam has become a major U.S. trading partner over the past decade, with imports of Vietnamese goods growing by a factor of five to $194 billion in 2025. The U.S. trade deficit with Vietnam reached $178 billion last year and widened to $225 billion for the first 10 months of this year, according to U.S. Census Bureau figures."
-        },
-        {
-          "type": "p",
-          "text": "Vietnamese President To Lam at the G20 said he wants his country to be a home for U.S. business investment."
-        },
-        {
-          "type": "p",
-          "text": "Officials also are looking for outside help to address high logistics costs, which stand at an estimated 16% to 17% of GDP, nearly twice that of Singapore (8.5%) and above the global average of 11.6%. By comparison, U.S. business costs for logistics services last year were 7.8%, down from 8.7% in 2024, according to the Council of Supply Chain Management Professionals. Economists say countries with more efficient logistics systems are more competitive."
-        },
-        {
-          "type": "p",
-          "text": "Vietnam has emerged as a manufacturing export alternative to China and a large e-commerce market in recent years. In response, the country has expanded its freight transportation infrastructure, but transport hubs are not well connected to each other and other modes. Experts say the country needs more integrated planning, investment, operations and data sharing between localities, transport providers and manufacturers to make logistics more efficient."
-        },
-        {
-          "type": "p",
-          "text": "Vietnam’s government last October issued a long-term national logistics development strategy with the goal of expanding its logistics services sector by 12% to 15% annually over the next decade, cutting logistics costs to between 12% and 15% of GDP, and building five to 10 international logistics hubs. Vietnam plans to upgrade multimodal transport networks, modernize logistics hubs in key economic zones, and expand free trade zones. Infrastructure priorities include roads, railways, inland waterways, airports, seaports, container depots, e-commerce handling centers, smart warehouses, and agricultural logistics hubs."
-        },
-        {
-          "type": "p",
-          "text": "The strategy also calls for policies to encourage investment from multinational manufacturers and logistics providers."
-        },
-        {
-          "type": "p",
-          "text": "The potential FedEx and Atlas Air collaboration with Vietnam Airlines could help ease logistics bottlenecks, support growing trade volumes and strengthen Vietnam’s position as a regional manufacturing and export hub, the companies said."
-        },
-        {
-          "type": "p",
-          "text": "“This Memorandum of Understanding with FedEx marks an important step in our cargo development strategy. By leveraging our complementary strengths, expertise and networks, we aim to enhance operational capabilities, build an integrated and internationally connected air cargo and logistics ecosystem, unlock greater market potential and support Vietnam’s emergence as a major regional aviation and logistics hub,” said Nguyen The Bao, executive vice president of Vietnam Airlines, in a news release."
-        },
-        {
-          "type": "p",
-          "text": "Last summer, FedEx and China Southern Airlines announced plans to explore cargo cooperation."
-        }
-      ],
-      "category": "rates",
-      "published": "2026-12-16T23:25:22+08:00",
-      "source": "FreightWaves",
-      "source_url": "https://www.freightwaves.com/news/fedex-atlas-air-to-help-vietnam-airlines-develop-air-cargo-business",
-      "reading_minutes": 4,
-      "cover_image": "/assets/about/route_deck.webp",
-      "region": "asia-global",
-      "translation": "untranslated",
-      "zh_translated": false,
-      "word_count": 847
     },
     {
       "slug": "hawaiian-air-cargo-flies-200-animals-to-safety-after-hurricane-3861c646",
@@ -1160,47 +1062,6 @@
       "word_count": 521
     },
     {
-      "slug": "efw-secures-easa-approval-for-additional-a321-freighter-fuel-tan-8899317f",
-      "title_en": "EFW secures EASA approval for additional A321 freighter fuel tanks",
-      "summary_en": "EFW (Elbe Flugzeugwerke) has received approval from the European Union Aviation Safety Agency (EASA) to install up to two additional fuel tanks on Airbus A321 freighter aircraft, increasing the range of its A321 passenger-to-freighter (P2F) aircraft by more than 25%.",
-      "blocks_en": [
-        {
-          "type": "p",
-          "text": "EFW (Elbe Flugzeugwerke) has received approval from the European Union Aviation Safety Agency (EASA) to install up to two additional fuel tanks on Airbus A321 freighter aircraft, increasing the range of its A321 passenger-to-freighter (P2F) aircraft by more than 25%."
-        },
-        {
-          "type": "p",
-          "text": "The Additional Centre Tanks (ACTs) provide extra fuel capacity, allowing operators to extend the aircraft's range by more than 1,000 kilometres, or approximately 600 nautical miles, depending on the operational profile."
-        },
-        {
-          "type": "p",
-          "text": "Jan Zoeppel, Head of Freighter Conversion Programmes and Services at EFW, said the approval followed two years of analysis, verification and certification work. He added that the solution addresses a specific customer requirement and makes the A321P2F more suitable for different operational needs."
-        },
-        {
-          "type": "p",
-          "text": "The ACT approval is part of a series of developments through which EFW aims to improve the A321 freighter and increase its attractiveness to customers."
-        },
-        {
-          "type": "p",
-          "text": "For operators, the additional tanks offer greater operational flexibility and allow longer flights. However, the extra fuel capacity also reduces the payload available for cargo. Flight planning therefore involves balancing fuel, payload and range."
-        },
-        {
-          "type": "p",
-          "text": "EFW has included these considerations in the aircraft's Weight & Balance Manual (WBM). The modification has been approved under EASA Supplemental Type Certificate (STC) 10071994."
-        }
-      ],
-      "category": "capacity",
-      "published": "2026-12-16T22:00:27+08:00",
-      "source": "STAT Trade Times",
-      "source_url": "https://www.stattimes.com/air-cargo/efw-secures-easa-approval-for-additional-a321-freighter-fuel-tanks-12915988",
-      "reading_minutes": 3,
-      "cover_image": "/assets/news/efw-secures-easa-approval-for-additional-a321-freighter-fuel-tan-8899317f-0.webp",
-      "region": "global",
-      "translation": "untranslated",
-      "zh_translated": false,
-      "word_count": 198
-    },
-    {
       "slug": "airbus-adds-second-a350f-to-flight-test-campaign-44953a24",
       "title_en": "Airbus adds second A350F to flight-test campaign",
       "summary_en": "Airbus has expanded the A350F flight-test campaign with the first flight of its second test aircraft, MSN701, which will join MSN700 in supporting the freighter's certification programme.",
@@ -1260,6 +1121,47 @@
       "translation": "untranslated",
       "zh_translated": false,
       "word_count": 546
+    },
+    {
+      "slug": "efw-secures-easa-approval-for-additional-a321-freighter-fuel-tan-8899317f",
+      "title_en": "EFW secures EASA approval for additional A321 freighter fuel tanks",
+      "summary_en": "EFW (Elbe Flugzeugwerke) has received approval from the European Union Aviation Safety Agency (EASA) to install up to two additional fuel tanks on Airbus A321 freighter aircraft, increasing the range of its A321 passenger-to-freighter (P2F) aircraft by more than 25%.",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "EFW (Elbe Flugzeugwerke) has received approval from the European Union Aviation Safety Agency (EASA) to install up to two additional fuel tanks on Airbus A321 freighter aircraft, increasing the range of its A321 passenger-to-freighter (P2F) aircraft by more than 25%."
+        },
+        {
+          "type": "p",
+          "text": "The Additional Centre Tanks (ACTs) provide extra fuel capacity, allowing operators to extend the aircraft's range by more than 1,000 kilometres, or approximately 600 nautical miles, depending on the operational profile."
+        },
+        {
+          "type": "p",
+          "text": "Jan Zoeppel, Head of Freighter Conversion Programmes and Services at EFW, said the approval followed two years of analysis, verification and certification work. He added that the solution addresses a specific customer requirement and makes the A321P2F more suitable for different operational needs."
+        },
+        {
+          "type": "p",
+          "text": "The ACT approval is part of a series of developments through which EFW aims to improve the A321 freighter and increase its attractiveness to customers."
+        },
+        {
+          "type": "p",
+          "text": "For operators, the additional tanks offer greater operational flexibility and allow longer flights. However, the extra fuel capacity also reduces the payload available for cargo. Flight planning therefore involves balancing fuel, payload and range."
+        },
+        {
+          "type": "p",
+          "text": "EFW has included these considerations in the aircraft's Weight & Balance Manual (WBM). The modification has been approved under EASA Supplemental Type Certificate (STC) 10071994."
+        }
+      ],
+      "category": "capacity",
+      "published": "2026-12-16T22:00:27+08:00",
+      "source": "STAT Trade Times",
+      "source_url": "https://www.stattimes.com/air-cargo/efw-secures-easa-approval-for-additional-a321-freighter-fuel-tanks-12915988",
+      "reading_minutes": 3,
+      "cover_image": "/assets/news/efw-secures-easa-approval-for-additional-a321-freighter-fuel-tan-8899317f-0.webp",
+      "region": "global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 198
     },
     {
       "slug": "cargo-iq-launches-new-smart-data-platform-to-benchmark-air-cargo-2e6aa72f",
