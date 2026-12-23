@@ -1,0 +1,11 @@
+{
+  "fetched_at": null,
+  "content_hash": "",
+  "count": 0,
+  "stats": {
+    "kept": 0,
+    "note": "Legacy Google News items removed; full-text articles will be populated by scripts/fetch-news.py."
+  },
+  "errors": [],
+  "articles": []
+}

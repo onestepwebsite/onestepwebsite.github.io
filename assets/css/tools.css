@@ -1,0 +1,262 @@
+/* 三个静态空运工具页的共享基础样式与 v3 站点外壳补充。 */
+:root {
+  --navy-900: #071a33;
+  --navy-800: #0a2f5c;
+  --navy-700: #075985;
+  --navy-600: #0369a1;
+  --sky-50: #ecf5fd;
+  --sky-100: #e0f2fe;
+  --sky-200: #bae6fd;
+  --sky-300: #7dd3fc;
+  --sky-400: #38bdf8;
+  --sky-500: #0284c7;
+  --ink-900: #102a43;
+  --ink-800: #243b53;
+  --ink-700: #334e68;
+  --ink-600: #4a6580;
+  --ink-500: #627d98;
+  --ink-400: #829ab1;
+  --ink-300: #bcccdc;
+  --line: #cfe2f5;
+  --line-soft: #e8f1f9;
+  --bg: #f5f9fd;
+  --bg-alt: #ecf5fd;
+  --card: #fff;
+  --success: #15803d;
+  --danger: #b42318;
+  --warning: #b45309;
+  --accent: #0284c7;
+  --accent-soft: #fff7ed;
+  --header-h: 72px;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --shadow-sm: 0 2px 10px rgba(7, 26, 51, 0.06);
+  --shadow-md: 0 10px 30px -18px rgba(7, 26, 51, 0.35);
+  --t-fast: 0.16s;
+  --t-base: 0.24s;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100vh;
+  max-width: 100vw;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+  background: var(--bg);
+  background-image:
+    radial-gradient(1000px 460px at 88% -8%, rgba(56, 189, 248, 0.1), transparent 62%),
+    radial-gradient(820px 420px at 6% 8%, rgba(2, 132, 199, 0.055), transparent 62%);
+  color: var(--ink-600);
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.modal-open { padding-bottom: 0; }
+main.tool-wrap { flex: 1 0 auto; }
+h1, h2, h3, h4, h5 { margin: 0; color: var(--ink-900); line-height: 1.3; }
+p { margin: 0; }
+button, input, select, textarea { font: inherit; }
+button, a, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+a { color: var(--navy-600); text-decoration: none; transition: color 160ms ease; }
+a:hover { color: var(--sky-500); }
+svg { display: block; }
+img { max-width: 100%; }
+
+:focus-visible {
+  outline: 3px solid var(--sky-400);
+  outline-offset: 3px;
+}
+
+::selection { background: #bae6fd; color: #071a33; }
+
+/* 顶栏：品牌保持单行，实时运价只保留一个主入口。 */
+.os-logo-copy { display: block; }
+.os-logo-copy strong {
+  display: block;
+  color: #071a33;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.025em;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.os-logo-copy small { display: none; }
+
+.os-nav .nav-links > a.os-live-rates {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 38px;
+  padding-inline: 12px !important;
+  border: 1px solid rgba(245, 158, 11, 0.34) !important;
+  border-radius: 999px !important;
+  background: linear-gradient(110deg, #071a33, #075985 62%, #0284c7) !important;
+  color: #fff !important;
+  box-shadow: 0 4px 14px -8px rgba(2, 132, 199, 0.8);
+}
+.os-nav .nav-links > a.os-live-rates:hover,
+.os-nav .nav-links > a.os-live-rates.active,
+.os-nav .nav-links > a.os-live-rates[aria-current="page"] {
+  background: linear-gradient(110deg, #0a2f5c, #0369a1 62%, #0284c7) !important;
+  color: #fff !important;
+}
+.os-live-rates .os-live-dot {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  border-radius: 50%;
+  background: #4ade80;
+  box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.55);
+  animation: os-live-pulse 2.2s ease-out infinite;
+}
+.os-live-rates .os-live-badge {
+  padding: 1px 5px;
+  border: 1px solid rgba(251, 191, 36, 0.4);
+  border-radius: 5px;
+  background: rgba(245, 158, 11, 0.14);
+  color: #fcd34d;
+  font-size: 8.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 1.45;
+}
+.os-nav .os-live-rates::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -80%;
+  bottom: -80%;
+  left: -45%;
+  width: 32%;
+  background: linear-gradient(90deg, transparent, rgba(125, 211, 252, 0.38), transparent);
+  transform: skewX(-18deg);
+  animation: os-rates-shine 4s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes os-live-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.5); }
+  70%, 100% { box-shadow: 0 0 0 7px rgba(74, 222, 128, 0); }
+}
+@keyframes os-rates-shine {
+  0%, 58% { transform: translateX(0) skewX(-18deg); opacity: 0; }
+  66% { opacity: 1; }
+  88%, 100% { transform: translateX(430%) skewX(-18deg); opacity: 0; }
+}
+
+/* 页脚 HQ 与紧凑 WhatsApp。 */
+.os-footer-hq {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  margin-top: 8px;
+  color: #94a3b8;
+  font-size: 12px;
+}
+.os-footer-hq a { color: #bae6fd; }
+.os-footer-hq a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.os-footer-whatsapp-line { margin-top: 8px !important; }
+.os-tool-footer .os-footer-contact-lines a.os-footer-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 28px;
+  padding: 2px 9px;
+  border: 1px solid rgba(74, 222, 128, 0.28);
+  border-radius: 999px;
+  background: rgba(22, 163, 74, 0.1);
+  color: #86efac;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.os-tool-footer .os-footer-contact-lines a.os-footer-whatsapp:hover {
+  border-color: #4ade80;
+  background: rgba(22, 163, 74, 0.2);
+  color: #dcfce7;
+  text-decoration: none;
+}
+
+/* 弹窗复制反馈与按钮共用同一套点击外观。 */
+.cta-row button {
+  display: inline-block;
+  border: 0;
+  border-radius: 9px;
+  padding: 11px 20px;
+  background: var(--navy-800);
+  color: #fff;
+  font: inherit;
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.5;
+  cursor: pointer;
+  transition: background 160ms ease, transform 120ms ease, border-color 160ms ease;
+}
+.cta-row button:hover { background: var(--navy-900); transform: translateY(-1px); }
+.cta-row button.ghost {
+  border: 1px solid var(--navy-700);
+  background: #fff;
+  color: var(--navy-800);
+}
+.cta-row button.ghost:hover { background: var(--sky-50); }
+.cta-copy-status {
+  flex: 1 1 100%;
+  min-height: 0;
+  color: var(--success);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.cta-copy-status:empty { display: none; }
+.cta-copy-status.is-error { color: var(--danger); }
+
+/* 明细折叠：隐藏后面板内控件不参与 Tab 顺序。 */
+#detail-section:not(.open) { visibility: hidden; }
+#detail-section.open { visibility: visible; }
+.detail-toggle[aria-expanded="true"] { color: var(--navy-800); }
+
+@media (max-width: 1023px) {
+  .os-nav .nav-links > a.os-live-rates {
+    width: auto;
+    align-self: flex-start;
+    min-height: 40px;
+    margin: 2px 0;
+    padding-inline: 14px !important;
+    color: #fff !important;
+  }
+  .os-nav .nav-links > a.os-live-rates .os-live-badge { color: #fcd34d; }
+}
+
+@media (max-width: 900px) {
+  :root { --header-h: 64px; }
+}
+
+@media (max-width: 680px) {
+  main.tool-wrap { padding-bottom: 36px; }
+  .cta-row button { white-space: nowrap; font-size: 14px; padding: 10px 16px; }
+  .cta-copy-status { flex-basis: 100%; white-space: normal; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .os-live-rates::after { display: none; }
+}

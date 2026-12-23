@@ -1,0 +1,24 @@
+# 旧云指 SaaS 站点 URL 301 权重无损映射
+/Content/303251.html /about/ 301
+/Content/303252.html /air-freight/ 301
+/Content/303253.html /contact/ 301
+/Content/1448643.html /rates/ 301
+/News /news/ 301
+/NewsDetail/* /news/ 301
+/about /about/ 301
+/lab/* / 301
+/preview-b / 301
+/preview-b/* / 301
+/zh/preview-b /zh/ 301
+/zh/preview-b/* /zh/ 301
+/news/sats-appointed-as-cargo-terminal-operator-at-macau-international-a5231c33/ /news/sats-appointed-as-cargo-terminal-operator-at-macau-international/ 301
+/zh/news/sats-appointed-as-cargo-terminal-operator-at-macau-international-a5231c33/ /zh/news/sats-appointed-as-cargo-terminal-operator-at-macau-international/ 301
+/news/pactl-strengthens-security-management-with-iata-sems-certificati-dd90c069/ /news/pactl-strengthens-security-management-with-iata-sems-certificati/ 301
+/zh/news/pactl-strengthens-security-management-with-iata-sems-certificati-dd90c069/ /zh/news/pactl-strengthens-security-management-with-iata-sems-certificati/ 301
+/news/freighter-spending-spree-could-squeeze-out-smaller-forwarders-f42cd5d7/ /news/freighter-spending-spree-could-squeeze-out-smaller-forwarders/ 301
+/zh/news/freighter-spending-spree-could-squeeze-out-smaller-forwarders-f42cd5d7/ /zh/news/freighter-spending-spree-could-squeeze-out-smaller-forwarders/ 301
+/news/atsg-delivers-second-a321-freighter-to-warsaw-cargo-5db2ed68/ /news/atsg-delivers-second-a321-freighter-to-warsaw-cargo/ 301
+/zh/news/atsg-delivers-second-a321-freighter-to-warsaw-cargo-5db2ed68/ /zh/news/atsg-delivers-second-a321-freighter-to-warsaw-cargo/ 301
+/tools/air-calculator.html /tools/air-calculator/ 301
+/tools/airport-codes.html /tools/airport-codes/ 301
+/tools/airline-codes.html /tools/airline-codes/ 301

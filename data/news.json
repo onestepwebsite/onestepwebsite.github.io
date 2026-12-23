@@ -1,0 +1,388 @@
+{
+  "fetched_at": "2026-12-22T21:13:26+08:00",
+  "content_hash": "7726284fd147dca4",
+  "generator": "onestepwebsite/scripts/fetch-news.py",
+  "criteria": "Direct public feeds/original pages; air-freight relevance; >=120 English words and >=3 valid paragraphs; no paywall bypass",
+  "window_days": 14,
+  "count": 5,
+  "stats": {
+    "raw_recent_entries": 162,
+    "candidates_checked": 28,
+    "kept": 5,
+    "skipped": {
+      "not_air_cargo_title": 103,
+      "not_relevant_or_noise": 21,
+      "too_short_words": 1,
+      "near_duplicate_event": 1
+    },
+    "sources": {
+      "Air Cargo Week": {
+        "feed": "ok",
+        "recent_entries": 30,
+        "kept": 1
+      },
+      "FreightWaves": {
+        "feed": "ok",
+        "recent_entries": 50,
+        "kept": 0
+      },
+      "WorldACD": {
+        "feed": "ok",
+        "recent_entries": 2,
+        "kept": 0
+      },
+      "STAT Trade Times": {
+        "feed": "ok",
+        "recent_entries": 50,
+        "kept": 1
+      },
+      "The Loadstar": {
+        "feed": "ok",
+        "recent_entries": 10,
+        "kept": 1
+      },
+      "Payload Asia": {
+        "feed": "ok",
+        "recent_entries": 10,
+        "kept": 2
+      },
+      "Aviation24": {
+        "feed": "ok",
+        "recent_entries": 10,
+        "kept": 0
+      },
+      "Air Cargo News": {
+        "feed": "failed",
+        "error": "HTTPError",
+        "kept": 0
+      }
+    },
+    "local_real_covers": 4,
+    "fallback_covers": 1,
+    "image_download_failures": 4,
+    "target_note": "8-15 preferred; quality threshold takes precedence over count"
+  },
+  "errors": [
+    "Air Cargo News: HTTPError: HTTP Error 403: Forbidden"
+  ],
+  "articles": [
+    {
+      "slug": "sats-appointed-as-cargo-terminal-operator-at-macau-international",
+      "title_en": "SATS appointed as cargo terminal operator at Macau International Airport, strengthening Greater Bay Area network",
+      "summary_en": "SATS Ltd announced that its wholly owned subsidiary SATS Macau Limited SATS Macau has been appointed by Macau International Airport Co Ltd CAM to operate the cargo terminal at Macau International Airport for a 10-year term with operations supported by the Hengqin Upstream Cargo Terminal The…",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "SATS Ltd. announced that its wholly owned subsidiary, SATS Macau Limited (SATS Macau), has been appointed by Macau International Airport Co. Ltd. (CAM) to operate the cargo terminal at Macau International Airport for a 10-year term, with operations supported by the Hengqin Upstream Cargo Terminal. The appointment marks SATS’ entry into Macau and further strengthens its network across the Greater Bay Area (GBA). Cargo operations are targeted to commence from June 2027."
+        },
+        {
+          "type": "p",
+          "text": "The GBA represents a significant long-term airfreight opportunity, underpinned by major manufacturing and export centres including Shenzhen and Guangzhou. According to Chinese customs data, foreign trade across the nine mainland GBA cities reached RMB9.15 trillion in 2025, up 4.7% year on year. Macau is also seeking to strengthen its role as an air transport hub and diversify its economy, supported by closer integration with Hengqin and broader development priorities under China’s 15th Five-Year Plan."
+        },
+        {
+          "type": "p",
+          "text": "Macau International Airport has recorded considerable growth in cargo throughput, with volumes more than doubling over the past five years. The development of the Hengqin terminal is expected to further expand the region’s cargo handling capacity, with the facility designed to handle up to 300,000 tonnes annually when operational."
+        },
+        {
+          "type": "p",
+          "text": "Bob Chi, Chief Executive Officer, APAC Gateway Services, SATS, said, “Macau is a new market for SATS, and we are grateful to CAM for the confidence it has placed in us. Macau International Airport has become an important air cargo gateway for the western Greater Bay Area, and its integration with Hengqin will extend its reach further into the region’s manufacturing base. Alongside our operations in Hong Kong, Macau gives us a second gateway into one of the world’s most significant export regions. We look forward to working closely with the airport and our airline partners to connect Macau’s shippers with our global network.”"
+        },
+        {
+          "type": "p",
+          "text": "SATS will bring its cargo handling expertise, airline relationships and international network to support the development of the airport and the Hengqin terminal. The integrated Macau-Hengqin cargo proposition will provide businesses in the western GBA with greater access to international airfreight capacity through Macau, while strengthening connectivity between manufacturers, freight forwarders, airlines and global markets."
+        },
+        {
+          "type": "p",
+          "text": "SATS Macau’s operations will complement SATS’ existing presence in Hong Kong through Asia Airfreight Terminal, strengthening the Group’s coverage across key air cargo gateways in the GBA. Together with SATS’ global network of more than 225 stations across 27 countries, the new operations will provide customers with greater connectivity across origin, destination and transit markets."
+        }
+      ],
+      "category": "policy",
+      "published": "2026-12-22T18:01:12+08:00",
+      "source": "Payload Asia",
+      "source_url": "https://payloadasia.com/2026/12/sats-appointed-cargo-terminal-operator-macau-international-airport-strengthening-greater-bay-area-network",
+      "reading_minutes": 3,
+      "cover_image": "/assets/news/sats-appointed-as-cargo-terminal-operator-at-macau-international-a5231c33-0.webp",
+      "region": "china",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 412
+    },
+    {
+      "slug": "pactl-strengthens-security-management-with-iata-sems-certificati",
+      "title_en": "PACTL strengthens Security Management with IATA SeMS certification",
+      "summary_en": "Shanghai Pudong International Airport Cargo Terminal Co., Ltd. (PACTL) and its subsidiary PACTL WEST have each obtained the IATA Security Management System (SeMS) Certification, becoming the first air cargo terminal operators on the Chinese mainland to achieve this recognition.",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Shanghai Pudong International Airport Cargo Terminal Co., Ltd. (PACTL) and its subsidiary PACTL WEST have each obtained the IATA Security Management System (SeMS) Certification, becoming the first air cargo terminal operators on the Chinese mainland to achieve this recognition."
+        },
+        {
+          "type": "p",
+          "text": "The certification marks an important milestone in PACTL’s ongoing efforts to strengthen its security management framework and embed a systematic, proactive approach to security risk management across its operations."
+        },
+        {
+          "type": "p",
+          "text": "Developed by IATA, the SeMS Certification program provides a structured framework for evaluating and continuously improving an organisation’s security management system. It promotes a data-driven approach to identifying and managing security risks, threats and vulnerabilities, while strengthening security oversight and organisational accountability."
+        },
+        {
+          "type": "image",
+          "src": "/assets/news/pactl-strengthens-security-management-with-iata-sems-certificati-dd90c069-1.webp",
+          "alt": "Image published with the original article",
+          "caption": ""
+        },
+        {
+          "type": "p",
+          "text": "PACTL has established an integrated security management framework that embeds security responsibilities, risk management and performance monitoring across all levels of the organisation. Supported by the Security Monitoring Centre (SMC), which provides 24/7 site-wide security oversight and incident monitoring, the framework is reinforced by regular security training and awareness programs, as well as established procedures for risk assessment, incident reporting and corrective action. Together, these measures help foster a proactive security culture across daily operations."
+        },
+        {
+          "type": "p",
+          "text": "“Achieving the IATA SeMS Certification reflects our commitment to building a systematic and proactive approach to security management. From risk identification and assessment to the implementation of mitigation measures and continuous improvement, we have established a range of mechanisms to strengthen security management across our operations. The achievement also reflects the dedication and coordinated efforts of our teams at PACTL and PACTL WEST,” noted Lu Min, Deputy General Manager in charge of Safety, Security and Technical Engineering at PACTL."
+        },
+        {
+          "type": "p",
+          "text": "“An effective Security Management System is essential to strengthening security resilience in the air cargo industry. By adopting a structured and proactive approach to identifying and managing security risks, organisations can strengthen their security oversight and foster a culture of continuous improvement. PACTL and PACTL WEST’s achievement reflects their commitment to advancing security management in air cargo operations, and we congratulate both teams on this milestone,” said Frederic Leger, IATA’s Senior Vice President, Products & Services."
+        },
+        {
+          "type": "p",
+          "text": "For PACTL, security management is not only about meeting requirements, but also about providing a reliable operating environment for airlines and logistics partners. A systematic approach to security helps strengthen operational resilience and supports the continuity and reliability of cargo handling services."
+        },
+        {
+          "type": "p",
+          "text": "“Security is fundamental to reliable air cargo operations and an essential part of the service we provide to our airline and logistics partners. This certification reinforces our commitment to high operational standards and strengthens the confidence our customers place in PACTL. We will continue to enhance our capabilities and work closely with our partners to support the evolving needs of the air cargo industry,” added Carsten Hernig, Deputy General Manager, VP Sales & Marketing and Production at PACTL."
+        },
+        {
+          "type": "p",
+          "text": "Through this achievement, PACTL reaffirms its broader commitment to Safety Always and continuous improvement, further strengthening the security foundation that supports their air cargo handling operations."
+        }
+      ],
+      "category": "markets",
+      "published": "2026-12-21T17:26:04+08:00",
+      "source": "Payload Asia",
+      "source_url": "https://payloadasia.com/2026/12/pactl-strengthens-security-management-iata-sems-certification",
+      "reading_minutes": 3,
+      "cover_image": "/assets/news/pactl-strengthens-security-management-with-iata-sems-certificati-dd90c069-0.webp",
+      "region": "china",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 485
+    },
+    {
+      "slug": "freighter-spending-spree-could-squeeze-out-smaller-forwarders",
+      "title_en": "Freighter spending spree could squeeze out smaller forwarders",
+      "summary_en": "Smaller freight forwarders could find themselves increasingly squeezed out of the main-deck market as the integrators and major forwarders race to secure dedicated freighter capacity, despite forecasts of a softer air cargo market next year.",
+      "blocks_en": [
+        {
+          "type": "h3",
+          "text": "Extended box ship charters show carrier confidence for 2027"
+        },
+        {
+          "type": "p",
+          "text": "A strong container vessel charter market, with time-periods and hire rates still highly elevated, is ..."
+        },
+        {
+          "type": "p",
+          "text": "Smaller freight forwarders could find themselves increasingly squeezed out of the main-deck market as the integrators and major forwarders race to secure dedicated freighter capacity, despite forecasts of a softer air cargo market next year."
+        },
+        {
+          "type": "p",
+          "text": "UPS, FedEx, and Uzbekistan’s My Freighter have announced plans to acquire a combined 41 Boeing freighters this month, while DSV has signed a long-term charter agreement with Air Atlanta."
+        },
+        {
+          "type": "p",
+          "text": "But much of the new capacity will not arrive for several years – and much of what becomes available in the near term is already booked out."
+        },
+        {
+          "type": "p",
+          "text": "David Kerr, founder of JTD Advisory and former CEO of European Cargo, told The Loadstar the apparent contradiction between aircraft investment and a softer market forecast reflected the dangers of relying on global averages."
+        },
+        {
+          "type": "p",
+          "text": "“A lot of the new lift is going into integrator structures where needed. Even the extra Boeing production is earmarked for FedEx, prioritised for their new-generation orders."
+        },
+        {
+          "type": "p",
+          "text": "“The Chinese also paid a huge premium to take early 777F deliveries.”"
+        },
+        {
+          "type": "p",
+          "text": "He added that new lift was concentrated in particular parts of the market, while deliveries of converted freighters were unlikely to meet expectations."
+        },
+        {
+          "type": "p",
+          "text": "Asked whether smaller and mid-sized forwarders risked being squeezed out of the main-deck market, he said: “It’s a likely outcome.”"
+        },
+        {
+          "type": "p",
+          "text": "DSV’s agreement with Air Atlanta will see a 747-400F deployed across Asia, North America, and Europe, following long-standing DSV partner Atlas Air Worldwide’s acquisition of a 49% stake in Air Atlanta in August."
+        },
+        {
+          "type": "p",
+          "text": "Atlas chief commercial officer Richard Broekman said in July that this year would be the first in many in which the carrier would not add aircraft to its fleet – owing to a lack of availability."
+        },
+        {
+          "type": "p",
+          "text": "However, its investment in Air Atlanta, which operates 14 widebody freighters, gives it an interest in a wider pool of aircraft – in fact, accounting for some 15% of the world’s widebody freighter fleet."
+        },
+        {
+          "type": "p",
+          "text": "And last week, Atlas announced an expansion of its partnership with Nippon Cargo Airlines, under which it will operate two additional 747-400Fs on a CMI basis, taking the number it operates for the Japanese carrier to seven."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, the integrators are making substantial investments in long-haul capacity as they increasingly target higher-value cargo."
+        },
+        {
+          "type": "p",
+          "text": "UPS last week announced its first order for 777 freighters – eight 777Fs and 12 next-generation 777-8Fs – with options for a further eight 777-8Fs."
+        },
+        {
+          "type": "p",
+          "text": "The first eight are due to be delivered in 2028 and 2029, with the 777-8Fs to follow, as UPS targets growth in the healthcare, hi-tech, manufacturing, and automotive sectors."
+        },
+        {
+          "type": "p",
+          "text": "FedEx, meanwhile, has announced plans to acquire eight 777Fs and eight 777-8Fs as it prepares to retire its MD-11 fleet by 2032. The 777Fs will be delivered by 2029, with the next-generation freighters arriving between 2032 and 2034."
+        },
+        {
+          "type": "p",
+          "text": "However, FedEx noted that it had reduced its jet aircraft fleet by 8% since FY22 and remained committed to annual aircraft capital expenditure of no more than $1bn."
+        },
+        {
+          "type": "p",
+          "text": "Meanwhile, My Freighter has announced its intention to acquire five 777-8Fs, although the order has yet to be finalised."
+        },
+        {
+          "type": "p",
+          "text": "IATA is forecasting demand growth of 3.1% in 2027, with rates falling 3%, while Xeneta expects average rates to decline between 5% and 10%."
+        },
+        {
+          "type": "p",
+          "text": "But the global averages mask an increasingly fragmented market. According to WorldACD’s Week 50 figures, Asia Pacific-US tonnage was up 14% year on year, while Asia Pacific-Europe volumes were down by the same percentage. Global average rates stood at $3.50 per kg, up 27% year on year."
+        },
+        {
+          "type": "p",
+          "text": "And according to Xeneta, the Asia Pacific-North America load factor reached 92% in November, leaving little room for any further surge in demand."
+        },
+        {
+          "type": "p",
+          "text": "According to JTD Advisory’s year-end report, Atlas expects large widebody freighter capacity to grow just 1.9% a year to 2030, while the proportion of freighters aged 31 or older has risen from 8% in 2019 to about 15% today."
+        },
+        {
+          "type": "p",
+          "text": "Aircraft utilisation is already close to historic highs, while DHL Global Forwarding’s head of airfreight Henk Venema expects only about 20 new freighters to enter the global market next year, most destined for integrators."
+        },
+        {
+          "type": "p",
+          "text": "Cirium Ascend Consultancy expects conversions to account for 75% of freighter deliveries through to 2045, but certification remains a bottleneck, particularly for widebodies – a problem Atlas’s Martin Drew flagged to The Loadstar in November 2024. Only two of the four 777 conversion programmes have secured FAA approval, with European and Chinese regulatory validation presenting further hurdles."
+        },
+        {
+          "type": "p",
+          "text": "But Mr Kerr believes there are opportunities in the mid-sized freighter market, potentially through more partnerships between operators."
+        },
+        {
+          "type": "p",
+          "text": "“Amazon and DHL will soak up the A330F lift, leaving the 767F as more opportunistic, eg Central Asia,” he said."
+        },
+        {
+          "type": "p",
+          "text": "He added that major combination carriers, including Emirates, Qatar Airways, Turkish Airlines, and, to a lesser extent, Etihad, would support opportunities for smaller and mid-sized players."
+        },
+        {
+          "type": "p",
+          "text": "Mr Kerr added that the recent India-EU trade deal “might provide some upside”. And with Gulf disruption having shifted volumes towards direct India-Europe services, the agreement could present opportunities for freighter operators."
+        },
+        {
+          "type": "p",
+          "text": "Emirates SkyCargo has substantially expanded its dedicated freighter operations, adding ten aircraft – eight new 777Fs and two converted 777-300ERSFs – taking its freighter fleet to 21."
+        },
+        {
+          "type": "p",
+          "text": "Etihad Cargo, meanwhile, has introduced an A330-200P2F, which made its debut on a service to Karachi. It expects its overall cargo capacity to grow by more than 120% by 2030, and has committed to 10 A350Fs, with the first expected in 2028."
+        },
+        {
+          "type": "p",
+          "text": "And at the smaller end of the market, leasing company ATSG announced yesterday it had delivered a second converted A321 freighter to Polish operator Warsaw Cargo."
+        },
+        {
+          "type": "p",
+          "text": "Competition for access to capacity is also intensifying elsewhere in the supply chain. Samsung SDS’s acquisition of South Korean airfreight consolidator Woojung Air this year gives it greater capacity procurement capabilities and access to a wholesale customer base of more than 1,200 forwarders."
+        },
+        {
+          "type": "p",
+          "text": "And, as reported by The Loadstar last week, Atlas and FedEx are positioning themselves to benefit from Vietnam’s burgeoning technology exports, signing separate agreements with Vietnam Airlines, which has yet to develop its own dedicated freighter fleet."
+        },
+        {
+          "type": "p",
+          "text": "However, Mr Kerr warned: “Specialist main deck needs scale to be relevant,” adding that the segment was likely to be fragmented and opportunistic in its deployment of aircraft."
+        },
+        {
+          "type": "p",
+          "text": "For those looking to enter the freighter market, however, securing customers before committing to aircraft will be critical."
+        },
+        {
+          "type": "p",
+          "text": "As Mr Kerr noted in his year-end report: “Every freighter route case we modelled lost money at base inputs. The aircraft did not close the gap; contracted volume did.”"
+        },
+        {
+          "type": "p",
+          "text": "Have an account? Enter your existing login details below."
+        },
+        {
+          "type": "p",
+          "text": "New to The Loadstar? Enter your email and choose a password. Not sure? Use the \"Forgotten your password?\" link below. Next, choose a subscription - or return to the article if you already subscribe."
+        },
+        {
+          "type": "h3",
+          "text": "Comment on this article"
+        }
+      ],
+      "category": "capacity",
+      "published": "2026-12-22T20:20:43+08:00",
+      "source": "The Loadstar",
+      "source_url": "https://theloadstar.com/freighter-spending-spree-could-squeeze-out-smaller-forwarders",
+      "reading_minutes": 5,
+      "cover_image": "/assets/news/freighter-spending-spree-could-squeeze-out-smaller-forwarders-f42cd5d7-0.webp",
+      "region": "asia-global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 1125
+    },
+    {
+      "slug": "atsg-delivers-second-a321-freighter-to-warsaw-cargo",
+      "title_en": "ATSG delivers second A321 freighter to Warsaw Cargo",
+      "summary_en": "Air Transport Services Group has delivered the second A321 converted freighter to Poland’s Warsaw Cargo, expanding its presence in the European air cargo market. Under a long-term lease, the aircraft joins the delivery of the operator’s first A321 freighter in July 2025.",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Air Transport Services Group has delivered the second A321 converted freighter to Poland’s Warsaw Cargo, expanding its presence in the European air cargo market. Under a long-term lease, the aircraft joins the delivery of the operator’s first A321 freighter in July 2025."
+        },
+        {
+          "type": "p",
+          "text": "The first aircraft, an A321-200PCF converted by 321 Precision Conversions, offers a containerised main deck and a payload of up to 27 tonnes, serving growing express and e-commerce demand in Europe and neighbouring markets while marking another step in Warsaw Cargo’s planned expansion since its launch."
+        },
+        {
+          "type": "p",
+          "text": "Greg Mays, President and Chief Executive Officer of ATSG, said the relationship shows the value of understanding customers' businesses and backing their long-term ambitions. \"Having supported Warsaw Cargo from its launch, we are pleased to play a role in the next phase of its fleet expansion,\" Mays said. \"This second aircraft placement reinforces our customer-focused leasing strategy and our commitment to growing ATSG's presence in the European market.\""
+        },
+        {
+          "type": "p",
+          "text": "\"Since launch, our focus has been on building a reliable and flexible air cargo operation for our customers,\" said Jarosław Chłopecki, Chief Executive Officer of Warsaw Cargo. \"The second A321 freighter adds capacity and operational flexibility to our fleet and is another step in our planned growth. We appreciate ATSG's support as a long-term partner.\""
+        },
+        {
+          "type": "p",
+          "text": "Andy Lawrence, President of Cargo Aircraft Management, an ATSG subsidiary, said the A321 freighter's mix of payload capacity and operating efficiency suits the European air cargo market. \"Warsaw Cargo's selection of a second A321 freighter demonstrates the value this platform offers operators looking to expand their regional cargo networks,\" Lawrence said. \"We are pleased to build upon our relationship with Warsaw Cargo as they continue to expand their operations.\""
+        }
+      ],
+      "category": "capacity",
+      "published": "2026-12-22T18:14:18+08:00",
+      "source": "STAT Trade Times",
+      "source_url": "https://www.stattimes.com/air-cargo/atsg-delivers-second-a321-freighter-to-warsaw-cargo-12936404",
+      "reading_minutes": 3,
+      "cover_image": "/assets/news/atsg-delivers-second-a321-freighter-to-warsaw-cargo-5db2ed68-0.webp",
+      "region": "asia-global",
+      "translation": "untranslated",
+      "zh_translated": false,
+      "word_count": 282
+    }
+  ]
+}
