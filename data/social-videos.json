@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-24T13:37:52.581Z",
+  "updated_at": "2026-12-25T13:30:32.142Z",
   "videos": [
+    {
+      "id": "KyKBVbvkLdc",
+      "title": "Merry Christmas from ONESTEP GLOBAL 🎄",
+      "status": "published",
+      "published_at": "2026-12-25",
+      "yt_main_id": "KyKBVbvkLdc",
+      "yt_embed_url": "https://www.youtube-nocookie.com/embed/KyKBVbvkLdc",
+      "yt_short_url": "https://www.youtube.com/watch?v=KyKBVbvkLdc",
+      "yt_main_url": "https://www.youtube.com/watch?v=KyKBVbvkLdc",
+      "yt_thumbnail": "https://i.ytimg.com/vi/KyKBVbvkLdc/hqdefault.jpg",
+      "copy_li": "Merry Christmas, from all of us at ONESTEP GLOBAL. 🎄 Thank you to every partner and shipper who trusted us with your cargo this year. We handle China air freight export, airport to airport — PEK · PVG · CAN · SZX · HKG + nationwide. Wishing you a warm holiday, rest with family, and a strong start to the new year.",
+      "copy_fb": "Merry Christmas, from all of us at ONESTEP GLOBAL. 🎄 Thank you to every partner and shipper who trusted us with your cargo this year.",
+      "source": "youtube_rss",
+      "local_thumbnail": "/assets/social/KyKBVbvkLdc.jpg"
+    },
     {
       "id": "2ncj2wMzRdY",
       "title": "Christmas Eve via Hong Kong? Check the HKG Cut-Off, Not Just the Flight",
@@ -45,21 +60,6 @@
       "copy_fb": "+2 more 747 freighters ✈️ Atlas × Nippon Cargo expand. Atlas will operate seven 747-400 freighters for Nippon Cargo, supporting its planned network expansion from 2027.",
       "source": "youtube_rss",
       "local_thumbnail": "/assets/social/5GUW8HOVhkw.jpg"
-    },
-    {
-      "id": "jqfK8CugLXA",
-      "title": "Merry Christmas from ONESTEP GLOBAL | China Air Freight 🎄",
-      "status": "published",
-      "published_at": "2026-12-23",
-      "yt_main_id": "jqfK8CugLXA",
-      "yt_embed_url": "https://www.youtube-nocookie.com/embed/jqfK8CugLXA",
-      "yt_short_url": "https://www.youtube.com/watch?v=jqfK8CugLXA",
-      "yt_main_url": "https://www.youtube.com/watch?v=jqfK8CugLXA",
-      "yt_thumbnail": "https://i.ytimg.com/vi/jqfK8CugLXA/hqdefault.jpg",
-      "copy_li": "Santa has the sleigh. We have the freighters. 🎄✈️ Merry Christmas from ONESTEP GLOBAL — thank you to every partner and shipper who trusted us with your cargo this year. China air freight, airport to airport: PEK · PVG · CAN · SZX · HKG + nationwide. https://rates.aironestep.com",
-      "copy_fb": "Santa has the sleigh. We have the freighters. 🎄✈️ Merry Christmas from ONESTEP GLOBAL — thank you to every partner and shipper who trusted us with your cargo this year.",
-      "source": "youtube_rss",
-      "local_thumbnail": "/assets/social/jqfK8CugLXA.jpg"
     },
     {
       "id": "QX-rqoW0rEs",
