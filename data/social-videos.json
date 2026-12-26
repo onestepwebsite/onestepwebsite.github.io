@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-25T13:30:32.142Z",
+  "updated_at": "2026-12-26T13:24:14.858Z",
   "videos": [
+    {
+      "id": "vK0C4nBHnkc",
+      "title": "Wuhan Gets Its Own Freighter ✈️ HKG → WUH, Twice a Week",
+      "status": "published",
+      "published_at": "2026-12-26",
+      "yt_main_id": "vK0C4nBHnkc",
+      "yt_embed_url": "https://www.youtube-nocookie.com/embed/vK0C4nBHnkc",
+      "yt_short_url": "https://www.youtube.com/watch?v=vK0C4nBHnkc",
+      "yt_main_url": "https://www.youtube.com/watch?v=vK0C4nBHnkc",
+      "yt_thumbnail": "https://i.ytimg.com/vi/vK0C4nBHnkc/hqdefault.jpg",
+      "copy_li": "Big news for Hubei exporters: Cathay Cargo launched its first freighter service to Wuhan (WUH), operated by Air Hong Kong — Hong Kong to Wuhan every Wednesday and Friday with an Airbus A330 freighter. That is about 120 tonnes a week of new capacity in both directions, on top of passenger belly flights. The first flight carried electronics, auto parts and e-commerce cargo.",
+      "copy_fb": "Big news for Hubei exporters: Cathay Cargo launched its first freighter service to Wuhan (WUH), operated by Air Hong Kong — Hong Kong to Wuhan every Wednesday and Friday with an…",
+      "source": "youtube_rss",
+      "local_thumbnail": "/assets/social/vK0C4nBHnkc.jpg"
+    },
+    {
+      "id": "kQxn50dipu4",
+      "title": "Why Is My Cargo Still Waiting? 4 Things Decide Transit Time",
+      "status": "published",
+      "published_at": "2026-12-26",
+      "yt_main_id": "kQxn50dipu4",
+      "yt_embed_url": "https://www.youtube-nocookie.com/embed/kQxn50dipu4",
+      "yt_short_url": "https://www.youtube.com/watch?v=kQxn50dipu4",
+      "yt_main_url": "https://www.youtube.com/watch?v=kQxn50dipu4",
+      "yt_thumbnail": "https://i.ytimg.com/vi/kQxn50dipu4/hqdefault.jpg",
+      "copy_li": "Your cargo is ready — so why is it still waiting? Air freight transit time starts long before takeoff. Four things decide it: space is allocated per flight, the cut-off deadline is fixed, security screening takes the time it takes, and documents must be right before tender.",
+      "copy_fb": "Your cargo is ready — so why is it still waiting? Air freight transit time starts long before takeoff. Four things decide it: space is allocated per flight, the cut-off deadline is",
+      "source": "youtube_rss",
+      "local_thumbnail": "/assets/social/kQxn50dipu4.jpg"
+    },
     {
       "id": "KyKBVbvkLdc",
       "title": "Merry Christmas from ONESTEP GLOBAL 🎄",
@@ -150,36 +180,6 @@
       "copy_fb": "Quoted 100 kg, billed 167 kg? Check chargeable weight, FSC+SSC, local charges and total before booking. China air freight PEK PVG CAN SZX HKG to worldwide. Rates: rates.aironestep.",
       "source": "youtube_rss",
       "local_thumbnail": "/assets/social/gake8OU4clQ.jpg"
-    },
-    {
-      "id": "LREnwbtso_k",
-      "title": "Battery Mark Changes in 2027 #shorts",
-      "status": "published",
-      "published_at": "2026-12-18",
-      "yt_main_id": "LREnwbtso_k",
-      "yt_embed_url": "https://www.youtube-nocookie.com/embed/LREnwbtso_k",
-      "yt_short_url": "https://www.youtube.com/watch?v=LREnwbtso_k",
-      "yt_main_url": "https://www.youtube.com/watch?v=LREnwbtso_k",
-      "yt_thumbnail": "https://i.ytimg.com/vi/LREnwbtso_k/hqdefault.jpg",
-      "copy_li": "🔋 Battery mark changes on 1 Jan 2027 The old lithium battery mark with a telephone number field ends 31 Dec 2026. Shipping battery cargo in January? Switch to the new mark before booking. Questions on China export? WhatsApp +86 159 9969 2229 Check live rates: rates.aironestep.com #AirCargo #AirFreight #LithiumBattery #FreightForwarder #ChinaExport",
-      "copy_fb": "🔋 Battery mark changes on 1 Jan 2027 The old lithium battery mark with a telephone number field ends 31 Dec 2026. Shipping battery cargo in January?",
-      "source": "youtube_rss",
-      "local_thumbnail": "/assets/social/LREnwbtso_k.jpg"
-    },
-    {
-      "id": "DTLqbQ6cmcM",
-      "title": "Need Air Freight from China? Check Live Rates ✈️",
-      "status": "published",
-      "published_at": "2026-12-17",
-      "yt_main_id": "DTLqbQ6cmcM",
-      "yt_embed_url": "https://www.youtube-nocookie.com/embed/DTLqbQ6cmcM",
-      "yt_short_url": "https://www.youtube.com/watch?v=DTLqbQ6cmcM",
-      "yt_main_url": "https://www.youtube.com/watch?v=DTLqbQ6cmcM",
-      "yt_thumbnail": "https://i.ytimg.com/vi/DTLqbQ6cmcM/hqdefault.jpg",
-      "copy_li": "China air freight export — Beijing, Shanghai, Guangzhou, Shenzhen, Hong Kong → worldwide airports. Live rates: rates.aironestep.com | WhatsApp: +86 159 9969 2229 #airfreight #freightforwarder #logistics",
-      "copy_fb": "China air freight export — Beijing, Shanghai, Guangzhou, Shenzhen, Hong Kong → worldwide airports. Live rates: rates.aironestep.com | WhatsApp: +86 159 9969 2229 #airfreight…",
-      "source": "youtube_rss",
-      "local_thumbnail": "/assets/social/DTLqbQ6cmcM.jpg"
     }
   ]
 }
