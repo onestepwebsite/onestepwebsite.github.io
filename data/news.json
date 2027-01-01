@@ -1,0 +1,163 @@
+{
+  "fetched_at": "2026-12-28T19:45:00+08:00",
+  "content_hash": "editorial-summaries-20261228",
+  "generator": "onestepwebsite-editorial-summary",
+  "criteria": "Original 120-180 word editorial summaries with publisher attribution and outbound source links; no full-text reproduction or paywall bypass",
+  "window_days": 14,
+  "count": 4,
+  "stats": {
+    "kept": 4,
+    "editorial_mode": "summary_with_attribution"
+  },
+  "errors": [],
+  "articles": [
+    {
+      "slug": "sats-appointed-as-cargo-terminal-operator-at-macau-international",
+      "title_en": "SATS to operate Macau International Airport cargo terminal",
+      "title_zh": "SATS 获委任运营澳门国际机场货运站",
+      "summary_en": "A new 10-year terminal mandate expands western Greater Bay Area air cargo options starting around June 2027, linking Macau International Airport with the Hengqin upstream hub.",
+      "summary_zh": "这一 10 年期运营委任预计自 2027 年 6 月起落地，将澳门机场与横琴前置货站连通，为珠三角西岸出口提供新增口岸选择。",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "SATS Ltd. announced that its subsidiary SATS Macau Limited has been appointed by Macau International Airport Co. Ltd. (CAM) to operate the cargo terminal at Macau International Airport under a 10-year term. Operations are scheduled to start in June 2027 and will connect directly with the Hengqin Upstream Cargo Terminal, which is designed for annual throughput of up to 300,000 tonnes once commissioned."
+        },
+        {
+          "type": "p",
+          "text": "The move expands SATS' footprint in the western Greater Bay Area alongside its existing Hong Kong terminal presence, offering exporters and forwarders another gateway linking Pearl River Delta manufacturing to global air networks. Cargo volume at Macau International Airport has more than doubled over the past five years, while mainland Greater Bay Area foreign trade continues to anchor long-term export demand. Shippers and agents should monitor official launch dates and carrier schedules as commissioning approaches; see the original Payload Asia report for full details."
+        }
+      ],
+      "blocks_zh": [
+        {
+          "type": "p",
+          "text": "SATS 宣布，其全资子公司 SATS Macau Limited 获澳门国际机场专营有限公司（CAM）委任，取得澳门国际机场货运站 10 年运营权，计划于 2027 年 6 月启动运作，并与设计年处理能力达 30 万吨的横琴前置货站实现联动。"
+        },
+        {
+          "type": "p",
+          "text": "此举在 SATS 现有香港货站布局之外，进一步完善了大湾区西岸的航空货运网络，为珠三角制造企业及货代同行增加一条连接全球航线的出口通道。过去五年澳门机场货量增长超过一倍，区域外贸需求持续支撑长期运力发展。具体开航排期与承运方案请以官方公告为准，完整报道可访问 Payload Asia 原文链接。"
+        }
+      ],
+      "category": "policy",
+      "published": "2026-12-22T18:01:12+08:00",
+      "source": "Payload Asia",
+      "source_url": "https://payloadasia.com/2026/12/sats-appointed-cargo-terminal-operator-macau-international-airport-strengthening-greater-bay-area-network",
+      "reading_minutes": 1,
+      "cover_image": "/assets/news/macau-cargo-terminal-dusk.webp",
+      "region": "china",
+      "translation": "available",
+      "zh_translated": true,
+      "word_count": 146
+    },
+    {
+      "slug": "pactl-strengthens-security-management-with-iata-sems-certificati",
+      "title_en": "PACTL obtains IATA SeMS security management certification",
+      "title_zh": "上海浦东机场货站（PACTL）通过 IATA SeMS 安保管理体系认证",
+      "summary_en": "PVG ground-handling security standards step up as mainland China's first terminal operators achieve IATA SeMS certification, supporting more predictable cargo acceptance checks.",
+      "summary_zh": "中国内地首批货运站通过国际航协 SeMS 安保认证，浦东口岸风险管控与收运安检流程一致性进一步提升。",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Shanghai Pudong International Airport Cargo Terminal Co., Ltd. (PACTL) and its subsidiary PACTL WEST have both received IATA Security Management System (SeMS) certification. According to Payload Asia, they are the first air cargo terminal operators on the Chinese mainland to earn the recognition."
+        },
+        {
+          "type": "p",
+          "text": "The SeMS framework encourages structured risk identification, continuous oversight and corrective action across ground handling workflows. PACTL operates a 24/7 Security Monitoring Centre alongside staff training and incident-reporting processes to reinforce operational consistency for airlines and freight forwarders shipping through Shanghai Pudong (PVG). For forwarders and shippers, stronger terminal security standards support more predictable acceptance checks, though individual cargo screening and documentation rules continue to follow airline and regulatory requirements. Read the original article on Payload Asia for full commentary and official quotes."
+        }
+      ],
+      "blocks_zh": [
+        {
+          "type": "p",
+          "text": "上海浦东国际机场货运站有限公司（PACTL）及其子公司 PACTL WEST 均已取得国际航协（IATA）安保管理体系（SeMS）认证。据 Payload Asia 报道，这是中国内地首批获此认证的航空货运站运营商。"
+        },
+        {
+          "type": "p",
+          "text": "SeMS 体系强调结构化风险识别、持续监测与纠正预防机制。PACTL 依托 7×24 小时安保监控中心、常态化人员培训与事件报告流程，提升上海浦东（PVG）口岸地面操作的一致性与抗风险能力。对货代与货主而言，货站安保管理升级有助于稳定收运与安检流程，但具体货物安检与单证要求仍须遵循航司及监管规定。详细官方表述请参阅 Payload Asia 原文。"
+        }
+      ],
+      "category": "markets",
+      "published": "2026-12-21T17:26:04+08:00",
+      "source": "Payload Asia",
+      "source_url": "https://payloadasia.com/2026/12/pactl-strengthens-security-management-iata-sems-certification",
+      "reading_minutes": 1,
+      "cover_image": "/assets/news/pactl-strengthens-security-management-with-iata-sems-certificati-dd90c069-0.webp",
+      "region": "china",
+      "translation": "available",
+      "zh_translated": true,
+      "word_count": 135
+    },
+    {
+      "slug": "freighter-spending-spree-could-squeeze-out-smaller-forwarders",
+      "title_en": "New freighter orders raise capacity access questions for forwarders",
+      "title_zh": "新一轮货机订单潮引发中小货代舱位可得性关注",
+      "summary_en": "Large-buyer widebody orders point to tighter main-deck access ahead, keeping multi-carrier hub comparisons important for independent forwarders.",
+      "summary_zh": "头部买方集中锁定宽体全货机资源，未来数年独立货代仍需依托多航司中东及欧洲枢纽对比获取稳定运力。",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Analysis published by The Loadstar notes that major integrators and global forwarders have recently committed to new widebody freighter orders and long-term charters, including Boeing 777F and 777-8F plans alongside dedicated 747-400F deployments. Because much of the aircraft supply arrives later in the decade and conversion programmes face certification bottlenecks, near-term main-deck space remains concentrated among large buyers."
+        },
+        {
+          "type": "p",
+          "text": "At the same time, market data cited in the report shows diverging lane performance, with firmer Asia-Pacific to North America load factors contrasting with softer volume trends on certain European corridors. Combination carriers operating widebody passenger aircraft and freighters across Middle East and Europe hubs remain key lift options for independent forwarders. Forwarders planning regular shipments should compare multi-carrier routings and confirm space conditions ahead of peak windows. Visit The Loadstar for the original full report and subscription access."
+        }
+      ],
+      "blocks_zh": [
+        {
+          "type": "p",
+          "text": "The Loadstar 分析指出，近期国际集成商与头部货代密集下单波音 777F、777-8F 及长期包租 747-400F 等宽体货机运力。由于新飞机交付周期跨度较长，且客改货项目受制于取证进度，短期内主舱运力仍主要集中在大型买方手中。"
+        },
+        {
+          "type": "p",
+          "text": "报告同时提到，全球各航线分化明显：亚太至北美装载率维持高位，而部分欧洲航线货量承压。对于独立货代同行而言，利用中东与欧洲枢纽主流航司的宽体客机腹舱及货机组合，仍是获取稳定运力的重要途径。建议提前比对多航司路由并在旺季前核实舱位情况。完整分析请前往 The Loadstar 原文页面查阅。"
+        }
+      ],
+      "category": "capacity",
+      "published": "2026-12-22T20:20:43+08:00",
+      "source": "The Loadstar",
+      "source_url": "https://theloadstar.com/freighter-spending-spree-could-squeeze-out-smaller-forwarders",
+      "reading_minutes": 1,
+      "cover_image": "/assets/news/widebody-freighter-fleet.webp",
+      "region": "asia-global",
+      "translation": "available",
+      "zh_translated": true,
+      "word_count": 145
+    },
+    {
+      "slug": "atsg-delivers-second-a321-freighter-to-warsaw-cargo",
+      "title_en": "ATSG delivers second A321 converted freighter to Warsaw Cargo",
+      "title_zh": "ATSG 向波兰 Warsaw Cargo 交付第二架 A321 改货机",
+      "summary_en": "Incremental narrowbody freighter lift in Poland strengthens Central and Eastern European feeder links for shippers routing beyond Western European gateways.",
+      "summary_zh": "波兰新增窄体客改货运力，有助于强化西欧门户之外的中东欧区域航空支线衔接。",
+      "blocks_en": [
+        {
+          "type": "p",
+          "text": "Air Transport Services Group (ATSG) has completed delivery of a second converted A321 freighter to Poland-based operator Warsaw Cargo under a long-term lease agreement, building on the carrier's first A321 freighter delivered in July 2025. The aircraft platform offers a containerized main deck capable of carrying up to roughly 27 tonnes, suited to regional European freight and commercial cargo flows."
+        },
+        {
+          "type": "p",
+          "text": "For China-to-Europe air cargo planners, incremental narrowbody freighter lift within Central and Eastern Europe supports onward airport-to-airport feeder connections beyond major Western European gateways. Shippers routing cargo to regional European airports should continue to check direct versus connecting schedules, cut-off times and carrier acceptance terms before booking. The full announcement and executive statements are available via the original STAT Trade Times article."
+        }
+      ],
+      "blocks_zh": [
+        {
+          "type": "p",
+          "text": "航空运输服务集团（ATSG）已依据长期租赁协议向波兰航司 Warsaw Cargo 交付第二架 A321 客改货飞机，延续其 2025 年 7 月接收首架机型的机队扩张计划。A321-200PCF 具备集装化主舱，最大载量约 27 吨，适用于欧洲区域干线及商业货运周转。"
+        },
+        {
+          "type": "p",
+          "text": "对于中国至欧洲空运市场而言，中东欧区域窄体货机运力的补充有助于增强主要西欧门户之外的支线航班衔接能力。货主与货代在安排欧洲区域机场运输时，仍应提前核对直飞与中转时刻表、截单时间及航司承接条件。完整公告内容请查阅 STAT Trade Times 原文。"
+        }
+      ],
+      "category": "capacity",
+      "published": "2026-12-22T18:14:18+08:00",
+      "source": "STAT Trade Times",
+      "source_url": "https://www.stattimes.com/air-cargo/atsg-delivers-second-a321-freighter-to-warsaw-cargo-12936404",
+      "reading_minutes": 1,
+      "cover_image": "/assets/news/atsg-delivers-second-a321-freighter-to-warsaw-cargo-5db2ed68-0.webp",
+      "region": "asia-global",
+      "translation": "available",
+      "zh_translated": true,
+      "word_count": 129
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+/*
+  X-Robots-Tag: noindex, nofollow
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=()
+  Content-Security-Policy-Report-Only: default-src 'self' https: data: 'unsafe-inline'; img-src 'self' https: data:; font-src 'self' data:; frame-ancestors 'none'
+  Cache-Control: public, max-age=300, must-revalidate
+
+/assets/videos/*
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/assets/brand/*
+  Cache-Control: public, max-age=2592000
+
+/assets/about/*
+  Cache-Control: public, max-age=2592000
+
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/data/*
+  Cache-Control: public, max-age=300
